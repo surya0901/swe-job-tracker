@@ -17,10 +17,8 @@ export async function fetchGreenhouseJobs(boardToken, { titleGate = null, maxDet
   }
   const data = await res.json()
   const jobs = Array.isArray(data.jobs) ? data.jobs : []
-  // Greenhouse's public job-board API does not expose a genuine "posted"
-  // date — `updated_at` is a platform last-modified timestamp (bumped on
-  // any edit, not just initial publish), so it must NOT be treated as
-  // postedAt. We surface it only as sourceUpdatedAt.
+  // `first_published` is when the employer first published the posting.
+  // `updated_at` changes on any edit, so it is only kept as sourceUpdatedAt.
   return { jobs: jobs.map((job) => ({
     sourceJobId: String(job.id),
     title: job.title ?? '',
@@ -28,8 +26,8 @@ export async function fetchGreenhouseJobs(boardToken, { titleGate = null, maxDet
     applyUrl: job.absolute_url ?? '',
     sourceUrl: job.absolute_url ?? '',
     description: htmlToText(job.content),
-    postedAt: null,
-    postedAtProvenance: 'unavailable',
+    postedAt: job.first_published ?? null,
+    postedAtProvenance: job.first_published ? 'platform_published' : 'unavailable',
     sourceUpdatedAt: job.updated_at ?? null,
     department: job.departments?.[0]?.name ?? '',
   })), coverageComplete: true }
@@ -58,8 +56,8 @@ async function fetchLight(boardToken, titleGate, maxDetails) {
       applyUrl: job.absolute_url ?? '',
       sourceUrl: job.absolute_url ?? '',
       description: job.content ? htmlToText(job.content) : '',
-      postedAt: null,
-      postedAtProvenance: 'unavailable',
+      postedAt: job.first_published ?? null,
+      postedAtProvenance: job.first_published ? 'platform_published' : 'unavailable',
       sourceUpdatedAt: job.updated_at ?? null,
       department: job.departments?.[0]?.name ?? '',
     })),

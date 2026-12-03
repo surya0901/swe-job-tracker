@@ -184,6 +184,8 @@ async function main() {
     const twin = directUrls.get(urlKey(j.applyUrl)) ?? directTitles.get(titleKey(j.companyName, j.title))
     if (twin) {
       twin.onCommunityLists = true
+      // The list's "date added" is a fair posted date when the employer's board gives none.
+      if (!twin.postedAt && j.postedAt) { twin.postedAt = j.postedAt; twin.postedAtProvenance = j.postedAtProvenance }
       freshJobs.splice(i, 1)
     }
   }

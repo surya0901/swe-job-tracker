@@ -4,7 +4,7 @@ const DEFAULT_RETRIES = 3
 // Workday appears to rate-limit by client IP across every company it hosts
 // (NVIDIA, Adobe, Cisco, BofA all returned 429 in the same poll), so all
 // Workday requests share one small pool no matter which company they are for.
-const HOST_LIMITS = [{ test: /myworkdayjobs\.com/, limit: 4 }, { test: /oraclecloud\.com/, limit: 6 }]
+const HOST_LIMITS = [{ test: /myworkdayjobs\.com/, limit: 2, gapMs: 250 }, { test: /oraclecloud\.com/, limit: 6, gapMs: 0 }]
 const pools = new Map()
 async function withHostSlot(url, fn) {
   const rule = HOST_LIMITS.find((r) => r.test.test(url))
@@ -16,6 +16,8 @@ async function withHostSlot(url, fn) {
   try {
     return await fn()
   } finally {
+    // A short gap before the next request in this pool keeps us under the host's rate limit.
+    if (rule.gapMs) await new Promise((r) => setTimeout(r, rule.gapMs))
     pool.active--
     pool.queue.shift()?.()
   }

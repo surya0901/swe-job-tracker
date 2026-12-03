@@ -29,12 +29,12 @@ const ADAPTERS = {
     fetchGreenhouseJobs(source.token, source.discovered || mode === 'watch' ? { titleGate: titleWorthChecking, maxDetails: mode === 'watch' ? 15 : 40 } : {}),
   lever: (source) => fetchLeverJobs(source.token),
   ashby: (source) => fetchAshbyJobs(source.token),
-  workday: (source, { mode, skipSourceIds }) =>
+  workday: (source, { mode, skipSourceIds, knownIds }) =>
     mode === 'watch'
       ? fetchWorkdayJobs(source, { queries: source.discovered ? ['', 'software'] : ['', 'software', 'technology', 'graduate'], maxPages: 1, maxDetails: 20, skipSourceIds, titleGate: titleWorthChecking })
       : source.discovered
-        ? fetchWorkdayJobs(source, { queries: ['', 'software', 'technology', 'data', 'graduate'], maxPages: 1, maxDetails: 40, titleGate: titleWorthChecking })
-        : fetchWorkdayJobs(source, { maxPages: 5, titleGate: titleWorthChecking }),
+        ? fetchWorkdayJobs(source, { queries: ['', 'software', 'technology', 'data', 'graduate', 'intern'], maxPages: 1, maxDetails: 40, titleGate: titleWorthChecking, knownPaths: knownIds })
+        : fetchWorkdayJobs(source, { queries: ['', 'software engineer', 'developer', 'technology', 'data', 'graduate', 'intern', 'analyst program'], maxPages: 3, titleGate: titleWorthChecking, knownPaths: knownIds }),
   apple: async (_source, { mode }) => {
     const queries = mode === 'watch' ? ['software engineer'] : ['software engineer', 'machine learning', 'data', 'new grad']
     const all = new Map()
@@ -96,7 +96,7 @@ export function slugify(name) {
 }
 
 export async function collectFromCandidate(company, options = {}) {
-  const { mode = 'full', skipIdsFor = null } = options
+  const { mode = 'full', skipIdsFor = null, knownIdsFor = null } = options
   const [name, industry, candidates] = company
   const companyId = slugify(name)
   const attempts = []
@@ -105,7 +105,8 @@ export async function collectFromCandidate(company, options = {}) {
     const fetcher = ADAPTERS[candidate.adapter]
     try {
       const skipSourceIds = skipIdsFor ? skipIdsFor(candidate) : null
-      const { jobs: rawJobs, coverageComplete, ...coverageStats } = await fetcher(candidate, { mode, skipSourceIds })
+      const knownIds = knownIdsFor ? knownIdsFor(candidate) : null
+      const { jobs: rawJobs, coverageComplete, ...coverageStats } = await fetcher(candidate, { mode, skipSourceIds, knownIds })
       attempts.push({ ...candidate, ok: true })
       return {
         companyId,

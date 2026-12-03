@@ -16,7 +16,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 import { atsCandidateCompanies, workdayCandidateCompanies, discoveredCandidateCompanies, communityCompany, manualOnlyCompanies as manualCompanies } from './companies.mjs'
-import { collectFromCandidate, slugify } from './lib/sources.mjs'
+import { collectFromCandidate, slugify, sourceKey as sourceKeyOf } from './lib/sources.mjs'
 import { mapWithConcurrency } from './lib/fetchWithRetry.mjs'
 import { isTopCompany } from './bigCompanies.mjs'
 import { normalizeJob, reconcileJobs, jobIdFor, shouldKeepPreviousDataset as computeShouldKeep } from './lib/reconcile.mjs'
@@ -113,11 +113,20 @@ async function main() {
   const ordered = [...hot, ...coldOrdered]
   // Hard stop 3 minutes after the budget: a board still loading then is left for the next run.
   const hardStop = deadline + 3 * 60000
+  // Source job ids we already have a description for, per source, so Workday skips those detail requests.
+  const knownBySource = new Map()
+  for (const j of previousJobs) {
+    if (!j.description || j.status === 'closed') continue
+    const k = j.id.slice(0, j.id.indexOf(':', j.id.indexOf(':') + 1) + 1)
+    if (!knownBySource.has(k)) knownBySource.set(k, new Set())
+    knownBySource.get(k).add(j.id.slice(k.length))
+  }
+  const knownIdsFor = (cand) => knownBySource.get(`${cand.adapter}:${sourceKeyOf(cand)}:`) ?? null
   const notChecked_ = (company) => ({ companyId: slugify(company[0]), name: company[0], status: 'not_checked' })
   const allResults = await mapWithConcurrency(ordered, CONCURRENCY, (company) =>
     Date.now() > deadline
       ? notChecked_(company)
-      : Promise.race([collectFromCandidate(company), new Promise((r) => setTimeout(() => r(notChecked_(company)), Math.max(0, hardStop - Date.now())).unref?.())]),
+      : Promise.race([collectFromCandidate(company, { knownIdsFor }), new Promise((r) => setTimeout(() => r(notChecked_(company)), Math.max(0, hardStop - Date.now())).unref?.())]),
   )
   const notChecked = allResults.filter((r) => r.status === 'not_checked')
   const results = allResults.filter((r) => r.status !== 'not_checked')

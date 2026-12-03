@@ -15,6 +15,13 @@ export const COMMUNITY_LISTS = [
   { id: 'vansh-intern', label: 'vanshb03 Summer2027-Internships', kind: 'simplify', intern: true, url: `${RAW}/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json` },
   { id: 'speedy-swe-intern', label: 'speedyapply 2027 SWE internships', kind: 'markdown', intern: true, url: `${RAW}/speedyapply/2027-SWE-College-Jobs/main/README.md` },
   { id: 'speedy-ai-intern', label: 'speedyapply 2027 AI internships', kind: 'markdown', intern: true, url: `${RAW}/speedyapply/2027-AI-College-Jobs/main/README.md` },
+  // More GitHub lists (Dec 2026): each updated within hours.
+  { id: 'cvrve', label: 'cvrve New-Grad', kind: 'simplify', url: `${RAW}/cvrve/New-Grad/dev/.github/scripts/listings.json` },
+  { id: 'zapply-swe', label: 'zapplyjobs New Grad SWE', kind: 'markdown', url: `${RAW}/zapplyjobs/New-Grad-Software-Engineering-Positions/main/README.md` },
+  { id: 'zapply-ng', label: 'zapplyjobs New Grad Jobs 2027', kind: 'markdown', url: `${RAW}/zapplyjobs/New-Grad-Jobs-2027/main/README.md` },
+  { id: 'zapply-intern', label: 'zapplyjobs Internships 2027', kind: 'markdown', intern: true, url: `${RAW}/zapplyjobs/Internships-2027/main/README.md` },
+  { id: 'jobright-swe', label: 'jobright New Grad SWE', kind: 'markdown', url: `${RAW}/jobright-ai/2026-Software-Engineer-New-Grad/master/README.md` },
+  { id: 'jobright-intern', label: 'jobright SWE Internships', kind: 'markdown', intern: true, url: `${RAW}/jobright-ai/2026-Software-Engineer-Internship/master/README.md` },
 ]
 
 async function getText(list) {
@@ -49,28 +56,59 @@ export function parseSimplify(text, list, now = Date.now()) {
     }))
 }
 
-const AGE_UNITS = { h: 1 / 24, d: 1, w: 7, mo: 30, y: 365 }
+const AGE_UNITS = { m: 1 / 1440, min: 1 / 1440, h: 1 / 24, d: 1, w: 7, mo: 30, y: 365 }
+const MONTHS = { jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5, jul: 6, aug: 7, sep: 8, oct: 9, nov: 10, dec: 11 }
+const strip = (c) => c.replace(/<br\s*\/?>/g, '; ').replace(/!?\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/<[^>]+>/g, '').replace(/\*\*/g, '').replace(/[🔒🛂🇺🇸🎓🔥✅❌]/gu, '').trim()
+
+/** Days since posted, from "5m", "3d", "2w", "1mo" or "Dec 02". */
+function ageDays(text, now) {
+  const t = text.trim().toLowerCase()
+  const rel = t.match(/^(\d+)\s*(min|mo|m|h|d|w|y)\b/)
+  if (rel) return Number(rel[1]) * AGE_UNITS[rel[2]]
+  const abs = t.match(/^([a-z]{3})\w*\s+(\d{1,2})/)
+  if (abs && abs[1] in MONTHS) {
+    const d = new Date(now); const y = d.getUTCFullYear()
+    let when = Date.UTC(y, MONTHS[abs[1]], Number(abs[2]))
+    if (when > now + 86400000) when = Date.UTC(y - 1, MONTHS[abs[1]], Number(abs[2]))
+    return (now - when) / 86400000
+  }
+  return null
+}
+
+/** Any GitHub markdown job table: columns are found by their header names. */
 export function parseMarkdownTable(text, list, now = Date.now()) {
   const out = []
+  let cols = null
+  let lastCompany = ''
   for (const line of text.split('\n')) {
-    // speedyapply READMEs link to the other files at the top; table rows start with '| <a'
-    if (!line.startsWith('| <a') && !line.startsWith('| **')) continue
-    const cells = line.split(' | ').map((c) => c.replace(/^\|\s*|\s*\|$/g, '').trim())
-    if (cells.length < 4) continue
-    const company = (cells[0].match(/<strong>(.*?)<\/strong>/)?.[1] ?? cells[0].replace(/<[^>]+>|\*\*/g, '')).trim()
-    const title = cells[1].replace(/<[^>]+>/g, '').trim()
-    const location = cells[2].replace(/<br\s*\/?>/g, '; ').replace(/<[^>]+>/g, '').trim()
-    const hrefs = [...line.matchAll(/href="([^"]+)"/g)].map((m) => m[1])
+    if (!line.trim().startsWith('|')) { cols = cols && line.trim() === '' ? cols : cols; continue }
+    const cells = line.trim().replace(/^\||\|$/g, '').split('|').map((c) => c.trim())
+    const lower = cells.map((c) => strip(c).toLowerCase())
+    if (lower.includes('company') && lower.some((c) => /^(role|position|job title|title)$/.test(c))) {
+      cols = {
+        company: lower.indexOf('company'),
+        title: lower.findIndex((c) => /^(role|position|job title|title)$/.test(c)),
+        location: lower.findIndex((c) => /location/.test(c)),
+        age: lower.findIndex((c) => /^(age|posted|date posted|date)$/.test(c)),
+      }
+      continue
+    }
+    if (!cols || /^:?-{3,}/.test(cells[0])) continue
+    let company = strip(cells[cols.company] ?? '')
+    if (/^↳$/.test(company) || company === '') company = lastCompany
+    else lastCompany = company
+    const title = strip(cells[cols.title] ?? '')
+    const hrefs = [...line.matchAll(/(?:href="|\]\()(https?:\/\/[^")\s]+)/g)].map((m) => m[1])
+    // The apply link is the last link in the row (the company link comes first).
     const applyUrl = hrefs[hrefs.length - 1]
-    if (!applyUrl || hrefs.length < 2) continue
-    const age = cells[cells.length - 1].match(/^(\d+)\s*(mo|h|d|w|y)/)
-    const days = age ? Number(age[1]) * AGE_UNITS[age[2]] : null
+    if (!company || !title || !applyUrl || /🔒/u.test(line)) continue
+    const days = cols.age >= 0 ? ageDays(strip(cells[cols.age] ?? ''), now) : null
     if (days != null && days > MAX_AGE_DAYS) continue
     out.push({
       sourceJobId: `${list.id}-${applyUrl}`,
       companyName: company,
       title,
-      location,
+      location: cols.location >= 0 ? strip(cells[cols.location] ?? '') : '',
       applyUrl,
       sourceUrl: applyUrl,
       description: '',

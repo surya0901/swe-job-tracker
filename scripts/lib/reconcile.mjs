@@ -32,6 +32,8 @@ export function legacyJobIdFor(source, sourceJobId) {
 export function normalizeJob({ company, source, raw, nowIso, previousById }) {
   const id = jobIdFor(source, raw.sourceJobId)
   const previous = previousById.get(id) ?? previousById.get(legacyJobIdFor(source, raw.sourceJobId))
+  // A posting whose detail we skipped (already known) keeps its previous description.
+  if (!raw.description && previous?.description) raw = { ...raw, description: previous.description }
   const eligibility = classifyEligibility({ title: raw.title, description: raw.description })
   // Community lists only carry new grad roles, so "no signal in the title" means new grad here.
   if (raw.newGradListed && eligibility.category === 'possibly_eligible') {

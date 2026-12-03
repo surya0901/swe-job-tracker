@@ -14,7 +14,7 @@ const DETAIL_CONCURRENCY = 5
 
 export async function fetchWorkdayJobs(
   { tenant, wd, site },
-  { queries = QUERIES, maxPages = MAX_PAGES_PER_QUERY, maxDetails = MAX_DETAIL_FETCHES, skipSourceIds = null, titleGate = null } = {},
+  { queries = QUERIES, maxPages = MAX_PAGES_PER_QUERY, maxDetails = MAX_DETAIL_FETCHES, skipSourceIds = null, titleGate = null, knownPaths = null } = {},
 ) {
   const base = `https://${tenant}.${wd}.myworkdayjobs.com/wday/cxs/${tenant}/${site}`
   const candidatesByPath = new Map()
@@ -65,8 +65,10 @@ export async function fetchWorkdayJobs(
   // processed, so a 1-minute poll only spends detail requests on new ones.
   // Titles that would be dropped anyway (sales, senior, intern...) never cost a detail request.
   const candidates = [...candidatesByPath.values()].filter((j) => !skipSourceIds?.has(j.externalPath) && (!titleGate || titleGate(j.title ?? '')))
-  const toFetchDetails = candidates.slice(0, maxDetails)
-  const detailCoverageComplete = candidates.length <= maxDetails
+  // Postings we already have a description for (from the previous run) skip the detail request.
+  const needDetail = candidates.filter((j) => !knownPaths?.has(j.externalPath))
+  const toFetchDetails = needDetail.slice(0, maxDetails)
+  const detailCoverageComplete = needDetail.length <= maxDetails
 
   const details = await mapWithConcurrency(toFetchDetails, DETAIL_CONCURRENCY, async (job) => {
     try {

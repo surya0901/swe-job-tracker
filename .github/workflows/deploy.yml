@@ -79,7 +79,11 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add public/data
           git diff --staged --quiet || git commit -m "chore: update collected job data"
-          git push
+          # Other workflows (discovery) and code pushes can land while this runs.
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main && git push && break
+            sleep 5
+          done
 
       - uses: actions/upload-pages-artifact@v3
         with:

@@ -8,6 +8,15 @@ import { detectCountry, detectLocationScope, detectWorkArrangement } from './geo
 
 import { sourceKey, legacySourceKey } from './sourceKey.mjs'
 
+// Priority: New Jersey first (where you live), then big name companies, then NYC metro.
+const NJ = /\b(new jersey|NJ)\b|jersey city|newark|princeton|hoboken|iselin|edison|piscataway|new brunswick|woodbridge|parsippany|morristown|basking ridge|warren|bridgewater|holmdel|red bank|rahway|summit|whippany|berkeley heights|mahwah|paramus|secaucus|weehawken|mount laurel|camden|trenton|somerset|plainsboro|florham park|murray hill/i
+const NYC = /\bnew york\b|\bNYC\b|\bNY\b|brooklyn|manhattan|philadelphia|stamford|white plains/i
+export function priorityOf(companyName, location) {
+  const nj = NJ.test(location ?? '')
+  const top = isTopCompany(companyName)
+  return { isNJ: nj, priority: (nj ? 3 : 0) + (top ? 3 : 0) + (!nj && NYC.test(location ?? '') ? 1 : 0) }
+}
+
 const slug = (name) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')
 // Stored descriptions are excerpts: the full text is one click away on the
 // posting, and full text for every job made the published dataset too big.
@@ -31,7 +40,14 @@ export function normalizeJob({ company, source, raw, nowIso, previousById }) {
     eligibility.evidence = [`Listed as a new grad role on ${raw.listedOn ?? 'a community new grad list'}.`]
   }
   const companyName = raw.companyName || company.name
+  if (raw.internListed && eligibility.category === 'possibly_eligible') {
+    eligibility.category = 'internship'
+    eligibility.reviewState = 'auto'
+    eligibility.evidence = [`Listed as an internship on ${raw.listedOn ?? 'a community internship list'}.`]
+  }
   return {
+    ...priorityOf(companyName, raw.location),
+    jobType: eligibility.category === 'internship' ? 'internship' : 'full_time',
     id,
     companyId: raw.companyName ? slug(raw.companyName) : company.companyId,
     // Which source run is responsible for this job (closing rules use it).

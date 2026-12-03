@@ -8,6 +8,7 @@ const ELIGIBILITY_LABELS = {
   rotational_tdp: 'Rotational/TDP',
   explicit_new_grad: 'Explicit new grad',
   entry_level: 'Entry level',
+  internship: 'Internship',
   possibly_eligible: 'Possibly eligible — review requirements',
 }
 

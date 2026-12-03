@@ -38,6 +38,8 @@ const EMPTY_FILTERS = {
   // to see everything collected.
   topOnly: true,
   roleFamily: 'All',
+  // All companies are shown; New Jersey and big companies are sorted first.
+  companyScope: 'All',
 }
 const FILTERS_STORAGE_KEY = 'swe-tracker:filters:v1'
 
@@ -66,14 +68,14 @@ export default function App() {
 
   const [userData, setUserData] = useState(() => loadUserData())
 
-  const [activeView, setActiveView] = useState('big')
+  const [activeView, setActiveView] = useState('fulltime')
   const [boardView, setBoardView] = useState('kanban')
   const [selectedJobId, setSelectedJobId] = useState(null)
   const [showAddModal, setShowAddModal] = useState(false)
 
   const [search, setSearch] = useState('')
   const [filters, setFilters] = useState(loadSavedFilters)
-  const [sortKey, setSortKey] = useState('relevance')
+  const [sortKey, setSortKey] = useState('priority')
   const [page, setPage] = useState(1)
   const [refreshMessage, setRefreshMessage] = useState(null)
 
@@ -210,7 +212,7 @@ export default function App() {
     [allJobs],
   )
 
-  const isOpenings = activeView === 'big' || activeView === 'newgrad'
+  const isOpenings = activeView === 'fulltime' || activeView === 'internships'
   const activeJobs = isOpenings ? openJobs : trackedJobs
 
   // Country/posted-date filters are discovery filters for browsing the
@@ -218,7 +220,7 @@ export default function App() {
   // job the user actually chose to track, regardless of where it is or
   // when it was posted.
   const effectiveFilters = useMemo(() => {
-    if (isOpenings) return { ...filters, topOnly: false, tier: activeView === 'big' ? 'top' : 'other' }
+    if (isOpenings) return { ...filters, topOnly: false, tier: filters.companyScope ?? 'All', jobType: activeView === 'internships' ? 'internship' : 'full_time' }
     const {
       locationScope: _locationScope,
       includeUnknownLocations: _includeUnknownLocations,
@@ -226,6 +228,7 @@ export default function App() {
       includeNeedsReview: _includeNeedsReview,
       topOnly: _topOnly,
       roleFamily: _roleFamily,
+      companyScope: _companyScope,
       ...rest
     } = filters
     return { ...rest, includeNeedsReview: true } // Tracker always shows everything the user tracked
@@ -253,13 +256,13 @@ export default function App() {
     () =>
       openJobs
         .filter((j) => newJobIds.has(j.id) && isAlertWorthy(j))
-        .sort((a, b) => Number(!!b.isTopCompany) - Number(!!a.isTopCompany)),
+        .sort((a, b) => (b.priority ?? 0) - (a.priority ?? 0) || Number(!!b.isTopCompany) - Number(!!a.isTopCompany)),
     [openJobs, newJobIds],
   )
   const newCounts = useMemo(
     () => ({
-      big: alertJobs.filter((j) => j.isTopCompany).length,
-      newgrad: alertJobs.filter((j) => !j.isTopCompany).length,
+      fulltime: alertJobs.filter((j) => j.jobType !== 'internship').length,
+      internships: alertJobs.filter((j) => j.jobType === 'internship').length,
     }),
     [alertJobs],
   )
@@ -426,7 +429,7 @@ export default function App() {
               shows jobs you've actually chosen to track.
             </p>
             <button
-              onClick={() => setActiveView('newgrad')}
+              onClick={() => setActiveView('fulltime')}
               className="mt-2 rounded-md bg-indigo-500 px-4 py-2 text-sm font-medium text-white hover:bg-indigo-400"
             >
               Browse openings

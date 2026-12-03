@@ -1,8 +1,8 @@
 import { STALE_THRESHOLD_MS } from '../lib/constants'
 
 const VIEWS = [
-  { key: 'big', label: 'Big companies' },
-  { key: 'newgrad', label: 'New grad tech' },
+  { key: 'fulltime', label: 'Full-time & rotational' },
+  { key: 'internships', label: 'Internships' },
   { key: 'tracker', label: 'Tracker' },
   { key: 'alerts', label: 'Alerts' },
   { key: 'directory', label: 'Directory' },
@@ -31,10 +31,10 @@ export default function TopBar({
         <div className="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
           <div className="max-w-2xl">
             <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-zinc-500">
-              Early-career software &amp; tech ops
+              Early-career software, AI, data &amp; IT
             </p>
             <h1 className="mt-1.5 text-[34px] font-medium leading-[1.1] text-zinc-50">
-              SWE New Grad &amp; Rotational Program Tracker
+              New Grad, Rotational &amp; Internship Tracker
             </h1>
             {meta && stats && (
               <p className="mt-3 text-sm leading-relaxed text-zinc-400">
@@ -42,7 +42,7 @@ export default function TopBar({
                 <span className="font-medium text-zinc-200">{stats.employersWithOpenings}</span> employers,{' '}
                 <span className="font-medium text-zinc-200">{meta.counts.supportedEarlyCareerJobs}</span> clearly
                 early-career.
-                {(activeView === 'big' || activeView === 'newgrad' || activeView === 'tracker') && ` ${stats.resultsAfterFilters} shown with current filters.`}
+                {(activeView === 'fulltime' || activeView === 'internships' || activeView === 'tracker') && ` ${stats.resultsAfterFilters} shown with current filters.`}
               </p>
             )}
           </div>

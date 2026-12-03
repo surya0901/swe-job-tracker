@@ -241,8 +241,6 @@ function findRequiredYearsClause(description) {
 
 const HARD_EXCLUDE_TITLE = [
   { re: /\b(part[\s-]?time|temporary|temp|contract(or)?|fixed[\s-]term|seasonal)\b/i, reason: 'Title indicates a part-time, temporary or contract role, not full-time.' },
-  { re: /\bintern(ship)?\b/i, reason: 'Title indicates an internship, not a full-time role.' },
-  { re: /\bco-?op\b/i, reason: 'Title indicates a co-op, not a full-time role.' },
   {
     re: /\b(senior|sr\.?|staff|principal|distinguished|lead|architect|fellow)\b/i,
     reason: 'Title indicates a senior/lead-level role.',
@@ -256,6 +254,10 @@ const HARD_EXCLUDE_TITLE = [
 ]
 
 const ROTATIONAL_SIGNAL = PROGRAM_TITLE
+
+// Internships and co-ops are tracked too, in their own section.
+export const INTERNSHIP_TITLE = /\b(intern(ship)?s?|co-?op|summer (analyst|associate|engineer|program)|apprentice(ship)?|extern(ship)?)\b/i
+export const isInternshipTitle = (title) => INTERNSHIP_TITLE.test(title ?? '')
 
 const NEW_GRAD_TITLE_SIGNAL = [/new grad/i, /university grad/i, /college grad/i, /class of \d{4}/i, /new college grad/i, /recent grad/i, /\bcampus\b/i, /early[\s-]?career/i, /early talent/i, /emerging talent/i, /graduate (program|scheme|hire|analyst|engineer|developer)/i, /\b20(2[6-9])\b/]
 
@@ -316,6 +318,17 @@ export function classifyEligibility({ title, description = '' }) {
       reviewState: 'auto',
       evidence: ['Posting explicitly redirects or excludes new grads/interns from applying via this listing (our assessment).'],
       excerpts: [exclusionClause],
+    }
+  }
+
+  if (isInternshipTitle(title)) {
+    return {
+      category: 'internship',
+      softwareRelevance: softwareRelevance.relevance,
+      roleFamily: softwareRelevance.roleFamily,
+      reviewState: softwareRelevance.relevance === 'uncertain' ? 'needs_review' : 'auto',
+      evidence: ['Title indicates an internship or co-op (our assessment).'],
+      excerpts: [],
     }
   }
 

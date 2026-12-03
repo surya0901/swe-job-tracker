@@ -3,7 +3,7 @@ import { isAlertWorthy, buildAlertMessage } from '../scripts/lib/alerts.mjs'
 import { classifyEligibility } from '../scripts/lib/eligibility.mjs'
 import { isTopCompany } from '../scripts/bigCompanies.mjs'
 import { deliver, configuredChannels, headerText } from '../scripts/lib/notify.mjs'
-import { runWatch, emptyState } from '../scripts/lib/watch.mjs'
+import { runWatch, emptyState, RULES_VERSION } from '../scripts/lib/watch.mjs'
 import { detectLocationScope } from '../scripts/lib/geography.mjs'
 
 const base = {
@@ -152,7 +152,7 @@ describe('runWatch', () => {
   })
 
   it('does not mark a role seen when delivery fails, so it is retried', async () => {
-    const state = { seen: {}, companies: { 'jane-street': true }, updatedAt: null }
+    const state = { seen: {}, companies: { 'jane-street': RULES_VERSION }, updatedAt: null }
     const bad = vi.fn(async () => ({ ok: false, status: 500 }))
     const r = await runWatch({
       candidates: [['Jane Street', 'Quant/Trading', []]],
@@ -169,5 +169,22 @@ describe('runWatch', () => {
 describe('geography: more countries', () => {
   it('treats Taiwan as international, not unknown', () => {
     expect(detectLocationScope('Taiwan')).toBe('International')
+  })
+
+  const env = { NTFY_TOPIC: 'topic' }
+  const ok = async () => ({ ok: true, status: 200 })
+  it('re-baselines silently when the inclusion rules change, so a rule change never floods alerts', async () => {
+    const old = { seen: {}, companies: { 'jane-street': true }, updatedAt: null }
+    const r = await runWatch({ candidates: [['Jane Street', 'Quant/Trading', []]], state: old, env, fetchImpl: ok, collect: fakeCollect([raw('5', 'Software Engineer Intern, Summer 2027')]) })
+    expect(r.alerts).toHaveLength(0)
+    expect(r.summary.baselined).toBe(1)
+  })
+
+  it('alerts on internships once baselined, and sections them in the message', async () => {
+    const state = { seen: {}, companies: { 'jane-street': RULES_VERSION }, updatedAt: null }
+    const r = await runWatch({ candidates: [['Jane Street', 'Quant/Trading', []]], state, env, fetchImpl: ok, collect: fakeCollect([raw('6', 'Software Engineer Intern, Summer 2027'), raw('7', 'Software Engineer, New Grad')]) })
+    expect(r.alerts).toHaveLength(2)
+    const msg = buildAlertMessage(r.alerts)
+    expect(msg.text.indexOf('Full-time and rotational')).toBeLessThan(msg.text.indexOf('Internships'))
   })
 })

@@ -72,8 +72,10 @@ describe('classifyEligibility: description-aware classification', () => {
     expect(result.category).toBe('rotational_tdp')
   })
 
-  it('excludes internships', () => {
-    expect(classifyEligibility({ title: 'Software Engineering Intern', description: '' }).category).toBe('excluded')
+  it('tracks internships in their own category', () => {
+    expect(classifyEligibility({ title: 'Software Engineering Intern', description: '' }).category).toBe('internship')
+    expect(classifyEligibility({ title: 'Senior Software Engineering Intern', description: '' }).category).toBe('excluded')
+    expect(classifyEligibility({ title: 'Marketing Intern', description: '' }).category).toBe('excluded')
   })
 
   it('excludes senior/staff/lead/principal titles', () => {

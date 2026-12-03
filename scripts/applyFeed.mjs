@@ -25,11 +25,11 @@ const feed = jobs.filter(good).map((j) => {
   const posted = j.postedAt ?? j.firstSeenAt;
   const tier = isTarget(j.companyName) ? 'target' : j.isTopCompany ? 'big' : 'other';
   const ageDays = Math.max(0, Math.floor((now - new Date(posted).getTime()) / 86_400_000));
-  return { id: j.id, company: j.companyName, title: j.title, location: j.location, url: j.applyUrl, posted, ageDays, eligibility: j.eligibility, programType: j.programType, family: j.roleFamily ?? 'swe', tier };
+  return { id: j.id, company: j.companyName, title: j.title, location: j.location, url: j.applyUrl, posted, ageDays, eligibility: j.eligibility, programType: j.programType, family: j.roleFamily ?? 'swe', jobType: j.jobType ?? (j.eligibility === 'internship' ? 'internship' : 'full_time'), isNJ: Boolean(j.isNJ), tier };
 });
-// Freshness matters most (early applicants get read), with a head start for
-// your target companies and other big names.
+// New Jersey and big companies first, then freshness (early applicants get read).
 const boost = { target: 10, big: 5, other: 0 };
-feed.sort((a, b) => (a.ageDays - boost[a.tier]) - (b.ageDays - boost[b.tier]));
+const score = (j) => j.ageDays - boost[j.tier] - (j.isNJ ? 12 : 0);
+feed.sort((a, b) => score(a) - score(b));
 writeFileSync('public/data/apply-feed.json', JSON.stringify({ generatedAt: new Date().toISOString(), jobs: feed }));
-console.log(`apply-feed: ${feed.length} roles (${feed.filter((j) => j.tier === 'target').length} at target companies)`);
+console.log(`apply-feed: ${feed.length} roles (${feed.filter((j) => j.jobType === 'internship').length} internships, ${feed.filter((j) => j.isNJ).length} in NJ, ${feed.filter((j) => j.tier === 'target').length} at target companies)`);

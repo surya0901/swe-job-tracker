@@ -2,6 +2,7 @@ import { STATUSES } from '../lib/constants'
 import { describePosted, formatExactDate } from '../lib/formatDate'
 
 const SORT_OPTIONS = [
+  { value: 'priority', label: 'NJ and big companies first' },
   { value: 'relevance', label: 'Rotational/TDP first' },
   { value: 'posted', label: 'Recently posted' },
   { value: 'firstSeen', label: 'Newest discovered' },
@@ -14,6 +15,7 @@ const ELIGIBILITY_LABELS = {
   rotational_tdp: 'Rotational/TDP',
   explicit_new_grad: 'New grad',
   entry_level: 'Entry level',
+  internship: 'Internship',
   possibly_eligible: 'Review requirements',
 }
 
@@ -108,6 +110,7 @@ export default function JobTable({
                         </span>
                       )}
                       {job.companyName}
+                      {job.isNJ && <span className="ml-1.5 rounded bg-emerald-500/15 px-1.5 py-0.5 text-[10px] font-semibold text-emerald-300">NJ</span>}
                     </button>
                   </td>
                   <td className="px-4 py-3 text-zinc-400">{job.title}</td>

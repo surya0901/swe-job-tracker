@@ -12,6 +12,11 @@ import { isTopCompany } from '../bigCompanies.mjs'
 
 const SEEN_TTL_MS = 21 * 24 * 60 * 60 * 1000
 
+// Bump when the inclusion rules change (new families, internships, new sources).
+// The first pass under new rules records everything it sees without alerting,
+// so a rule change never floods you with postings that were already up.
+export const RULES_VERSION = '2026-12-02-interns-alltech'
+
 export function emptyState() {
   // seen: jobId -> ISO time last observed. companies: companyIds we have
   // already baselined (their first-ever poll alerts nothing).
@@ -64,7 +69,8 @@ export async function runWatch({
       failing.push({ name: result.name, error: result.error })
       continue
     }
-    const firstPoll = !baselined[result.companyId]
+    // Per company: a source is baselined under the current rules the first time it answers.
+    const firstPoll = baselined[result.companyId] !== RULES_VERSION
     for (const raw of result.rawJobs) {
       if (!raw.title) continue
       const job = normalizeJob({ company: result, source: result.source, raw, nowIso, previousById: new Map() })
@@ -75,12 +81,17 @@ export async function runWatch({
         continue
       }
       const dupe = keys[urlKey(job.applyUrl)] || keys[titleKey(job.companyName, job.title)]
-      keys[urlKey(job.applyUrl)] = keys[titleKey(job.companyName, job.title)] = nowIso
-      if (firstPoll || dupe) baselineIds.push(job.id)
-      else if (isAlertWorthy(job)) newWorthy.push(job)
-      else newOther.push(job.id)
+      const markKeys = () => (keys[urlKey(job.applyUrl)] = keys[titleKey(job.companyName, job.title)] = nowIso)
+      if (firstPoll || dupe) {
+        baselineIds.push(job.id)
+        markKeys()
+      } else if (isAlertWorthy(job)) newWorthy.push(job)
+      else {
+        newOther.push(job.id)
+        markKeys()
+      }
     }
-    baselined[result.companyId] = true
+    baselined[result.companyId] = RULES_VERSION
   }
 
   for (const id of [...baselineIds, ...newOther]) seen[id] = nowIso
@@ -89,7 +100,11 @@ export async function runWatch({
   if (newWorthy.length > 0) {
     const message = buildAlertMessage(newWorthy, { siteUrl })
     delivery = await deliver(message, env, fetchImpl)
-    if (delivery.delivered.length > 0) for (const job of newWorthy) seen[job.id] = nowIso
+    if (delivery.delivered.length > 0)
+      for (const job of newWorthy) {
+        seen[job.id] = nowIso
+        keys[urlKey(job.applyUrl)] = keys[titleKey(job.companyName, job.title)] = nowIso
+      }
   }
 
   // Keep refreshing timestamps of what we still see; expire the rest.

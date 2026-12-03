@@ -53,6 +53,20 @@ export default function FilterBar({
 
       {showDateFilters && (
         <select
+          aria-label="Which companies"
+          value={filters.companyScope ?? 'All'}
+          onChange={(e) => update('companyScope', e.target.value)}
+          className="rounded-md border border-zinc-700 bg-zinc-900 px-2 py-1.5 text-sm text-zinc-200 focus:border-indigo-500 focus:outline-none"
+        >
+          <option value="All">All companies</option>
+          <option value="top_or_nj">Big companies + New Jersey</option>
+          <option value="nj">New Jersey only</option>
+          <option value="top">Big companies only</option>
+        </select>
+      )}
+
+      {showDateFilters && (
+        <select
           aria-label="Filter by role family"
           value={filters.roleFamily}
           onChange={(e) => update('roleFamily', e.target.value)}

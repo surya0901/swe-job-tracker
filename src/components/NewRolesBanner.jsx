@@ -8,9 +8,11 @@ export default function NewRolesBanner({ jobs, onOpen, onDismiss, onShowPage }) 
     typeof Notification === 'undefined' ? 'unsupported' : Notification.permission,
   )
   if (!jobs.length) return null
-  const big = jobs.filter((j) => j.isTopCompany)
-  const small = jobs.filter((j) => !j.isTopCompany)
-  const shown = [...big, ...small].slice(0, 6)
+  // "big" = full-time and rotational, "small" = internships (names kept short).
+  const big = jobs.filter((j) => j.jobType !== 'internship')
+  const small = jobs.filter((j) => j.jobType === 'internship')
+  const nj = jobs.filter((j) => j.isNJ)
+  const shown = jobs.slice(0, 6) // already sorted NJ and big companies first
 
   const ask = async () => {
     try {
@@ -31,13 +33,14 @@ export default function NewRolesBanner({ jobs, onOpen, onDismiss, onShowPage }) 
             {jobs.length} new role{jobs.length === 1 ? '' : 's'} since you last looked
           </h2>
           <p className="mt-0.5 text-sm text-zinc-400">
-            <button onClick={() => onShowPage('big')} className="underline-offset-2 hover:text-zinc-100 hover:underline">
-              {big.length} at big companies
+            <button onClick={() => onShowPage('fulltime')} className="underline-offset-2 hover:text-zinc-100 hover:underline">
+              {big.length} full-time or rotational
             </button>
             {' and '}
-            <button onClick={() => onShowPage('newgrad')} className="underline-offset-2 hover:text-zinc-100 hover:underline">
-              {small.length} new grad elsewhere
+            <button onClick={() => onShowPage('internships')} className="underline-offset-2 hover:text-zinc-100 hover:underline">
+              {small.length} internship{small.length === 1 ? '' : 's'}
             </button>
+            {nj.length > 0 && <span className="text-emerald-300">{` (${nj.length} in New Jersey)`}</span>}
             . Apply early, these fill fast.
           </p>
         </div>

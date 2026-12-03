@@ -17,6 +17,7 @@ export function filterJobs(
     topOnly,
     tier,
     roleFamily,
+    jobType,
   },
 ) {
   const now = Date.now()
@@ -30,6 +31,10 @@ export function filterJobs(
     // smaller employers). Jobs without the flag count as not top tier.
     if (tier === 'top' && !job.isTopCompany) return false
     if (tier === 'other' && job.isTopCompany) return false
+    if (tier === 'nj' && !job.isNJ) return false
+    if (tier === 'top_or_nj' && !job.isNJ && !job.isTopCompany) return false
+    // Internships and full-time roles live on separate pages.
+    if (jobType && (job.jobType ?? 'full_time') !== jobType) return false
     // Jobs collected before roleFamily existed are software roles.
     if (roleFamily && roleFamily !== 'All' && (job.roleFamily ?? 'swe') !== roleFamily) return false
     // "Posting is open" (status) and "candidate is eligible" are kept as
@@ -99,6 +104,12 @@ function dateSort(field, direction = 'desc') {
 const PROGRAM_PRIORITY = { rotational_tdp: 0, explicit_new_grad: 1, entry_level: 2, possibly_eligible: 3 }
 
 const SORTERS = {
+  // New Jersey and big companies first, then the freshest postings.
+  priority: (a, b) => {
+    const d = (b.priority ?? (b.isTopCompany ? 3 : 0)) - (a.priority ?? (a.isTopCompany ? 3 : 0))
+    if (d) return d
+    return dateSort('postedAt')(a, b) || dateSort('firstSeenAt')(a, b)
+  },
   relevance: (a, b) => {
     const pa = PROGRAM_PRIORITY[a.eligibility] ?? 4
     const pb = PROGRAM_PRIORITY[b.eligibility] ?? 4

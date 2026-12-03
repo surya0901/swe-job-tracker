@@ -256,7 +256,7 @@ const HARD_EXCLUDE_TITLE = [
 const ROTATIONAL_SIGNAL = PROGRAM_TITLE
 
 // Internships and co-ops are tracked too, in their own section.
-export const INTERNSHIP_TITLE = /\b(intern(ship)?s?|co-?op|summer (analyst|associate|engineer|program)|apprentice(ship)?|extern(ship)?)\b/i
+export const INTERNSHIP_TITLE = /\b(intern(ship)?s?|co-?op|summer (analyst|associate|engineer|program)|apprentice(ship)?|extern(ship)?)\b|\bsummer\b[^|]{0,20}\b20\d\d\b|\b20\d\d\b[^|]{0,6}\bsummer\b|\b(fall|spring|winter) 20\d\d\b/i
 export const isInternshipTitle = (title) => INTERNSHIP_TITLE.test(title ?? '')
 
 const NEW_GRAD_TITLE_SIGNAL = [/new grad/i, /university grad/i, /college grad/i, /class of \d{4}/i, /new college grad/i, /recent grad/i, /\bcampus\b/i, /early[\s-]?career/i, /early talent/i, /emerging talent/i, /graduate (program|scheme|hire|analyst|engineer|developer)/i, /\b20(2[6-9])\b/]

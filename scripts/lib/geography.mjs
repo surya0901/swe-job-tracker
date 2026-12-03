@@ -19,7 +19,11 @@ const US_STATE_ABBR = new Set([
 
 const COUNTRY_HINTS = [
   { re: /\b(united states|usa|u\.s\.a?\.?|us remote)\b/i, country: 'US' },
-  { re: /\b(canada)\b/i, country: 'CA' },
+  { re: /\b(canada|toronto|vancouver|montreal|ottawa|calgary|waterloo, on|ontario|british columbia|quebec)\b/i, country: 'CA' },
+  // Region words: a posting for "Europe" or "APAC" is not a US role.
+  { re: /\b(europe|emea|apac|asia|latam|latin america|middle east)\b/i, country: 'INTL' },
+  { re: /\b(portugal|lisbon|czech|prague|hungary|budapest|belgium|brussels|denmark|copenhagen|norway|oslo|finland|helsinki|austria|vienna|greece|athens|krak[oó]w|turkey|istanbul)\b/i, country: 'EU' },
+  { re: /\b(egypt|cairo|south africa|cape town|johannesburg|nigeria|lagos|kenya|nairobi|saudi|riyadh|pakistan|bangladesh|sri lanka|malaysia|kuala lumpur|indonesia|jakarta|new zealand|auckland|costa rica|noida|kolkata|ahmedabad)\b/i, country: 'OTHER' },
   { re: /\b(united kingdom|uk|england|london|scotland)\b/i, country: 'UK' },
   { re: /\b(india|bangalore|bengaluru|hyderabad|pune|gurgaon|gurugram|mumbai|chennai)\b/i, country: 'IN' },
   { re: /\b(germany|berlin|munich)\b/i, country: 'DE' },

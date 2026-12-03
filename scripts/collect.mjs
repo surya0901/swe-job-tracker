@@ -111,8 +111,13 @@ async function main() {
   const shift = Math.floor(Date.now() / (2 * 3600000)) % 3
   const coldOrdered = [...cold.slice(Math.floor((cold.length * shift) / 3)), ...cold.slice(0, Math.floor((cold.length * shift) / 3))]
   const ordered = [...hot, ...coldOrdered]
+  // Hard stop 3 minutes after the budget: a board still loading then is left for the next run.
+  const hardStop = deadline + 3 * 60000
+  const notChecked_ = (company) => ({ companyId: slugify(company[0]), name: company[0], status: 'not_checked' })
   const allResults = await mapWithConcurrency(ordered, CONCURRENCY, (company) =>
-    Date.now() > deadline ? { companyId: slugify(company[0]), name: company[0], status: 'not_checked' } : collectFromCandidate(company),
+    Date.now() > deadline
+      ? notChecked_(company)
+      : Promise.race([collectFromCandidate(company), new Promise((r) => setTimeout(() => r(notChecked_(company)), Math.max(0, hardStop - Date.now())).unref?.())]),
   )
   const notChecked = allResults.filter((r) => r.status === 'not_checked')
   const results = allResults.filter((r) => r.status !== 'not_checked')
@@ -145,11 +150,20 @@ async function main() {
   }
 
   // Drop community-list copies of jobs we already fetched from the employer directly.
-  const directUrls = new Set(freshJobs.filter((j) => j.sourceAdapter !== 'community').map((j) => urlKey(j.applyUrl)))
-  const directTitles = new Set(freshJobs.filter((j) => j.sourceAdapter !== 'community').map((j) => titleKey(j.companyName, j.title)))
+  // A direct job that also shows up on a community list is marked, so the UI can
+  // point out roles most students never see (found only on the employer's board).
+  const direct = freshJobs.filter((j) => j.sourceAdapter !== 'community')
+  const directUrls = new Map(direct.map((j) => [urlKey(j.applyUrl), j]))
+  const directTitles = new Map(direct.map((j) => [titleKey(j.companyName, j.title), j]))
+  for (const j of direct) j.onCommunityLists = false
   for (let i = freshJobs.length - 1; i >= 0; i--) {
     const j = freshJobs[i]
-    if (j.sourceAdapter === 'community' && (directUrls.has(urlKey(j.applyUrl)) || directTitles.has(titleKey(j.companyName, j.title)))) freshJobs.splice(i, 1)
+    if (j.sourceAdapter !== 'community') continue
+    const twin = directUrls.get(urlKey(j.applyUrl)) ?? directTitles.get(titleKey(j.companyName, j.title))
+    if (twin) {
+      twin.onCommunityLists = true
+      freshJobs.splice(i, 1)
+    }
   }
   // And copies of one job across several community lists (lists are in priority order, first wins).
   const seenCommunity = new Set()
@@ -300,7 +314,7 @@ async function main() {
   }
 }
 
-main().catch((err) => {
+main().then(() => process.exit(process.exitCode ?? 0)).catch((err) => {
   console.error('Collector crashed:', err)
   process.exitCode = 1
 })

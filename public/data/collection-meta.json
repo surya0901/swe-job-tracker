@@ -1,31 +1,31 @@
 {
-  "lastRunAt": "2026-12-03T05:39:19.602Z",
-  "lastSuccessAt": "2026-12-03T05:39:19.602Z",
+  "lastRunAt": "2026-12-03T06:07:59.990Z",
+  "lastSuccessAt": "2026-12-03T06:07:59.990Z",
   "lastRunPublished": true,
   "counts": {
-    "totalCompanies": 339,
-    "connectedCompanies": 112,
-    "fullyCheckedCompanies": 89,
-    "partiallyCheckedCompanies": 23,
+    "totalCompanies": 353,
+    "connectedCompanies": 99,
+    "fullyCheckedCompanies": 81,
+    "partiallyCheckedCompanies": 18,
     "manualCompanies": 45,
-    "failingCompanies": 37,
-    "openJobs": 11802,
-    "closedJobs": 1110,
-    "supportedEarlyCareerJobs": 2952,
-    "uncertainJobs": 5335,
-    "softwareRotationalJobs": 73
+    "failingCompanies": 47,
+    "openJobs": 11826,
+    "closedJobs": 1115,
+    "supportedEarlyCareerJobs": 2940,
+    "uncertainJobs": 5367,
+    "softwareRotationalJobs": 72
   },
   "history": [
     {
-      "startedAt": "2026-12-03T05:11:18.247Z",
-      "finishedAt": "2026-12-03T05:39:19.602Z",
+      "startedAt": "2026-12-03T05:39:58.298Z",
+      "finishedAt": "2026-12-03T06:07:59.990Z",
       "published": true,
       "skippedReason": null,
       "companiesAttempted": 4016,
-      "companiesConnected": 112,
-      "companiesFailing": 37,
+      "companiesConnected": 99,
+      "companiesFailing": 47,
       "manualCompanies": 45,
-      "openJobsThisRun": 11802,
+      "openJobsThisRun": 11826,
       "sources": [
         {
           "companyId": "dtcc",
@@ -44,18 +44,17 @@
         {
           "companyId": "tiaa",
           "name": "TIAA",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
               "tenant": "tiaa",
               "wd": "wd1",
               "site": "Search",
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:tiaa -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "amazon",
@@ -1199,21 +1198,6 @@
           "error": "workday:intel -> HTTP 429"
         },
         {
-          "companyId": "mastercard",
-          "name": "Mastercard",
-          "status": "connected",
-          "attempts": [
-            {
-              "adapter": "workday",
-              "tenant": "mastercard",
-              "wd": "wd1",
-              "site": "CorporateCareers",
-              "ok": true
-            }
-          ],
-          "error": null
-        },
-        {
           "companyId": "cisco",
           "name": "Cisco",
           "status": "source_failing",
@@ -1244,36 +1228,6 @@
             }
           ],
           "error": "workday:ebay -> HTTP 429"
-        },
-        {
-          "companyId": "capital-one",
-          "name": "Capital One",
-          "status": "connected",
-          "attempts": [
-            {
-              "adapter": "workday",
-              "tenant": "capitalone",
-              "wd": "wd12",
-              "site": "Capital_One",
-              "ok": true
-            }
-          ],
-          "error": null
-        },
-        {
-          "companyId": "salesforce",
-          "name": "Salesforce",
-          "status": "connected",
-          "attempts": [
-            {
-              "adapter": "workday",
-              "tenant": "salesforce",
-              "wd": "wd12",
-              "site": "External_Career_Site",
-              "ok": true
-            }
-          ],
-          "error": null
         },
         {
           "companyId": "visa",
@@ -1540,7 +1494,7 @@
               "ok": true
             }
           ],
-          "error": null
+          "error": "workday:att -> HTTP 429"
         },
         {
           "companyId": "state-street",
@@ -1588,24 +1542,6 @@
             }
           ],
           "error": null
-        },
-        {
-          "companyId": "7-eleven",
-          "name": "7-Eleven",
-          "status": "source_failing",
-          "attempts": [
-            {
-              "adapter": "workday",
-              "tenant": "my7elevenhr",
-              "wd": "wd12",
-              "site": "Careers",
-              "discovered": true,
-              "latestPostingSec": 1796253357,
-              "ok": false,
-              "error": "HTTP 429"
-            }
-          ],
-          "error": "workday:my7elevenhr -> HTTP 429"
         },
         {
           "companyId": "abacus-insights",
@@ -1665,23 +1601,6 @@
               "tenant": "abbott",
               "wd": "wd5",
               "site": "abbottcareers",
-              "discovered": true,
-              "latestPostingSec": 1796266519.942,
-              "ok": true
-            }
-          ],
-          "error": null
-        },
-        {
-          "companyId": "abbott-abbottcareers2",
-          "name": "Abbott (abbottcareers2)",
-          "status": "connected",
-          "attempts": [
-            {
-              "adapter": "workday",
-              "tenant": "abbott",
-              "wd": "wd5",
-              "site": "abbottcareers2",
               "discovered": true,
               "latestPostingSec": 1796266519.942,
               "ok": true
@@ -2012,43 +1931,6 @@
           "error": null
         },
         {
-          "companyId": "aig",
-          "name": "AIG",
-          "status": "source_failing",
-          "attempts": [
-            {
-              "adapter": "workday",
-              "tenant": "aig",
-              "wd": "wd1",
-              "site": "aig",
-              "discovered": true,
-              "nj": true,
-              "latestPostingSec": 1792540800,
-              "ok": false,
-              "error": "HTTP 429"
-            }
-          ],
-          "error": "workday:aig -> HTTP 429"
-        },
-        {
-          "companyId": "aig-early-careers",
-          "name": "AIG (early_careers)",
-          "status": "connected",
-          "attempts": [
-            {
-              "adapter": "workday",
-              "tenant": "aig",
-              "wd": "wd1",
-              "site": "early_careers",
-              "discovered": true,
-              "nj": true,
-              "latestPostingSec": 1792540800,
-              "ok": true
-            }
-          ],
-          "error": null
-        },
-        {
           "companyId": "air",
           "name": "Air",
           "status": "connected",
@@ -2088,23 +1970,6 @@
               "token": "alarmcom",
               "discovered": true,
               "latestPostingSec": 1793723417,
-              "ok": true
-            }
-          ],
-          "error": null
-        },
-        {
-          "companyId": "alberta-investment-management-corporation",
-          "name": "Alberta Investment Management Corporation",
-          "status": "connected",
-          "attempts": [
-            {
-              "adapter": "workday",
-              "tenant": "aimco",
-              "wd": "wd10",
-              "site": "AIMCoCareers",
-              "discovered": true,
-              "latestPostingSec": 1794960000,
               "ok": true
             }
           ],
@@ -2176,15 +2041,15 @@
       ]
     },
     {
-      "startedAt": "2026-12-03T04:13:06.277Z",
-      "finishedAt": "2026-12-03T04:41:51.463Z",
+      "startedAt": "2026-12-03T04:42:32.650Z",
+      "finishedAt": "2026-12-03T05:10:34.326Z",
       "published": true,
       "skippedReason": null,
       "companiesAttempted": 4015,
-      "companiesConnected": 164,
-      "companiesFailing": 105,
+      "companiesConnected": 175,
+      "companiesFailing": 107,
       "manualCompanies": 45,
-      "openJobsThisRun": 11756
+      "openJobsThisRun": 11833
     },
     {
       "startedAt": "2026-12-03T03:12:20.582Z",

@@ -19,6 +19,7 @@ import { fetchIntuitJobs } from './adapters/intuit.mjs'
 import { fetchIbmJobs } from './adapters/ibm.mjs'
 import { fetchSmartRecruitersJobs } from './adapters/smartrecruiters.mjs'
 import { fetchCommunityJobs } from './adapters/community.mjs'
+import { fetchAgentJobs } from './adapters/agent.mjs'
 import { titleWorthChecking } from './eligibility.mjs'
 
 // "full" is the thorough collection (deep paging); "watch" is the light
@@ -75,6 +76,7 @@ const ADAPTERS = {
     }),
   smartrecruiters: (source, { mode }) => fetchSmartRecruitersJobs({ token: source.token, maxPages: mode === 'watch' ? 1 : 5 }),
   community: () => fetchCommunityJobs(),
+  agent: () => fetchAgentJobs(),
   amazon: (_source, { mode }) =>
     fetchAmazonJobs({
       categories: ['software-development', 'systems-quality-security-engineering', 'machine-learning-science', 'data-science', 'solutions-architect'],

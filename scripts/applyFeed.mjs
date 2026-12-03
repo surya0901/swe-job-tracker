@@ -25,7 +25,7 @@ const feed = jobs.filter(good).map((j) => {
   const posted = j.postedAt ?? j.firstSeenAt;
   const tier = isTarget(j.companyName) ? 'target' : j.isTopCompany ? 'big' : 'other';
   const ageDays = Math.max(0, Math.floor((now - new Date(posted).getTime()) / 86_400_000));
-  return { id: j.id, company: j.companyName, title: j.title, location: j.location, url: j.applyUrl, posted, ageDays, eligibility: j.eligibility, programType: j.programType, family: j.roleFamily ?? 'swe', jobType: j.jobType ?? (j.eligibility === 'internship' ? 'internship' : 'full_time'), isNJ: Boolean(j.isNJ), tier, found: j.firstSeenAt ?? null, postedKnown: Boolean(j.postedAt), onLists: j.sourceAdapter === 'community' ? true : j.onCommunityLists ?? null, direct: j.sourceAdapter !== 'community' };
+  return { id: j.id, company: j.companyName, title: j.title, location: j.location, url: j.applyUrl, posted, ageDays, eligibility: j.eligibility, programType: j.programType, family: j.roleFamily ?? 'swe', jobType: j.jobType ?? (j.eligibility === 'internship' ? 'internship' : 'full_time'), isNJ: Boolean(j.isNJ), tier, found: j.firstSeenAt ?? null, postedKnown: Boolean(j.postedAt), onLists: j.sourceAdapter === 'community' ? true : j.onCommunityLists ?? null, direct: j.sourceAdapter !== 'community', agent: j.sourceAdapter === 'agent' };
 });
 // New Jersey and big companies first, then freshness (early applicants get read).
 const boost = { target: 10, big: 5, other: 0 };

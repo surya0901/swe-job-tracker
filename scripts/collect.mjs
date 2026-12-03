@@ -15,7 +15,7 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
-import { atsCandidateCompanies, workdayCandidateCompanies, discoveredCandidateCompanies, communityCompany, manualOnlyCompanies as manualCompanies } from './companies.mjs'
+import { atsCandidateCompanies, workdayCandidateCompanies, discoveredCandidateCompanies, communityCompany, agentCompany, manualOnlyCompanies as manualCompanies } from './companies.mjs'
 import { collectFromCandidate, slugify, sourceKey as sourceKeyOf } from './lib/sources.mjs'
 import { mapWithConcurrency } from './lib/fetchWithRetry.mjs'
 import { isTopCompany } from './bigCompanies.mjs'
@@ -30,7 +30,7 @@ const CLOSED_RETENTION_DAYS = 30
 
 // Curated companies first, then every board discovered from the community
 // lists, then the community lists themselves as a safety net.
-const allCandidateCompanies = [...atsCandidateCompanies, ...workdayCandidateCompanies, ...discoveredCandidateCompanies, communityCompany]
+const allCandidateCompanies = [...atsCandidateCompanies, ...workdayCandidateCompanies, ...discoveredCandidateCompanies, communityCompany, agentCompany]
 
 // Normalized apply URL, to drop a community-list copy of a job we already have from the employer.
 const urlKey = (u) => String(u ?? '').toLowerCase().replace(/^https?:\/\/(www\.)?/, '').replace(/[?#].*$/, '').replace(/\/(apply|application)\/?$/, '').replace(/\/$/, '')
@@ -161,13 +161,26 @@ async function main() {
   // Drop community-list copies of jobs we already fetched from the employer directly.
   // A direct job that also shows up on a community list is marked, so the UI can
   // point out roles most students never see (found only on the employer's board).
-  const direct = freshJobs.filter((j) => j.sourceAdapter !== 'community')
+  const direct = freshJobs.filter((j) => j.sourceAdapter !== 'community' && j.sourceAdapter !== 'agent')
   const directUrls = new Map(direct.map((j) => [urlKey(j.applyUrl), j]))
   const directTitles = new Map(direct.map((j) => [titleKey(j.companyName, j.title), j]))
   for (const j of direct) j.onCommunityLists = false
+  // An agent find we also crawl directly is the same job: keep the crawled copy.
+  for (let i = freshJobs.length - 1; i >= 0; i--) {
+    const j = freshJobs[i]
+    if (j.sourceAdapter === 'agent' && (directUrls.has(urlKey(j.applyUrl)) || directTitles.has(titleKey(j.companyName, j.title)))) freshJobs.splice(i, 1)
+  }
+  const agentFinds = freshJobs.filter((j) => j.sourceAdapter === 'agent')
+  for (const j of agentFinds) j.onCommunityLists = false
   for (let i = freshJobs.length - 1; i >= 0; i--) {
     const j = freshJobs[i]
     if (j.sourceAdapter !== 'community') continue
+    const agentTwin = agentFinds.find((a) => urlKey(a.applyUrl) === urlKey(j.applyUrl) || titleKey(a.companyName, a.title) === titleKey(j.companyName, j.title))
+    if (agentTwin) {
+      agentTwin.onCommunityLists = true
+      freshJobs.splice(i, 1)
+      continue
+    }
     const twin = directUrls.get(urlKey(j.applyUrl)) ?? directTitles.get(titleKey(j.companyName, j.title))
     if (twin) {
       twin.onCommunityLists = true

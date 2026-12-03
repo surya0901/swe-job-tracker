@@ -251,12 +251,20 @@ export const workdayCandidateCompanies = [
 // the community new grad lists, each verified with a live request before it
 // is written. Regenerated daily by .github/workflows/discover.yml.
 const norm = (n) => n.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]/g, '').replace(/(incorporated|inc|llc|corp|corporation|company|co|group|holdings|plc|ltd)$/, '')
-const discoveredRaw = (() => {
+const readJson = (name) => {
   try {
-    return JSON.parse(readFileSync(new URL('./data/discovered-sources.json', import.meta.url), 'utf8'))
+    return JSON.parse(readFileSync(new URL(`./data/${name}`, import.meta.url), 'utf8'))
   } catch {
     return []
   }
+}
+// Boards the Claude scout agent found on the open web are crawled like discovered ones,
+// and kept hot (checked every run) for 60 days after the agent saw them.
+const agentSources = readJson('agent-sources.json').map((d) => ({ ...d, latestPostingSec: Math.max(d.latestPostingSec ?? 0, (Date.parse(d.found ?? 0) || 0) / 1000 + 30 * 86400) }))
+const discoveredRaw = (() => {
+  const base = readJson('discovered-sources.json')
+  const seen = new Set(base.flatMap((d) => d.candidates.map((c) => `${c.adapter}:${c.token ?? c.tenant ?? c.host ?? c.site}`)))
+  return [...base, ...agentSources.filter((d) => d.candidates?.some((c) => !seen.has(`${c.adapter}:${c.token ?? c.tenant ?? c.host ?? c.site}`)))]
 })()
 export const discoveredCandidateCompanies = discoveredRaw.map((d) => [
   d.name,
@@ -270,3 +278,5 @@ export const manualOnlyCompanies = manualCompanies.filter(([name]) => !discovere
 
 // Crowdsourced new grad lists (SimplifyJobs, vanshb03, speedyapply) as one extra source.
 export const communityCompany = ['Community new grad lists', 'Community', [{ adapter: 'community', token: 'community-lists' }]]
+// Postings the Claude scout agent found on employer sites with no crawlable board.
+export const agentCompany = ['Claude scout agent', 'Agent', [{ adapter: 'agent', token: 'scout' }]]

@@ -10,6 +10,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { atsCandidateCompanies, workdayCandidateCompanies, discoveredCandidateCompanies, communityCompany } from './companies.mjs'
 import { runWatch, emptyState } from './lib/watch.mjs'
+import { isTopCompany } from './bigCompanies.mjs'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const STATE_PATH = process.env.WATCH_STATE_PATH || path.join(ROOT, '.watch', 'state.json')
@@ -53,8 +54,22 @@ async function seedFromDataset() {
   return state
 }
 
-// Every source, not only the top tier: an early-career tech role at any company is worth knowing about.
-const candidates = [...atsCandidateCompanies, ...workdayCandidateCompanies, ...discoveredCandidateCompanies, communityCompany]
+// Every source, not only the top tier. "Hot" sources are polled on every pass:
+// hand-picked companies, big companies, employers with NJ roles, and boards
+// that posted a new grad or intern role in the last 30 days. The rest are
+// split in three and take turns, so a pass stays short.
+const isHot = ([name, , cands]) => {
+  const c = cands[0] ?? {}
+  if (!c.discovered) return true
+  return isTopCompany(name) || c.nj || Date.now() / 1000 - (c.latestPostingSec ?? 0) < 30 * 86400
+}
+const allSources = [...atsCandidateCompanies, ...workdayCandidateCompanies, ...discoveredCandidateCompanies, communityCompany]
+const hot = allSources.filter(isHot)
+const cold = allSources.filter((c) => !isHot(c))
+let passNo = 0
+let candidates = hot
+const nextCandidates = () => [...hot, ...cold.filter((_, i) => i % 3 === passNo++ % 3)]
+console.log(`Sources: ${allSources.length} (${hot.length} every pass, ${cold.length} in rotation)`)
 let state = (await readJson(STATE_PATH, null)) ?? (await seedFromDataset())
 
 // --loop: keep polling for WATCH_LOOP_MINUTES (default 330, under GitHub's
@@ -69,6 +84,7 @@ let lastSiteRefresh = Date.now()
 
 async function onePass() {
   const started = Date.now()
+  candidates = nextCandidates()
   const { state: next, alerts, summary } = await runWatch({
     candidates,
     state,

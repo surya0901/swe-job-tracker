@@ -81,8 +81,8 @@ async function main() {
       let res = await fetchWithRetry(list.url, { timeoutMs: 30000 })
       if (!res.ok && list.fallback) res = await fetchWithRetry(list.fallback, { timeoutMs: 30000 })
       const text = await res.text()
-      if (list.kind === 'simplify') for (const x of JSON.parse(text)) urls.push([x.company_name, x.url, x.date_posted ?? 0])
-      else for (const m of text.matchAll(/<strong>(.*?)<\/strong>.*href="([^"]+)"><img/g)) urls.push([m[1], m[2], Date.now() / 1000])
+      if (list.kind === 'simplify') for (const x of JSON.parse(text)) urls.push([x.company_name, x.url, x.date_posted ?? 0, (x.locations ?? []).join('; ')])
+      else for (const m of text.matchAll(/<strong>(.*?)<\/strong><\/a> \| [^|]*\| ([^|]*)\|.*href="([^"]+)"><img/g)) urls.push([m[1], m[3], Date.now() / 1000, m[2]])
       console.log(`${list.label}: ok`)
     } catch (err) {
       console.log(`${list.label}: failed ${err.message}`)
@@ -95,17 +95,19 @@ async function main() {
   const curated = new Set([...atsCandidateCompanies, ...workdayCandidateCompanies].map((c) => normName(c[0])))
   const curatedKeys = new Set([...atsCandidateCompanies, ...workdayCandidateCompanies].flatMap((c) => c[2].map(candidateKey)))
   const byKey = new Map() // key -> { candidate, names: Map, latest }
-  const add = (name, cand, posted) => {
+  const NJ_RE = /\b(new jersey|NJ)\b|jersey city|newark|princeton|hoboken|iselin|piscataway|new brunswick|parsippany|morristown|basking ridge|holmdel|rahway|whippany|berkeley heights|secaucus|weehawken|florham park/i
+  const add = (name, cand, posted, where = '', njBefore = false) => {
     if (!name || !cand) return
     const key = candidateKey(cand)
     if (curatedKeys.has(key)) return
-    const e = byKey.get(key) ?? { candidate: cand, names: new Map(), latest: 0 }
+    const e = byKey.get(key) ?? { candidate: cand, names: new Map(), latest: 0, nj: false }
+    if (njBefore || NJ_RE.test(where)) e.nj = true
     e.names.set(name, (e.names.get(name) ?? 0) + 1)
     e.latest = Math.max(e.latest, posted)
     byKey.set(key, e)
   }
-  for (const [name, url, posted] of urls) add(String(name).trim(), sourceFromUrl(url), posted)
-  for (const p of previous) for (const c of p.candidates) add(p.name, c, p.latestPostingSec ?? 0)
+  for (const [name, url, posted, where] of urls) add(String(name).trim(), sourceFromUrl(url), posted, where)
+  for (const p of previous) for (const c of p.candidates) add(p.name, c, p.latestPostingSec ?? 0, '', p.nj)
 
   const entries = [...byKey.values()]
     .map((e) => ({ ...e, name: [...e.names.entries()].sort((a, b) => b[1] - a[1])[0][0] }))
@@ -128,14 +130,15 @@ async function main() {
   const companies = new Map()
   for (const e of ok.sort((a, b) => b.latest - a.latest)) {
     const k = normName(e.name)
-    const c = companies.get(k) ?? { name: e.name, latestPostingSec: e.latest, candidates: [] }
+    const c = companies.get(k) ?? { name: e.name, latestPostingSec: e.latest, nj: false, candidates: [] }
+    c.nj = c.nj || e.nj
     c.candidates.push(e.candidate)
     companies.set(k, c)
   }
   // Several boards for one company (e.g. separate early careers site) are all polled, as separate entries.
   const out = []
   for (const c of companies.values()) {
-    c.candidates.forEach((cand, i) => out.push({ name: i === 0 ? c.name : `${c.name} (${cand.site ?? cand.token ?? cand.host})`, latestPostingSec: c.latestPostingSec, candidates: [cand] }))
+    c.candidates.forEach((cand, i) => out.push({ name: i === 0 ? c.name : `${c.name} (${cand.site ?? cand.token ?? cand.host})`, latestPostingSec: c.latestPostingSec, ...(c.nj ? { nj: true } : {}), candidates: [cand] }))
   }
   out.sort((a, b) => a.name.localeCompare(b.name))
   await mkdir(path.dirname(OUT), { recursive: true })

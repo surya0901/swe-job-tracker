@@ -258,7 +258,11 @@ const discoveredRaw = (() => {
     return []
   }
 })()
-export const discoveredCandidateCompanies = discoveredRaw.map((d) => [d.name, 'Discovered', d.candidates.map((c) => ({ ...c, discovered: true }))])
+export const discoveredCandidateCompanies = discoveredRaw.map((d) => [
+  d.name,
+  'Discovered',
+  d.candidates.map((c) => ({ ...c, discovered: true, ...(d.nj ? { nj: true } : {}), latestPostingSec: d.latestPostingSec ?? 0 })),
+])
 
 // A manual-only company whose board was discovered is polled now, not listed as "check manually".
 const discoveredNames = new Set(discoveredRaw.map((d) => norm(d.name)))

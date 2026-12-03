@@ -17,7 +17,8 @@
     "adapter": "greenhouse",
     "token": "10beauty"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "1Password",
@@ -473,7 +474,8 @@
     "adapter": "smartrecruiters",
     "token": "AccelLearning"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Acceldata",
@@ -495,7 +497,8 @@
     "wd": "wd103",
     "site": "AccentureCareers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Accenture (accenturefederalservices)",
@@ -633,7 +636,8 @@
     "host": "eczy.fa.us2.oraclecloud.com",
     "site": "CX_1"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Acrisure",
@@ -847,7 +851,8 @@
     "host": "fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com",
     "site": "CX_1"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Adtran",
@@ -1200,7 +1205,8 @@
     "wd": "wd1",
     "site": "aig"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "AIG (early_careers)",
@@ -1212,7 +1218,8 @@
     "wd": "wd1",
     "site": "early_careers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "AiPrise",
@@ -1548,7 +1555,8 @@
     "wd": "wd5",
     "site": "careers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Allegion (earlytalent_careers)",
@@ -1770,7 +1778,8 @@
     "adapter": "ashby",
     "token": "alphalifesci"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "AlphaSense",
@@ -2052,7 +2061,8 @@
     "wd": "wd1",
     "site": "amentum_careers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Ameren",
@@ -2226,7 +2236,8 @@
     "wd": "wd1",
     "site": "american_red_cross_careers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Ameriprise Financial",
@@ -2294,7 +2305,8 @@
     "adapter": "smartrecruiters",
     "token": "AmNetServicesInc"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Amperesand",
@@ -2326,7 +2338,8 @@
     "wd": "wd1",
     "site": "External"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Analysys Mason",
@@ -2358,7 +2371,8 @@
     "wd": "wd12",
     "site": "ama_careers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Anaplan",
@@ -3032,7 +3046,8 @@
     "adapter": "greenhouse",
     "token": "argmax"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Argo Group",
@@ -3816,7 +3831,8 @@
     "host": "erqh.fa.us2.oraclecloud.com",
     "site": "CX_1001"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Atmos Energy",
@@ -4291,7 +4307,8 @@
     "wd": "wd1",
     "site": "abg_careers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Aviva",
@@ -4491,7 +4508,8 @@
     "wd": "wd5",
     "site": "Axos"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "AXQ Capital",
@@ -4523,7 +4541,8 @@
     "wd": "wd1",
     "site": "AzentaJobs"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Azul Systems",
@@ -4711,7 +4730,8 @@
     "wd": "wd3",
     "site": "External"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Bank of Montreal (Campus)",
@@ -4891,7 +4911,8 @@
     "wd": "wd1",
     "site": "baxter"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "BC Pensions",
@@ -4992,7 +5013,8 @@
     "wd": "wd1",
     "site": "EXTERNAL_CAREER_SITE_USA"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Becton Dickinson (US_EARLY_TALENT_SITE)",
@@ -5004,7 +5026,8 @@
     "wd": "wd1",
     "site": "US_EARLY_TALENT_SITE"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Bedrock Robotics",
@@ -5183,7 +5206,8 @@
     "adapter": "smartrecruiters",
     "token": "BEUMERGroup1"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Bevi",
@@ -5681,7 +5705,8 @@
     "wd": "wd1",
     "site": "bloomenergycareers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Bloomberg Industry Group",
@@ -5940,7 +5965,8 @@
     "host": "eofe.fa.us2.oraclecloud.com",
     "site": "CX_1001"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Boar’s Head Brand",
@@ -6434,7 +6460,8 @@
     "wd": "wd5",
     "site": "bms"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "British Columbia Investment",
@@ -6470,7 +6497,8 @@
     "wd": "wd5",
     "site": "careers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Broadview Federal Credit Union",
@@ -6766,7 +6794,8 @@
     "wd": "wd1",
     "site": "cs_careers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "C3.ai",
@@ -6800,7 +6829,8 @@
     "wd": "wd1",
     "site": "external"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "CACI (NextCenturyCorporation)",
@@ -7240,7 +7270,8 @@
     "wd": "wd1",
     "site": "CapitalHealthCareers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Capital on Tap",
@@ -7719,7 +7750,8 @@
     "wd": "wd5",
     "site": "Centene_External"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Center for Internet Security (CIS)",
@@ -8208,7 +8240,8 @@
     "wd": "wd503",
     "site": "CNI"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Chipotle Mexican Grill",
@@ -8265,7 +8298,8 @@
     "host": "fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com",
     "site": "CX_2001"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Chuck E. Cheese",
@@ -8277,7 +8311,8 @@
     "wd": "wd5",
     "site": "CEC_Careers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Church & Dwight",
@@ -8289,7 +8324,8 @@
     "wd": "wd1",
     "site": "chdcareers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "CIBC",
@@ -8423,7 +8459,8 @@
     "wd": "wd108",
     "site": "Cisive"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Citco",
@@ -9141,7 +9178,8 @@
     "host": "hcwp.fa.us2.oraclecloud.com",
     "site": "CX_1"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Cohesity",
@@ -9412,7 +9450,8 @@
     "adapter": "greenhouse",
     "token": "commvault"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Compa",
@@ -9897,7 +9936,8 @@
     "wd": "wd5",
     "site": "corteva"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Corteva (ctp)",
@@ -10307,7 +10347,8 @@
     "wd": "wd12",
     "site": "external_careers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Crown Holdings",
@@ -10528,7 +10569,8 @@
     "wd": "wd1",
     "site": "external"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "CuspAI",
@@ -10771,7 +10813,8 @@
     "wd": "wd1",
     "site": "DanaherJobs"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Dandy",
@@ -10999,7 +11042,8 @@
     "wd": "wd5",
     "site": "deckers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Dedalus",
@@ -11716,7 +11760,8 @@
     "wd": "wd1",
     "site": "Dow_Jones_Career"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "DP World",
@@ -12314,7 +12359,8 @@
     "wd": "wd1",
     "site": "EisnerAmperEarlyCareers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Ekimetrics",
@@ -13038,7 +13084,8 @@
     "wd": "wd5",
     "site": "epicorjobs"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Epiq Systems",
@@ -13176,7 +13223,8 @@
     "wd": "wd3",
     "site": "ERM_Careers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "ERPA",
@@ -13348,7 +13396,8 @@
     "wd": "wd5",
     "site": "careers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Everfox",
@@ -13537,7 +13586,8 @@
     "host": "fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com",
     "site": "CX_2"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "ExodusPoint",
@@ -14501,7 +14551,8 @@
     "wd": "wd5",
     "site": "ext"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Fiskars Group",
@@ -15452,7 +15503,8 @@
     "wd": "wd5",
     "site": "GAF_Careers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Galatea Associates",
@@ -15605,7 +15657,8 @@
     "wd": "wd5",
     "site": "GEHC_ExternalSite"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "GE Vernova",
@@ -15771,7 +15824,8 @@
     "wd": "wd5",
     "site": "gdit_earlytalent"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "General Dynamics Information Technology (external_career_site)",
@@ -15783,7 +15837,8 @@
     "wd": "wd5",
     "site": "external_career_site"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "General Dynamics UK",
@@ -15885,7 +15940,8 @@
     "wd": "wd1",
     "site": "Genesys"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Genesys (2_genesys_jobs)",
@@ -15981,7 +16037,8 @@
     "adapter": "greenhouse",
     "token": "genscript"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Gensler",
@@ -16999,7 +17056,8 @@
     "wd": "wd5",
     "site": "guardian-life-careers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Guidehouse",
@@ -17813,7 +17871,8 @@
     "wd": "wd1",
     "site": "highmark"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Hilb Group",
@@ -18032,7 +18091,8 @@
     "host": "ebwb.fa.us2.oraclecloud.com",
     "site": "CX"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Home Solutions",
@@ -18094,7 +18154,8 @@
     "host": "ibqbjb.fa.ocs.oraclecloud.com",
     "site": "Honeywell"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Honeywell Aerospace",
@@ -18303,7 +18364,8 @@
     "host": "fa-exty-saasfaprod1.fa.ocs.oraclecloud.com",
     "site": "CX_1"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "HoYoverse",
@@ -18896,7 +18958,8 @@
     "adapter": "smartrecruiters",
     "token": "iFLIP4"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "IFS",
@@ -19286,7 +19349,8 @@
     "wd": "wd1",
     "site": "IngredionCareers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Inherent",
@@ -19523,7 +19587,8 @@
     "wd": "wd1",
     "site": "careers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Integral Ad Science",
@@ -20003,7 +20068,8 @@
     "wd": "wd5",
     "site": "iron-mountain-jobs"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "ISAAC Instruments",
@@ -20508,7 +20574,8 @@
     "wd": "wd5",
     "site": "JJ"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Johnson Controls",
@@ -20590,7 +20657,8 @@
     "wd": "wd1",
     "site": "jllcareers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "JPI",
@@ -20790,7 +20858,8 @@
     "wd": "wd3",
     "site": "kantar"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Karman Industries",
@@ -21147,7 +21216,8 @@
     "wd": "wd1",
     "site": "Search"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "KLA (AnnArbor)",
@@ -21171,7 +21241,8 @@
     "wd": "wd1",
     "site": "UR"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Klaviyo",
@@ -21553,7 +21624,8 @@
     "wd": "wd5",
     "site": "KyndrylProfessionalCareers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Kyndryl (KyndrylEarlyCareers)",
@@ -21601,7 +21673,8 @@
     "wd": "wd1",
     "site": "external"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Labelbox",
@@ -21906,7 +21979,8 @@
     "adapter": "greenhouse",
     "token": "legendcareers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Léger",
@@ -21951,7 +22025,8 @@
     "wd": "wd1",
     "site": "Milestone_External"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Leidos",
@@ -21963,7 +22038,8 @@
     "wd": "wd5",
     "site": "External"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Leland",
@@ -22147,7 +22223,8 @@
     "adapter": "greenhouse",
     "token": "lgelectronics"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "LHV Bank",
@@ -22703,7 +22780,8 @@
     "adapter": "ashby",
     "token": "logiqal"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Logos Space",
@@ -22867,7 +22945,8 @@
     "adapter": "greenhouse",
     "token": "lucidmotors"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Ludo Robotics",
@@ -23160,7 +23239,8 @@
     "wd": "wd3",
     "site": "maersk_careers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Magellan Health",
@@ -23254,7 +23334,8 @@
     "adapter": "ashby",
     "token": "makai-labs"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "MakerMaker",
@@ -23457,7 +23538,8 @@
     "adapter": "smartrecruiters",
     "token": "MarlabsInc1"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Marmon Holdings",
@@ -23469,7 +23551,8 @@
     "wd": "wd501",
     "site": "Marmon_Careers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Marriott International",
@@ -23989,7 +24072,8 @@
     "adapter": "greenhouse",
     "token": "mcmastercarr"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "McWane",
@@ -24145,7 +24229,8 @@
     "wd": "wd1",
     "site": "MedtronicCareers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "MegazoneCloud",
@@ -24301,7 +24386,8 @@
     "wd": "wd5",
     "site": "searchjobs"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Mercor",
@@ -24485,7 +24571,8 @@
     "adapter": "greenhouse",
     "token": "mettel"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "MFS",
@@ -24897,7 +24984,8 @@
     "wd": "wd1",
     "site": "Careers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "MKS Instruments",
@@ -25317,7 +25405,8 @@
     "wd": "wd5",
     "site": "Careers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Motorway",
@@ -25339,7 +25428,8 @@
     "wd": "wd1",
     "site": "careers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Moxxi Digital",
@@ -25407,7 +25497,8 @@
     "wd": "wd5",
     "site": "gbl"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "MSX International",
@@ -25427,7 +25518,8 @@
     "adapter": "greenhouse",
     "token": "mthreerecruitingportal"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "MUBI",
@@ -25459,7 +25551,8 @@
     "wd": "wd3",
     "site": "mufg-careers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "MUFG (CX_1001)",
@@ -25802,7 +25895,8 @@
     "adapter": "smartrecruiters",
     "token": "NationalSoftwareManagement1"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "NationGraph",
@@ -26484,7 +26578,8 @@
     "adapter": "greenhouse",
     "token": "nice"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Nidec",
@@ -26648,7 +26743,8 @@
     "wd": "wd1",
     "site": "njm"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Noble Machines",
@@ -26679,7 +26775,8 @@
     "host": "fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com",
     "site": "CX_1"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Nomi Health",
@@ -27648,7 +27745,8 @@
     "host": "hctz.fa.us2.oraclecloud.com",
     "site": "CX_1001"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Ontario Health",
@@ -27718,7 +27816,8 @@
     "wd": "wd1",
     "site": "onto_careers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Ooma",
@@ -28032,7 +28131,8 @@
     "adapter": "ashby",
     "token": "osmo"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "OTR Solutions",
@@ -28474,7 +28574,8 @@
     "wd": "wd5",
     "site": "search"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Parspec",
@@ -29016,7 +29117,8 @@
     "wd": "wd5",
     "site": "pgim_careers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Phaidra",
@@ -29228,7 +29330,8 @@
     "wd": "wd3",
     "site": "External_Career_Site"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Pigment",
@@ -30005,7 +30108,8 @@
     "wd": "wd3",
     "site": "US_Entry_Level_Careers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "PricewaterhouseCoopers (PwC) (Global_Campus_Careers)",
@@ -30119,7 +30223,8 @@
     "adapter": "ashby",
     "token": "probook"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Proconex",
@@ -30389,7 +30494,8 @@
     "wd": "wd5",
     "site": "Careers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Prysmian Cables & Systems",
@@ -31166,7 +31272,8 @@
     "adapter": "smartrecruiters",
     "token": "RedBull"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Red Bull Advanced Technologies",
@@ -31328,7 +31435,8 @@
     "wd": "wd1",
     "site": "Careers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "REGENT",
@@ -31574,7 +31682,8 @@
     "wd": "wd108",
     "site": "Repligen_Careers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Replit",
@@ -32447,7 +32556,8 @@
     "wd": "wd3",
     "site": "ExternalPrivatePostingStudents"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Royal Bank of Canada (RBCEARLYTALENT1)",
@@ -32459,7 +32569,8 @@
     "wd": "wd3",
     "site": "RBCEARLYTALENT1"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Royal Bank of Canada (rbcglobal1)",
@@ -32605,7 +32716,8 @@
     "adapter": "lever",
     "token": "rws"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "RX",
@@ -32965,7 +33077,8 @@
     "wd": "wd3",
     "site": "SanofiCareers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Santander",
@@ -33377,7 +33490,8 @@
     "wd": "wd1",
     "site": "Sedgwick"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Seer Interactive",
@@ -33843,7 +33957,8 @@
     "wd": "wd12",
     "site": "shicareers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Shield AI",
@@ -34087,7 +34202,8 @@
     "adapter": "smartrecruiters",
     "token": "SikaAG"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Sila Nanotechnologies",
@@ -34346,7 +34462,8 @@
     "wd": "wd1",
     "site": "SJI"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "SK hynix",
@@ -34513,7 +34630,8 @@
     "adapter": "smartrecruiters",
     "token": "SmarterAgent"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Smartly.io",
@@ -34567,7 +34685,8 @@
     "adapter": "smartrecruiters",
     "token": "SmithsGroup2"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Snap",
@@ -34815,7 +34934,8 @@
     "adapter": "smartrecruiters",
     "token": "somfygroup"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Somnigroup",
@@ -34885,7 +35005,8 @@
     "wd": "wd1",
     "site": "SonyGlobalCareers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Sony (Sony_Europe_Careers)",
@@ -35743,7 +35864,8 @@
     "wd": "wd5",
     "site": "External"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Stewart",
@@ -36338,7 +36460,8 @@
     "wd": "wd12",
     "site": "Syneos_Health_External_Site"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Synergy ECP",
@@ -36410,7 +36533,8 @@
     "wd": "wd1",
     "site": "External"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "T. Rowe Price",
@@ -36651,7 +36775,8 @@
     "wd": "wd3",
     "site": "TD_Bank_Careers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "TD Synnex",
@@ -37414,7 +37539,8 @@
     "wd": "wd5",
     "site": "careerdepot"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "The Home Depot (CareerDepotCanada)",
@@ -37611,7 +37737,8 @@
     "adapter": "lever",
     "token": "thea.energy"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Theodo",
@@ -37783,7 +37910,8 @@
     "wd": "wd12",
     "site": "1"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Tidal Wave Auto Spa",
@@ -38122,7 +38250,8 @@
     "host": "ecnf.fa.us2.oraclecloud.com",
     "site": "CX"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Trading212",
@@ -38386,7 +38515,8 @@
     "wd": "wd1",
     "site": "TrimbleCareers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "TRIMEDX",
@@ -38938,7 +39068,8 @@
     "host": "fa-eups-saasfaprod1.fa.ocs.oraclecloud.com",
     "site": "ULSolutionsCareers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "UL Standards & Engagement",
@@ -39110,7 +39241,8 @@
     "wd": "wd5",
     "site": "Search"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "United Talent Agency",
@@ -39983,7 +40115,8 @@
     "adapter": "smartrecruiters",
     "token": "VeoliaEnvironnementSA"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Veolia (VESCareers)",
@@ -40106,7 +40239,8 @@
     "host": "fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com",
     "site": "CX_1"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Veritus",
@@ -40128,7 +40262,8 @@
     "wd": "wd12",
     "site": "verizon-careers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Verkada",
@@ -40750,7 +40885,8 @@
     "adapter": "lever",
     "token": "wachter"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Walleye Capital",
@@ -41360,7 +41496,8 @@
     "wd": "wd5",
     "site": "wtexternal"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Wilson Elser",
@@ -41497,7 +41634,8 @@
     "wd": "wd108",
     "site": "CR_Career_Site"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Wolters Kluwer",
@@ -41758,7 +41896,8 @@
     "adapter": "smartrecruiters",
     "token": "WorldwideTechServices"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Woven",
@@ -41811,7 +41950,8 @@
     "host": "emit.fa.ca3.oraclecloud.com",
     "site": "CX_2001"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "WTW",
@@ -42024,7 +42164,8 @@
     "wd": "wd5",
     "site": "careers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Yale University",
@@ -42111,7 +42252,8 @@
     "wd": "wd501",
     "site": "Zebra_careers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Zefr",
@@ -42208,7 +42350,8 @@
     "host": "fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com",
     "site": "CX_1"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "ZeroMark",
@@ -42302,7 +42445,8 @@
     "wd": "wd5",
     "site": "zoetis"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "ZOLL Medical Corporation",
@@ -42410,7 +42554,8 @@
     "wd": "wd1",
     "site": "ztsystemscareers"
    }
-  ]
+  ],
+  "nj": true
  },
  {
   "name": "Zurn Elkay Water Solutions",

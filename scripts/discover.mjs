@@ -10,7 +10,7 @@
 // so its next posting is caught minutes after it goes live instead of when
 // someone adds it to a list.
 
-import { readFile, writeFile } from 'node:fs/promises'
+import { readFile, writeFile, mkdir } from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { fetchWithRetry, mapWithConcurrency } from './lib/fetchWithRetry.mjs'
@@ -113,8 +113,13 @@ async function main() {
   console.log(`Candidate boards: ${entries.length}`)
 
   const checked = await mapWithConcurrency(entries, 24, async (e) => ({ ...e, check: await verify(e.candidate) }))
-  const ok = checked.filter((e) => e.check.ok)
-  console.log(`Verified live: ${ok.length}. Not answering: ${checked.length - ok.length}`)
+  // Only a definite "this board does not exist" drops a board. Throttling (429),
+  // server errors and timeouts say nothing about the board, so it stays in and
+  // the collector retries it.
+  const definitelyGone = (e) => !e.check.ok && /HTTP (400|401|403|404|410|422)/.test(e.check.why ?? '')
+  const ok = checked.filter((e) => !definitelyGone(e))
+  const live = checked.filter((e) => e.check.ok).length
+  console.log(`Verified live: ${live}. Kept but unconfirmed (throttled or slow): ${ok.length - live}. Gone: ${checked.length - ok.length}`)
   const byKind = {}
   for (const e of ok) byKind[e.candidate.adapter] = (byKind[e.candidate.adapter] ?? 0) + 1
   console.log('By system:', JSON.stringify(byKind))
@@ -133,6 +138,7 @@ async function main() {
     c.candidates.forEach((cand, i) => out.push({ name: i === 0 ? c.name : `${c.name} (${cand.site ?? cand.token ?? cand.host})`, latestPostingSec: c.latestPostingSec, candidates: [cand] }))
   }
   out.sort((a, b) => a.name.localeCompare(b.name))
+  await mkdir(path.dirname(OUT), { recursive: true })
   await writeFile(OUT, JSON.stringify(out, null, 1) + '\n')
   console.log(`Wrote ${out.length} sources for ${companies.size} companies to scripts/data/discovered-sources.json`)
   const dtcc = out.filter((x) => /dtcc/i.test(x.name))

@@ -84,7 +84,9 @@ const ADAPTERS = {
 
 // A source's stable identity component for job-id construction: the ATS
 // board token, or the Workday tenant.
-export { sourceKey, legacySourceKey } from './sourceKey.mjs'
+import { sourceKey } from './sourceKey.mjs'
+export { sourceKey }
+export { legacySourceKey } from './sourceKey.mjs'
 
 export function slugify(name) {
   return name

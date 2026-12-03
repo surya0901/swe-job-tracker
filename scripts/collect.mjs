@@ -34,7 +34,9 @@ const allCandidateCompanies = [...atsCandidateCompanies, ...workdayCandidateComp
 
 // Normalized apply URL, to drop a community-list copy of a job we already have from the employer.
 const urlKey = (u) => String(u ?? '').toLowerCase().replace(/^https?:\/\/(www\.)?/, '').replace(/[?#].*$/, '').replace(/\/(apply|application)\/?$/, '').replace(/\/$/, '')
-const titleKey = (company, title) => `${String(company).toLowerCase().replace(/[^a-z0-9]/g, '')}|${String(title).toLowerCase().replace(/[^a-z0-9]/g, '')}`
+// Core title: lists word the same job differently ("New Grad 2027: X" vs "X - 2027 EDGE Program").
+const coreTitle = (t) => String(t).toLowerCase().replace(/^new grad( 20\d\d)?:\s*/, '').split(/\s[-–|]\s|[([]/)[0].replace(/[^a-z0-9]/g, '')
+const titleKey = (company, title) => `${String(company).toLowerCase().replace(/[^a-z0-9]/g, '')}|${coreTitle(title)}`
 
 async function readJsonIfExists(filePath, fallback) {
   try {
@@ -125,6 +127,19 @@ async function main() {
   for (let i = freshJobs.length - 1; i >= 0; i--) {
     const j = freshJobs[i]
     if (j.sourceAdapter === 'community' && (directUrls.has(urlKey(j.applyUrl)) || directTitles.has(titleKey(j.companyName, j.title)))) freshJobs.splice(i, 1)
+  }
+  // And copies of one job across several community lists (lists are in priority order, first wins).
+  const seenCommunity = new Set()
+  for (let i = 0; i < freshJobs.length; i++) {
+    const j = freshJobs[i]
+    if (j.sourceAdapter !== 'community') continue
+    const k = titleKey(j.companyName, j.title) + '|' + String(j.location).toLowerCase().slice(0, 40)
+    if (seenCommunity.has(k) || seenCommunity.has(urlKey(j.applyUrl))) {
+      freshJobs.splice(i--, 1)
+      continue
+    }
+    seenCommunity.add(k)
+    seenCommunity.add(urlKey(j.applyUrl))
   }
 
   // Reconcile: for companies whose source succeeded this run, any

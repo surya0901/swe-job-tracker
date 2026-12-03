@@ -10,6 +10,7 @@ import AddJobModal from './components/AddJobModal'
 import NewRolesBanner from './components/NewRolesBanner'
 import { loadCatalog } from './lib/catalog'
 import { loadUserData, saveUserData } from './lib/userData'
+import { parseImportFile, mergeImport } from './lib/importApplications'
 import { mergeJobs } from './lib/mergeJobs'
 import { filterJobs, sortJobs, paginate } from './lib/jobQuery'
 import { downloadCsv } from './lib/csv'
@@ -392,6 +393,26 @@ export default function App() {
     }))
   }
 
+  const importApplications = async (file) => {
+    setRefreshError(null)
+    try {
+      if (file.size > 5 * 1024 * 1024) throw new Error('That file is too large to be an import file.')
+      const { entries, errors } = parseImportFile(await file.text())
+      // Merge against the latest saved copy so a change made in another tab is not lost.
+      const current = { ...loadUserData(), lastVisitAt: userData.lastVisitAt }
+      const summary = mergeImport(current, entries)
+      setUserData(summary.state)
+      const parts = [`Imported ${summary.added} new`]
+      if (summary.updated) parts.push(`updated ${summary.updated}`)
+      if (summary.kept) parts.push(`kept ${summary.kept} you already had`)
+      if (errors.length) parts.push(`skipped ${errors.length} bad rows`)
+      setRefreshMessage({ type: 'success', text: `${parts.join(', ')}.` })
+      setActiveView('tracker')
+    } catch (err) {
+      setRefreshMessage({ type: 'none', text: `Import failed: ${err.message}` })
+    }
+  }
+
   const selectedJob = selectedJobId ? allJobs.find((j) => j.id === selectedJobId) ?? null : null
 
   return (
@@ -405,6 +426,7 @@ export default function App() {
         refreshMessage={refreshMessage}
         onExport={() => downloadCsv(trackedJobs)}
         onAddCompany={() => setShowAddModal(true)}
+        onImport={importApplications}
         meta={catalog?.meta ?? null}
         stats={stats}
         newCounts={newCounts}

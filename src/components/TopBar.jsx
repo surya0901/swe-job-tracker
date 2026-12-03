@@ -1,3 +1,4 @@
+import { useRef } from 'react'
 import { STALE_THRESHOLD_MS } from '../lib/constants'
 
 const VIEWS = [
@@ -18,10 +19,12 @@ export default function TopBar({
   refreshMessage,
   onExport,
   onAddCompany,
+  onImport,
   meta,
   stats,
   newCounts = {},
 }) {
+  const importInputRef = useRef(null)
   const isStale =
     meta?.lastSuccessAt && Date.now() - new Date(meta.lastSuccessAt).getTime() > STALE_THRESHOLD_MS
 
@@ -54,6 +57,28 @@ export default function TopBar({
             >
               Add company
             </button>
+            {onImport && (
+              <>
+                <button
+                  onClick={() => importInputRef.current?.click()}
+                  title="Load a list of applications you already sent (a tracker import .json file). Your own edits are never overwritten."
+                  className="rounded-full border border-zinc-700 px-3.5 py-1.5 text-xs font-medium text-zinc-300 transition hover:border-zinc-600 hover:text-zinc-100"
+                >
+                  Import applications
+                </button>
+                <input
+                  ref={importInputRef}
+                  type="file"
+                  accept="application/json,.json"
+                  className="hidden"
+                  onChange={(e) => {
+                    const file = e.target.files?.[0]
+                    e.target.value = ''
+                    if (file) onImport(file)
+                  }}
+                />
+              </>
+            )}
             <button
               onClick={onExport}
               className="rounded-full border border-zinc-700 px-3.5 py-1.5 text-xs font-medium text-zinc-300 transition hover:border-zinc-600 hover:text-zinc-100"

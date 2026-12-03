@@ -39,6 +39,11 @@ real versus what still needs manual work.
   (personal application progress only — never the job catalog itself, so
   catalog updates always show up), and safe migration from the old v1
   data format.
+- **Import applications**: load a `.json` file of applications you already sent
+  (format `swe-tracker-import`, version 1: `companyName`, `title`, `reqId`,
+  `status`, `appliedAt`, `notes`). Rows become unverified custom jobs in your
+  browser only. Re-importing updates rows you haven't edited and never touches
+  ones you changed.
 
 ## Architecture
 

@@ -1558,32 +1558,6 @@
     "coverageStats": {}
   },
   {
-    "companyId": "aig",
-    "name": "AIG",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "aig",
-      "wd": "wd1",
-      "site": "aig",
-      "discovered": true,
-      "nj": true,
-      "latestPostingSec": 1792540800
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 1,
-      "detailsFetched": 1
-    }
-  },
-  {
     "companyId": "air",
     "name": "Air",
     "industry": "Discovered",
@@ -1717,31 +1691,6 @@
     "coverageStats": {}
   },
   {
-    "companyId": "allstate-insurance-company",
-    "name": "Allstate Insurance Company",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "allstate",
-      "wd": "wd5",
-      "site": "allstate_careers",
-      "discovered": true,
-      "latestPostingSec": 1796266519.568
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 8,
-      "detailsFetched": 3
-    }
-  },
-  {
     "companyId": "alphalife-sciences",
     "name": "AlphaLife Sciences",
     "industry": "Discovered",
@@ -1837,7 +1786,7 @@
       "listCoverageComplete": true,
       "detailCoverageComplete": true,
       "candidatesFound": 2,
-      "detailsFetched": 0
+      "detailsFetched": 2
     }
   },
   {
@@ -1931,6 +1880,32 @@
     "programName": null,
     "coverageComplete": true,
     "coverageStats": {}
+  },
+  {
+    "companyId": "analytical-mechanics-associates",
+    "name": "Analytical Mechanics Associates",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "amainc",
+      "wd": "wd12",
+      "site": "ama_careers",
+      "discovered": true,
+      "nj": true,
+      "latestPostingSec": 1792108800
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 1,
+      "detailsFetched": 0
+    }
   },
   {
     "companyId": "anavation",
@@ -2555,31 +2530,6 @@
     "coverageStats": {}
   },
   {
-    "companyId": "atmos-energy",
-    "name": "Atmos Energy",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "atmosenergy",
-      "wd": "wd108",
-      "site": "external_career_site",
-      "discovered": true,
-      "latestPostingSec": 1796266519.644
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 0,
-      "detailsFetched": 0
-    }
-  },
-  {
     "companyId": "atoms",
     "name": "Atoms",
     "industry": "Discovered",
@@ -2868,29 +2818,258 @@
     "coverageStats": {}
   },
   {
-    "companyId": "bass-pro-shops",
-    "name": "Bass Pro Shops",
+    "companyId": "beamery",
+    "name": "Beamery",
     "industry": "Discovered",
     "status": "connected",
     "isTopCompany": false,
     "discovered": true,
     "source": {
-      "adapter": "workday",
-      "tenant": "basspro",
-      "wd": "wd1",
-      "site": "careers",
+      "adapter": "ashby",
+      "token": "beamery",
       "discovered": true,
-      "latestPostingSec": 1796266519.911
+      "latestPostingSec": 1796083200
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {}
+  },
+  {
+    "companyId": "bedrock-robotics",
+    "name": "Bedrock Robotics",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "ashby",
+      "token": "bedrock-robotics",
+      "discovered": true,
+      "latestPostingSec": 1796266519.942
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {}
+  },
+  {
+    "companyId": "belvedere-trading",
+    "name": "Belvedere Trading",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "lever",
+      "token": "belvederetrading",
+      "discovered": true,
+      "latestPostingSec": 1796266519.644
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {}
+  },
+  {
+    "companyId": "berkshire-hathaway-energy",
+    "name": "Berkshire Hathaway Energy",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "oracle",
+      "host": "fa-essf-saasfaprod1.fa.ocs.oraclecloud.com",
+      "site": "CX_1",
+      "discovered": true,
+      "latestPostingSec": 1795014388
     },
     "careersUrl": null,
     "programName": null,
     "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 0,
-      "detailsFetched": 0
-    }
+    "coverageStats": {}
+  },
+  {
+    "companyId": "bertelsmann",
+    "name": "Bertelsmann",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "smartrecruiters",
+      "token": "Bertelsmann-Jobs",
+      "discovered": true,
+      "latestPostingSec": 1796266519.942
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {}
+  },
+  {
+    "companyId": "bertram-capital-management",
+    "name": "Bertram Capital Management",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "greenhouse",
+      "token": "bertramcapitalmanagement",
+      "discovered": true,
+      "latestPostingSec": 1796266519.644
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {}
+  },
+  {
+    "companyId": "beta-technologies",
+    "name": "Beta Technologies",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "greenhouse",
+      "token": "betatechnologiesinc",
+      "discovered": true,
+      "latestPostingSec": 1794500792
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {}
+  },
+  {
+    "companyId": "betterhelp",
+    "name": "BetterHelp",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "greenhouse",
+      "token": "betterhelpcom",
+      "discovered": true,
+      "latestPostingSec": 1793899716
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {}
+  },
+  {
+    "companyId": "beumer-group",
+    "name": "BEUMER Group",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "smartrecruiters",
+      "token": "BEUMERGroup1",
+      "discovered": true,
+      "nj": true,
+      "latestPostingSec": 1796266519.941
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {}
+  },
+  {
+    "companyId": "bge",
+    "name": "BGE",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "greenhouse",
+      "token": "bgeinccampus",
+      "discovered": true,
+      "latestPostingSec": 1794858251
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {}
+  },
+  {
+    "companyId": "bge-bgeinc",
+    "name": "BGE (bgeinc)",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "greenhouse",
+      "token": "bgeinc",
+      "discovered": true,
+      "latestPostingSec": 1794858251
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {}
+  },
+  {
+    "companyId": "biohub",
+    "name": "Biohub",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "greenhouse",
+      "token": "biohub",
+      "discovered": true,
+      "latestPostingSec": 1796266519.941
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {}
+  },
+  {
+    "companyId": "biointellisense",
+    "name": "Biointellisense",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "lever",
+      "token": "biointellisense",
+      "discovered": true,
+      "latestPostingSec": 1796266519.568
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {}
+  },
+  {
+    "companyId": "bis-safety-software",
+    "name": "BIS Safety Software",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "lever",
+      "token": "bis",
+      "discovered": true,
+      "latestPostingSec": 1794957889
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {}
   },
   {
     "companyId": "tiaa",
@@ -3166,18 +3345,6 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:capitalone -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "salesforce",
-    "name": "Salesforce",
-    "industry": "SaaS",
-    "status": "source_failing",
-    "isTopCompany": true,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:salesforce -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -3529,6 +3696,18 @@
     "failureCategory": "rate_limited"
   },
   {
+    "companyId": "aig",
+    "name": "AIG",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:aig -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
     "companyId": "aig-early-careers",
     "name": "AIG (early_careers)",
     "industry": "Discovered",
@@ -3574,6 +3753,18 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:allegion -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "allstate-insurance-company",
+    "name": "Allstate Insurance Company",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:allstate -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -3706,18 +3897,6 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:analogdevices -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "analytical-mechanics-associates",
-    "name": "Analytical Mechanics Associates",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:amainc -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -4009,18 +4188,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "autostore",
-    "name": "Autostore",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:autostore -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "avanade",
     "name": "Avanade",
     "industry": "Discovered",
@@ -4057,18 +4224,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "axos-bank",
-    "name": "Axos Bank",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:axos -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "azenta",
     "name": "Azenta",
     "industry": "Discovered",
@@ -4078,18 +4233,6 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:azenta -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "badger-meter",
-    "name": "Badger Meter",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:badgermeter -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -4150,6 +4293,78 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:bmo -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "bass-pro-shops",
+    "name": "Bass Pro Shops",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:basspro -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "baxter-international",
+    "name": "Baxter International",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:baxter -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "becton-dickinson",
+    "name": "Becton Dickinson",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:bdx -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "becton-dickinson-us-early-talent-site",
+    "name": "Becton Dickinson (US_EARLY_TALENT_SITE)",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:bdx -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "bibliocommons",
+    "name": "BiblioCommons",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:volarisgroup -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "salesforce",
+    "name": "Salesforce",
+    "industry": "SaaS",
+    "status": "source_failing",
+    "isTopCompany": true,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:salesforce -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {

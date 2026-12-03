@@ -1,31 +1,31 @@
 {
-  "lastRunAt": "2026-12-03T04:41:51.463Z",
-  "lastSuccessAt": "2026-12-03T04:41:51.463Z",
+  "lastRunAt": "2026-12-03T05:10:34.326Z",
+  "lastSuccessAt": "2026-12-03T05:10:34.326Z",
   "lastRunPublished": true,
   "counts": {
-    "totalCompanies": 339,
-    "connectedCompanies": 164,
-    "fullyCheckedCompanies": 138,
+    "totalCompanies": 353,
+    "connectedCompanies": 175,
+    "fullyCheckedCompanies": 149,
     "partiallyCheckedCompanies": 26,
     "manualCompanies": 45,
-    "failingCompanies": 105,
-    "openJobs": 11756,
+    "failingCompanies": 107,
+    "openJobs": 11833,
     "closedJobs": 1100,
-    "supportedEarlyCareerJobs": 2936,
-    "uncertainJobs": 5311,
+    "supportedEarlyCareerJobs": 2940,
+    "uncertainJobs": 5376,
     "softwareRotationalJobs": 72
   },
   "history": [
     {
-      "startedAt": "2026-12-03T04:13:06.277Z",
-      "finishedAt": "2026-12-03T04:41:51.463Z",
+      "startedAt": "2026-12-03T04:42:32.650Z",
+      "finishedAt": "2026-12-03T05:10:34.326Z",
       "published": true,
       "skippedReason": null,
       "companiesAttempted": 4015,
-      "companiesConnected": 164,
-      "companiesFailing": 105,
+      "companiesConnected": 175,
+      "companiesFailing": 107,
       "manualCompanies": 45,
-      "openJobsThisRun": 11756,
+      "openJobsThisRun": 11833,
       "sources": [
         {
           "companyId": "dtcc",
@@ -1263,22 +1263,6 @@
           "error": "workday:capitalone -> HTTP 429"
         },
         {
-          "companyId": "salesforce",
-          "name": "Salesforce",
-          "status": "source_failing",
-          "attempts": [
-            {
-              "adapter": "workday",
-              "tenant": "salesforce",
-              "wd": "wd12",
-              "site": "External_Career_Site",
-              "ok": false,
-              "error": "HTTP 429"
-            }
-          ],
-          "error": "workday:salesforce -> HTTP 429"
-        },
-        {
           "companyId": "visa",
           "name": "Visa",
           "status": "source_failing",
@@ -2141,7 +2125,7 @@
         {
           "companyId": "aig",
           "name": "AIG",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -2151,10 +2135,11 @@
               "discovered": true,
               "nj": true,
               "latestPostingSec": 1792540800,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:aig -> HTTP 429"
         },
         {
           "companyId": "aig-early-careers",
@@ -2340,7 +2325,7 @@
         {
           "companyId": "allstate-insurance-company",
           "name": "Allstate Insurance Company",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -2349,10 +2334,11 @@
               "site": "allstate_careers",
               "discovered": true,
               "latestPostingSec": 1796266519.568,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:allstate -> HTTP 429"
         },
         {
           "companyId": "alphalife-sciences",
@@ -2714,7 +2700,7 @@
         {
           "companyId": "analytical-mechanics-associates",
           "name": "Analytical Mechanics Associates",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -2724,11 +2710,10 @@
               "discovered": true,
               "nj": true,
               "latestPostingSec": 1792108800,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:amainc -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "anavation",
@@ -3606,23 +3591,6 @@
           "error": null
         },
         {
-          "companyId": "atmos-energy",
-          "name": "Atmos Energy",
-          "status": "connected",
-          "attempts": [
-            {
-              "adapter": "workday",
-              "tenant": "atmosenergy",
-              "wd": "wd108",
-              "site": "external_career_site",
-              "discovered": true,
-              "latestPostingSec": 1796266519.644,
-              "ok": true
-            }
-          ],
-          "error": null
-        },
-        {
           "companyId": "atoms",
           "name": "Atoms",
           "status": "connected",
@@ -3770,24 +3738,6 @@
           "error": "workday:autodesk -> HTTP 429"
         },
         {
-          "companyId": "autostore",
-          "name": "Autostore",
-          "status": "source_failing",
-          "attempts": [
-            {
-              "adapter": "workday",
-              "tenant": "autostore",
-              "wd": "wd3",
-              "site": "autostore",
-              "discovered": true,
-              "latestPostingSec": 1796266519.568,
-              "ok": false,
-              "error": "HTTP 429"
-            }
-          ],
-          "error": "workday:autostore -> HTTP 429"
-        },
-        {
           "companyId": "avanade",
           "name": "Avanade",
           "status": "source_failing",
@@ -3903,25 +3853,6 @@
           "error": null
         },
         {
-          "companyId": "axos-bank",
-          "name": "Axos Bank",
-          "status": "source_failing",
-          "attempts": [
-            {
-              "adapter": "workday",
-              "tenant": "axos",
-              "wd": "wd5",
-              "site": "Axos",
-              "discovered": true,
-              "nj": true,
-              "latestPostingSec": 1796266519.942,
-              "ok": false,
-              "error": "HTTP 429"
-            }
-          ],
-          "error": "workday:axos -> HTTP 429"
-        },
-        {
           "companyId": "ayo-semiconductor",
           "name": "Ayo Semiconductor",
           "status": "connected",
@@ -3954,24 +3885,6 @@
             }
           ],
           "error": "workday:azenta -> HTTP 429"
-        },
-        {
-          "companyId": "badger-meter",
-          "name": "Badger Meter",
-          "status": "source_failing",
-          "attempts": [
-            {
-              "adapter": "workday",
-              "tenant": "badgermeter",
-              "wd": "wd5",
-              "site": "US_CareerSite",
-              "discovered": true,
-              "latestPostingSec": 1796266519.911,
-              "ok": false,
-              "error": "HTTP 429"
-            }
-          ],
-          "error": "workday:badgermeter -> HTTP 429"
         },
         {
           "companyId": "bags",
@@ -4157,7 +4070,7 @@
         {
           "companyId": "bass-pro-shops",
           "name": "Bass Pro Shops",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -4166,6 +4079,294 @@
               "site": "careers",
               "discovered": true,
               "latestPostingSec": 1796266519.911,
+              "ok": false,
+              "error": "HTTP 429"
+            }
+          ],
+          "error": "workday:basspro -> HTTP 429"
+        },
+        {
+          "companyId": "baxter-international",
+          "name": "Baxter International",
+          "status": "source_failing",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "baxter",
+              "wd": "wd1",
+              "site": "baxter",
+              "discovered": true,
+              "nj": true,
+              "latestPostingSec": 1796266519.644,
+              "ok": false,
+              "error": "HTTP 429"
+            }
+          ],
+          "error": "workday:baxter -> HTTP 429"
+        },
+        {
+          "companyId": "beamery",
+          "name": "Beamery",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "ashby",
+              "token": "beamery",
+              "discovered": true,
+              "latestPostingSec": 1796083200,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "becton-dickinson",
+          "name": "Becton Dickinson",
+          "status": "source_failing",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "bdx",
+              "wd": "wd1",
+              "site": "EXTERNAL_CAREER_SITE_USA",
+              "discovered": true,
+              "nj": true,
+              "latestPostingSec": 1796266519.644,
+              "ok": false,
+              "error": "HTTP 429"
+            }
+          ],
+          "error": "workday:bdx -> HTTP 429"
+        },
+        {
+          "companyId": "becton-dickinson-us-early-talent-site",
+          "name": "Becton Dickinson (US_EARLY_TALENT_SITE)",
+          "status": "source_failing",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "bdx",
+              "wd": "wd1",
+              "site": "US_EARLY_TALENT_SITE",
+              "discovered": true,
+              "nj": true,
+              "latestPostingSec": 1796266519.644,
+              "ok": false,
+              "error": "HTTP 429"
+            }
+          ],
+          "error": "workday:bdx -> HTTP 429"
+        },
+        {
+          "companyId": "bedrock-robotics",
+          "name": "Bedrock Robotics",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "ashby",
+              "token": "bedrock-robotics",
+              "discovered": true,
+              "latestPostingSec": 1796266519.942,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "belvedere-trading",
+          "name": "Belvedere Trading",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "lever",
+              "token": "belvederetrading",
+              "discovered": true,
+              "latestPostingSec": 1796266519.644,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "berkshire-hathaway-energy",
+          "name": "Berkshire Hathaway Energy",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "oracle",
+              "host": "fa-essf-saasfaprod1.fa.ocs.oraclecloud.com",
+              "site": "CX_1",
+              "discovered": true,
+              "latestPostingSec": 1795014388,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "bertelsmann",
+          "name": "Bertelsmann",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "smartrecruiters",
+              "token": "Bertelsmann-Jobs",
+              "discovered": true,
+              "latestPostingSec": 1796266519.942,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "bertram-capital-management",
+          "name": "Bertram Capital Management",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "greenhouse",
+              "token": "bertramcapitalmanagement",
+              "discovered": true,
+              "latestPostingSec": 1796266519.644,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "beta-technologies",
+          "name": "Beta Technologies",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "greenhouse",
+              "token": "betatechnologiesinc",
+              "discovered": true,
+              "latestPostingSec": 1794500792,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "betterhelp",
+          "name": "BetterHelp",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "greenhouse",
+              "token": "betterhelpcom",
+              "discovered": true,
+              "latestPostingSec": 1793899716,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "beumer-group",
+          "name": "BEUMER Group",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "smartrecruiters",
+              "token": "BEUMERGroup1",
+              "discovered": true,
+              "nj": true,
+              "latestPostingSec": 1796266519.941,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "bge",
+          "name": "BGE",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "greenhouse",
+              "token": "bgeinccampus",
+              "discovered": true,
+              "latestPostingSec": 1794858251,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "bge-bgeinc",
+          "name": "BGE (bgeinc)",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "greenhouse",
+              "token": "bgeinc",
+              "discovered": true,
+              "latestPostingSec": 1794858251,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "bibliocommons",
+          "name": "BiblioCommons",
+          "status": "source_failing",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "volarisgroup",
+              "wd": "wd3",
+              "site": "BiblioCommons",
+              "discovered": true,
+              "latestPostingSec": 1793836800,
+              "ok": false,
+              "error": "HTTP 429"
+            }
+          ],
+          "error": "workday:volarisgroup -> HTTP 429"
+        },
+        {
+          "companyId": "biohub",
+          "name": "Biohub",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "greenhouse",
+              "token": "biohub",
+              "discovered": true,
+              "latestPostingSec": 1796266519.941,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "biointellisense",
+          "name": "Biointellisense",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "lever",
+              "token": "biointellisense",
+              "discovered": true,
+              "latestPostingSec": 1796266519.568,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "bis-safety-software",
+          "name": "BIS Safety Software",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "lever",
+              "token": "bis",
+              "discovered": true,
+              "latestPostingSec": 1794957889,
               "ok": true
             }
           ],

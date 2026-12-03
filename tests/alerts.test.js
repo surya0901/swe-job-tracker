@@ -24,8 +24,8 @@ describe('isAlertWorthy', () => {
   it('alerts for a new-grad SWE role at a top company', () => {
     expect(isAlertWorthy(base)).toBe(true)
   })
-  it('ignores companies outside the top tier', () => {
-    expect(isAlertWorthy({ ...base, companyName: 'Some Startup' })).toBe(false)
+  it('alerts for any company, not only the top tier (DTCC EDGE was missed before)', () => {
+    expect(isAlertWorthy({ ...base, companyName: 'DTCC' })).toBe(true)
   })
   it('ignores generic software roles with no early-career signal', () => {
     expect(isAlertWorthy({ ...base, eligibility: 'possibly_eligible' })).toBe(false)

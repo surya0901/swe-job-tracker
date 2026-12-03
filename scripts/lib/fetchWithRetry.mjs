@@ -1,7 +1,31 @@
 const DEFAULT_TIMEOUT_MS = 12000
 const DEFAULT_RETRIES = 3
 
+// Workday appears to rate-limit by client IP across every company it hosts
+// (NVIDIA, Adobe, Cisco, BofA all returned 429 in the same poll), so all
+// Workday requests share one small pool no matter which company they are for.
+const HOST_LIMITS = [{ test: /myworkdayjobs\.com/, limit: 4 }, { test: /oraclecloud\.com/, limit: 6 }]
+const pools = new Map()
+async function withHostSlot(url, fn) {
+  const rule = HOST_LIMITS.find((r) => r.test.test(url))
+  if (!rule) return fn()
+  const pool = pools.get(rule) ?? { active: 0, queue: [] }
+  pools.set(rule, pool)
+  if (pool.active >= rule.limit) await new Promise((resolve) => pool.queue.push(resolve))
+  pool.active++
+  try {
+    return await fn()
+  } finally {
+    pool.active--
+    pool.queue.shift()?.()
+  }
+}
+
 export async function fetchWithRetry(url, options = {}) {
+  return withHostSlot(String(url), () => fetchWithRetryInner(url, options))
+}
+
+async function fetchWithRetryInner(url, options = {}) {
   const { timeoutMs = DEFAULT_TIMEOUT_MS, retries = DEFAULT_RETRIES, ...fetchOptions } = options
 
   let lastError

@@ -2,7 +2,7 @@ import { STALE_THRESHOLD_MS } from '../lib/constants'
 
 const VIEWS = [
   { key: 'big', label: 'Big companies' },
-  { key: 'newgrad', label: 'New grad SWE' },
+  { key: 'newgrad', label: 'New grad tech' },
   { key: 'tracker', label: 'Tracker' },
   { key: 'alerts', label: 'Alerts' },
   { key: 'directory', label: 'Directory' },

@@ -8,8 +8,8 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { atsCandidateCompanies, workdayCandidateCompanies } from './companies.mjs'
-import { runWatch, topCandidates, emptyState } from './lib/watch.mjs'
+import { atsCandidateCompanies, workdayCandidateCompanies, discoveredCandidateCompanies, communityCompany } from './companies.mjs'
+import { runWatch, emptyState } from './lib/watch.mjs'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const STATE_PATH = process.env.WATCH_STATE_PATH || path.join(ROOT, '.watch', 'state.json')
@@ -53,32 +53,64 @@ async function seedFromDataset() {
   return state
 }
 
-const candidates = topCandidates([...atsCandidateCompanies, ...workdayCandidateCompanies])
-const state = (await readJson(STATE_PATH, null)) ?? (await seedFromDataset())
+// Every source, not only the top tier: an early-career tech role at any company is worth knowing about.
+const candidates = [...atsCandidateCompanies, ...workdayCandidateCompanies, ...discoveredCandidateCompanies, communityCompany]
+let state = (await readJson(STATE_PATH, null)) ?? (await seedFromDataset())
 
-const { state: next, alerts, summary } = await runWatch({
-  candidates,
-  state,
-  env: dry ? {} : process.env,
-  siteUrl: process.env.SITE_URL || 'https://surya0901.github.io/swe-job-tracker/',
-})
+// --loop: keep polling for WATCH_LOOP_MINUTES (default 330, under GitHub's
+// 6 hour job limit). GitHub's cron runs this workflow only a few times a day
+// in practice, so one long run that polls every few minutes is what makes
+// alerts actually fast. The workflow starts its own next run when this ends.
+const loop = process.argv.includes('--loop')
+const loopUntil = Date.now() + Number(process.env.WATCH_LOOP_MINUTES || 330) * 60000
+const MIN_GAP_MS = Number(process.env.WATCH_MIN_GAP_MINUTES || 3) * 60000
+const REFRESH_SITE_EVERY_MS = 2 * 3600000
+let lastSiteRefresh = Date.now()
 
-console.log(
-  `Polled ${summary.polled} top-tier sources (${summary.connected} ok, ${summary.failing.length} failing). ` +
-    `New qualifying roles: ${summary.newWorthy}. First-poll baselined: ${summary.baselined}.`,
-)
-for (const f of summary.failing) console.log(`  source failing: ${f.name} — ${String(f.error).slice(0, 120)}`)
-for (const j of alerts) console.log(`  NEW: ${j.companyName} — ${j.title} (${j.location}) ${j.applyUrl}`)
-if (alerts.length) {
+async function onePass() {
+  const started = Date.now()
+  const { state: next, alerts, summary } = await runWatch({
+    candidates,
+    state,
+    env: dry ? {} : process.env,
+    siteUrl: process.env.SITE_URL || 'https://surya0901.github.io/swe-job-tracker/',
+  })
   console.log(
-    `  delivery: ok=[${summary.delivery.delivered}] failed=${JSON.stringify(summary.delivery.failed)} configured=[${summary.delivery.configured}]`,
+    `[${new Date().toISOString()}] Polled ${summary.polled} sources (${summary.connected} ok, ${summary.failing.length} failing) in ${Math.round((Date.now() - started) / 1000)}s. ` +
+      `New qualifying roles: ${summary.newWorthy}. First-poll baselined: ${summary.baselined}.`,
   )
-  if (summary.delivery.configured.length === 0) console.log('  (no email/push channel configured — alerts printed only)')
+  for (const f of summary.failing.slice(0, 15)) console.log(`  source failing: ${f.name} — ${String(f.error).slice(0, 120)}`)
+  for (const j of alerts) console.log(`  NEW: ${j.companyName} — ${j.title} (${j.location}) ${j.applyUrl}`)
+  if (alerts.length) {
+    console.log(`  delivery: ok=[${summary.delivery.delivered}] failed=${JSON.stringify(summary.delivery.failed)} configured=[${summary.delivery.configured}]`)
+    if (summary.delivery.configured.length === 0) console.log('  (no email/push channel configured — alerts printed only)')
+  }
+  state = next
+  if (!dry) {
+    await mkdir(path.dirname(STATE_PATH), { recursive: true })
+    await writeFile(STATE_PATH, JSON.stringify(state))
+  }
+  if (summary.delivery.failed.length && !summary.delivery.delivered.length) process.exitCode = 1
+  return Date.now() - started
 }
 
-if (!dry) {
-  await mkdir(path.dirname(STATE_PATH), { recursive: true })
-  await writeFile(STATE_PATH, JSON.stringify(next))
+async function dispatch(workflow) {
+  if (!process.env.GH_TOKEN || !process.env.GITHUB_REPOSITORY) return
+  const { execFile } = await import('node:child_process')
+  await new Promise((resolve) => execFile('gh', ['workflow', 'run', workflow, '-R', process.env.GITHUB_REPOSITORY], (err, out, errOut) => {
+    console.log(err ? `  could not start ${workflow}: ${errOut || err.message}` : `  started ${workflow}`)
+    resolve()
+  }))
 }
-// A configured channel that failed must be visible as a red run.
-if (summary.delivery.failed.length && !summary.delivery.delivered.length) process.exitCode = 1
+
+do {
+  const took = await onePass()
+  if (!loop) break
+  if (Date.now() - lastSiteRefresh > REFRESH_SITE_EVERY_MS) {
+    await dispatch('deploy.yml') // refresh the website's full dataset too
+    lastSiteRefresh = Date.now()
+  }
+  const wait = Math.max(0, MIN_GAP_MS - took)
+  if (Date.now() + wait + 5 * 60000 > loopUntil) break
+  await new Promise((r) => setTimeout(r, wait))
+} while (true)

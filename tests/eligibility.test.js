@@ -146,14 +146,29 @@ describe('classifyEligibility: software relevance vs. program structure (the Cat
     expect(result.softwareRelevance).toBe('not_software')
   })
 
-  it('marks a generic "Technology Development Program" title as uncertain, not confirmed, absent further evidence', () => {
+  it('treats a "Technology Development Program" as a technology role (the tracker covers all tech, not only SWE)', () => {
     const result = classifyEligibility({
       title: 'Technology Development Program Associate',
       description: '',
     })
     expect(result.category).toBe('rotational_tdp')
+    expect(result.softwareRelevance).toBe('confirmed')
+  })
+
+  it('still marks a generic "Engineering Development Program" as uncertain (it can be welding or materials)', () => {
+    const result = classifyEligibility({ title: 'Engineering Development Program Associate', description: '' })
     expect(result.softwareRelevance).toBe('uncertain')
     expect(result.reviewState).toBe('needs_review')
+  })
+
+  it('catches year-stamped program titles and non-SWE tech families', () => {
+    expect(classifyEligibility({ title: 'Application Developer Analyst [2027 EDGE Program]' })).toMatchObject({ category: 'rotational_tdp', softwareRelevance: 'confirmed' })
+    expect(classifyEligibility({ title: 'IT Business Systems Analyst [2027 EDGE Program]' }).roleFamily).toBe('tech_ops')
+    expect(classifyEligibility({ title: 'Operations Analyst [2027 EDGE Program]' }).category).toBe('excluded')
+    expect(classifyEligibility({ title: 'Machine Learning Engineer, New Grad' }).roleFamily).toBe('ai_data')
+    expect(classifyEligibility({ title: 'Cybersecurity Analyst - Early Career' }).roleFamily).toBe('security')
+    expect(classifyEligibility({ title: 'AI Trainer - Python' }).category).toBe('excluded')
+    expect(classifyEligibility({ title: 'Business Developer' }).category).toBe('excluded')
   })
 
   it('confirms a rotational program as software-relevant when the title names an explicit software track', () => {

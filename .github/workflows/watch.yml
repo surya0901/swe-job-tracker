@@ -1,14 +1,14 @@
 name: Watch top companies for new roles
 
-# Fast alert path. Polls only the top-tier companies' newest postings and
-# emails / pushes any NEW qualifying role. GitHub's scheduler has a 5-minute
-# floor and is best-effort (runs are often delayed under load), so this is
-# "within minutes", not "within a minute" — for ~1 minute see
-# server/job-alerts/ (Cloudflare Worker).
+# Fast alert path. GitHub's cron only fired this a few times a day in
+# practice (gaps of 6 to 24 hours), so the job now runs in a loop: it polls
+# every source every few minutes for about 5.5 hours, then starts its own
+# next run (workflow_dispatch is allowed with GITHUB_TOKEN). The cron below
+# is only a backstop that restarts the chain if it ever breaks.
 
 on:
   schedule:
-    - cron: '*/5 * * * *'
+    - cron: '*/30 * * * *'
   workflow_dispatch:
     inputs:
       test:
@@ -18,6 +18,7 @@ on:
 
 permissions:
   contents: read
+  actions: write
 
 concurrency:
   group: watch
@@ -26,7 +27,7 @@ concurrency:
 jobs:
   watch:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
         with:
@@ -47,12 +48,13 @@ jobs:
           restore-keys: watch-state-
 
       - name: Poll and alert
-        run: node scripts/watch.mjs ${{ inputs.test && '--test' || '' }}
+        run: node scripts/watch.mjs ${{ inputs.test && '--test' || '--loop' }}
         env:
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           ALERT_EMAIL_TO: ${{ secrets.ALERT_EMAIL_TO }}
           ALERT_EMAIL_FROM: ${{ secrets.ALERT_EMAIL_FROM }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          GH_TOKEN: ${{ github.token }}
 
       - name: Save watcher state
         if: always()
@@ -60,3 +62,10 @@ jobs:
         with:
           path: .watch
           key: watch-state-${{ github.run_id }}-${{ github.run_attempt }}
+
+      # Start the next watcher run so polling never stops.
+      - name: Start the next watch run
+        if: always() && !inputs.test
+        run: gh workflow run watch.yml -R ${{ github.repository }}
+        env:
+          GH_TOKEN: ${{ github.token }}

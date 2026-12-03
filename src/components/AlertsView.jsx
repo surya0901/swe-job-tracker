@@ -56,7 +56,7 @@ export default function AlertsView({ companies, jobs }) {
                       <span className="font-normal text-zinc-400"> — {j.title}</span>
                     </p>
                     <p className="mt-0.5 text-xs text-zinc-500">
-                      {j.roleFamily === 'tech_ops' ? 'Tech ops' : 'Software'} · {j.location} · found{' '}
+                      {{ tech_ops: 'IT / tech ops', ai_data: 'AI / data', security: 'Security' }[j.roleFamily] ?? 'Software'} · {j.location} · found{' '}
                       {formatExactDate(j.firstSeenAt)} ({relativeAge(j.firstSeenAt)})
                     </p>
                   </div>

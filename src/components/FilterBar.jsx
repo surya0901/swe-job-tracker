@@ -58,9 +58,11 @@ export default function FilterBar({
           onChange={(e) => update('roleFamily', e.target.value)}
           className="rounded-md border border-zinc-700 bg-zinc-900 px-2 py-1.5 text-sm text-zinc-200 focus:border-indigo-500 focus:outline-none"
         >
-          <option value="All">Software + tech ops</option>
+          <option value="All">All tech roles</option>
           <option value="swe">Software engineering</option>
-          <option value="tech_ops">Tech ops</option>
+          <option value="ai_data">AI, ML and data</option>
+          <option value="security">Security</option>
+          <option value="tech_ops">IT and tech ops</option>
         </select>
       )}
 

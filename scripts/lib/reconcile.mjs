@@ -6,19 +6,39 @@ import { classifyEligibility } from './eligibility.mjs'
 import { isTopCompany } from '../bigCompanies.mjs'
 import { detectCountry, detectLocationScope, detectWorkArrangement } from './geography.mjs'
 
-function sourceKey(source) {
-  return source.token ?? source.tenant
+import { sourceKey, legacySourceKey } from './sourceKey.mjs'
+
+const slug = (name) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')
+// Stored descriptions are excerpts: the full text is one click away on the
+// posting, and full text for every job made the published dataset too big.
+const DESCRIPTION_LIMIT = 1500
+
+export function jobIdFor(source, sourceJobId) {
+  return `${source.adapter}:${sourceKey(source)}:${sourceJobId}`
+}
+export function legacyJobIdFor(source, sourceJobId) {
+  return `${source.adapter}:${legacySourceKey(source)}:${sourceJobId}`
 }
 
 export function normalizeJob({ company, source, raw, nowIso, previousById }) {
-  const id = `${source.adapter}:${sourceKey(source)}:${raw.sourceJobId}`
-  const previous = previousById.get(id)
+  const id = jobIdFor(source, raw.sourceJobId)
+  const previous = previousById.get(id) ?? previousById.get(legacyJobIdFor(source, raw.sourceJobId))
   const eligibility = classifyEligibility({ title: raw.title, description: raw.description })
+  // Community lists only carry new grad roles, so "no signal in the title" means new grad here.
+  if (raw.newGradListed && eligibility.category === 'possibly_eligible') {
+    eligibility.category = 'explicit_new_grad'
+    eligibility.reviewState = 'auto'
+    eligibility.evidence = [`Listed as a new grad role on ${raw.listedOn ?? 'a community new grad list'}.`]
+  }
+  const companyName = raw.companyName || company.name
   return {
     id,
-    companyId: company.companyId,
-    companyName: company.name,
-    industry: company.industry,
+    companyId: raw.companyName ? slug(raw.companyName) : company.companyId,
+    // Which source run is responsible for this job (closing rules use it).
+    sourceGroupId: company.companyId,
+    companyName,
+    industry: raw.companyName ? 'Community list' : company.industry,
+    listedOn: raw.listedOn ?? null,
     title: raw.title,
     programType: detectProgramType(raw.title),
     location: raw.location || 'Not specified',
@@ -28,7 +48,7 @@ export function normalizeJob({ company, source, raw, nowIso, previousById }) {
     applyUrl: raw.applyUrl,
     sourceUrl: raw.sourceUrl,
     sourceAdapter: source.adapter,
-    description: raw.description,
+    description: raw.description && raw.description.length > DESCRIPTION_LIMIT ? raw.description.slice(0, DESCRIPTION_LIMIT) + '…' : raw.description,
     // Posted date only ever comes from a source-documented "posted" or
     // "published" semantic (see each adapter's comments) — never a
     // last-modified/updated timestamp. If a fresh fetch doesn't carry
@@ -56,7 +76,7 @@ export function normalizeJob({ company, source, raw, nowIso, previousById }) {
     softwareRelevance: eligibility.softwareRelevance,
     reviewState: eligibility.reviewState,
     roleFamily: eligibility.roleFamily ?? null,
-    isTopCompany: isTopCompany(company.name),
+    isTopCompany: isTopCompany(companyName),
   }
 }
 
@@ -75,7 +95,7 @@ export function reconcileJobs({ freshJobs, previousJobs, succeededCompanyIds, no
 
   for (const prevJob of previousJobs) {
     if (freshIds.has(prevJob.id)) continue
-    if (!succeededCompanyIds.has(prevJob.companyId)) {
+    if (!succeededCompanyIds.has(prevJob.sourceGroupId ?? prevJob.companyId)) {
       reconciled.push(prevJob)
       continue
     }

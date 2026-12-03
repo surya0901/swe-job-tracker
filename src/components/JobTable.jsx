@@ -115,9 +115,9 @@ export default function JobTable({
                     <span className="whitespace-nowrap rounded border border-zinc-700 bg-zinc-800/60 px-1.5 py-0.5 text-[10px] font-medium text-zinc-300">
                       {ELIGIBILITY_LABELS[job.eligibility] ?? '—'}
                     </span>
-                    {job.roleFamily === 'tech_ops' && (
+                    {job.roleFamily && job.roleFamily !== 'swe' && (
                       <span className="ml-1 whitespace-nowrap rounded border border-zinc-700 px-1.5 py-0.5 text-[10px] font-medium text-zinc-400">
-                        Tech ops
+                        {{ tech_ops: 'IT / tech ops', ai_data: 'AI / data', security: 'Security' }[job.roleFamily] ?? job.roleFamily}
                       </span>
                     )}
                     {job.reviewState === 'needs_review' && (

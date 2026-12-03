@@ -15,18 +15,26 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
-import { atsCandidateCompanies, workdayCandidateCompanies, manualCompanies } from './companies.mjs'
+import { atsCandidateCompanies, workdayCandidateCompanies, discoveredCandidateCompanies, communityCompany, manualOnlyCompanies as manualCompanies } from './companies.mjs'
 import { collectFromCandidate, slugify } from './lib/sources.mjs'
 import { mapWithConcurrency } from './lib/fetchWithRetry.mjs'
 import { isTopCompany } from './bigCompanies.mjs'
-import { normalizeJob, reconcileJobs, shouldKeepPreviousDataset as computeShouldKeep } from './lib/reconcile.mjs'
+import { normalizeJob, reconcileJobs, jobIdFor, shouldKeepPreviousDataset as computeShouldKeep } from './lib/reconcile.mjs'
+import { legacySourceKey } from './lib/sourceKey.mjs'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const ROOT = path.resolve(__dirname, '..')
 const DATA_DIR = path.join(ROOT, 'public', 'data')
-const CONCURRENCY = 6
+const CONCURRENCY = 16
+const CLOSED_RETENTION_DAYS = 30
 
-const allCandidateCompanies = [...atsCandidateCompanies, ...workdayCandidateCompanies]
+// Curated companies first, then every board discovered from the community
+// lists, then the community lists themselves as a safety net.
+const allCandidateCompanies = [...atsCandidateCompanies, ...workdayCandidateCompanies, ...discoveredCandidateCompanies, communityCompany]
+
+// Normalized apply URL, to drop a community-list copy of a job we already have from the employer.
+const urlKey = (u) => String(u ?? '').toLowerCase().replace(/^https?:\/\/(www\.)?/, '').replace(/[?#].*$/, '').replace(/\/(apply|application)\/?$/, '').replace(/\/$/, '')
+const titleKey = (company, title) => `${String(company).toLowerCase().replace(/[^a-z0-9]/g, '')}|${String(title).toLowerCase().replace(/[^a-z0-9]/g, '')}`
 
 async function readJsonIfExists(filePath, fallback) {
   try {
@@ -70,7 +78,14 @@ async function main() {
   const startedAt = new Date().toISOString()
   const nowIso = startedAt
 
-  const previousJobs = await readJsonIfExists(path.join(DATA_DIR, 'jobs.json'), [])
+  const previousJobsRaw = await readJsonIfExists(path.join(DATA_DIR, 'jobs.json'), [])
+  // One-time migration: Oracle/Eightfold ids used to read "adapter:undefined:123".
+  const sourceByCompanyId = new Map(allCandidateCompanies.map((c) => [slugify(c[0]), c[2][0]]))
+  const previousJobs = previousJobsRaw.map((j) => {
+    const src = sourceByCompanyId.get(j.companyId)
+    if (!src || !j.id.includes(':undefined:') || legacySourceKey(src) !== undefined) return j
+    return { ...j, id: jobIdFor(src, j.id.split(':undefined:')[1]) }
+  })
   const previousMeta = await readJsonIfExists(path.join(DATA_DIR, 'collection-meta.json'), {
     history: [],
   })
@@ -104,6 +119,14 @@ async function main() {
     }
   }
 
+  // Drop community-list copies of jobs we already fetched from the employer directly.
+  const directUrls = new Set(freshJobs.filter((j) => j.sourceAdapter !== 'community').map((j) => urlKey(j.applyUrl)))
+  const directTitles = new Set(freshJobs.filter((j) => j.sourceAdapter !== 'community').map((j) => titleKey(j.companyName, j.title)))
+  for (let i = freshJobs.length - 1; i >= 0; i--) {
+    const j = freshJobs[i]
+    if (j.sourceAdapter === 'community' && (directUrls.has(urlKey(j.applyUrl)) || directTitles.has(titleKey(j.companyName, j.title)))) freshJobs.splice(i, 1)
+  }
+
   // Reconcile: for companies whose source succeeded this run, any
   // previously-open job not seen again gets a miss counted rather than
   // being deleted outright — only closed after 3 consecutive clean misses.
@@ -131,7 +154,10 @@ async function main() {
     freshOpenCount: openJobCount,
   })
 
-  const finalJobs = shouldKeepPreviousDataset ? previousJobs : reconciled
+  const retentionCutoff = Date.now() - CLOSED_RETENTION_DAYS * 86400000
+  const finalJobs = (shouldKeepPreviousDataset ? previousJobs : reconciled).filter(
+    (j) => j.status !== 'closed' || Date.parse(j.lastCheckedAt ?? j.lastSeenAt ?? 0) > retentionCutoff,
+  )
 
   const manualRecords = manualCompanies.map(buildManualCompanyRecord)
   const connectedRecords = connected.map((r) => ({
@@ -140,6 +166,7 @@ async function main() {
     industry: r.industry,
     status: r.status,
     isTopCompany: isTopCompany(r.name),
+    discovered: Boolean(r.source?.discovered),
     source: r.source,
     careersUrl: null,
     programName: null,
@@ -185,7 +212,8 @@ async function main() {
     })),
   }
 
-  const history = [runSummary, ...(previousMeta.history ?? [])].slice(0, 100)
+  // Per-source detail is only kept for the latest run; older runs keep their totals.
+  const history = [runSummary, ...(previousMeta.history ?? []).map(({ sources: _sources, ...rest }) => rest)].slice(0, 100)
 
   const meta = {
     lastRunAt: finishedAt,
@@ -216,7 +244,7 @@ async function main() {
 
   await mkdir(DATA_DIR, { recursive: true })
   await writeFile(path.join(DATA_DIR, 'companies.json'), JSON.stringify(companies, null, 2))
-  await writeFile(path.join(DATA_DIR, 'jobs.json'), JSON.stringify(finalJobs, null, 2))
+  await writeFile(path.join(DATA_DIR, 'jobs.json'), JSON.stringify(finalJobs))
   await writeFile(path.join(DATA_DIR, 'collection-meta.json'), JSON.stringify(meta, null, 2))
 
   console.log(`Collection run finished at ${finishedAt}`)

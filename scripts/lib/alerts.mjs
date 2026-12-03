@@ -1,16 +1,17 @@
-// What counts as worth an instant alert. Deliberately strict: a top-tier
-// company, an open full-time role, a software or tech-ops discipline we are
-// confident about, and a posting that actually signals early-career fit.
-// "possibly_eligible" (software role, no new-grad signal) is NOT alerted —
-// it shows up on the site, but would make the alerts noisy.
+// What counts as worth an instant alert: ANY company (not only the top tier),
+// an open full-time role in software, AI/data, security or IT/tech ops that we
+// are confident about, and a posting that actually signals early-career fit.
+// "possibly_eligible" (tech role, no new-grad signal) is NOT alerted — it shows
+// up on the site, but would make the alerts noisy.
 
 import { isTopCompany } from '../bigCompanies.mjs'
 
+const FAMILY_LABEL = { swe: 'Software', ai_data: 'AI / data', security: 'Security', tech_ops: 'IT / tech ops' }
+
 export const ALERT_ELIGIBILITY = ['rotational_tdp', 'explicit_new_grad', 'entry_level']
 
-export function isAlertWorthy(job, { topCompany = isTopCompany } = {}) {
+export function isAlertWorthy(job) {
   if (job.status && job.status !== 'open') return false
-  if (!topCompany(job.companyName)) return false
   if (!ALERT_ELIGIBILITY.includes(job.eligibility)) return false
   if (job.softwareRelevance !== 'confirmed') return false
   // "Entry level" inferred from a "0-2 years" sentence in the body is a
@@ -30,17 +31,19 @@ const ELIGIBILITY_LABEL = {
 }
 
 export function describeJob(job) {
-  const family = job.roleFamily === 'tech_ops' ? 'Tech ops' : 'Software'
+  const family = FAMILY_LABEL[job.roleFamily] ?? 'Software'
   const posted = job.postedAt ? `posted ${job.postedAt.slice(0, 10)}` : 'posted date not published'
   const where = job.locationScope === 'Unknown' ? `${job.location} (location unclear)` : job.location
   return {
-    line: `${job.companyName} — ${job.title}`,
+    line: `${isTopCompany(job.companyName) ? '★ ' : ''}${job.companyName} — ${job.title}`,
     detail: `${family} · ${ELIGIBILITY_LABEL[job.eligibility] ?? job.eligibility} · ${where} · ${posted}`,
     url: job.applyUrl || job.sourceUrl,
   }
 }
 
-export function buildAlertMessage(jobs, { siteUrl } = {}) {
+export function buildAlertMessage(jobsIn, { siteUrl } = {}) {
+  // Top companies first, then newest.
+  const jobs = [...jobsIn].sort((a, b) => Number(isTopCompany(b.companyName)) - Number(isTopCompany(a.companyName)) || String(b.postedAt ?? '').localeCompare(String(a.postedAt ?? '')))
   const companies = [...new Set(jobs.map((j) => j.companyName))]
   const subject =
     jobs.length === 1

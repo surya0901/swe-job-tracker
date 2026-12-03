@@ -4,7 +4,7 @@
 // it runs unchanged in Node CLI / GitHub Actions and in a Cloudflare Worker.
 
 import { collectFromCandidate, sourceKey } from './sources.mjs'
-import { normalizeJob } from './reconcile.mjs'
+import { normalizeJob, legacyJobIdFor } from './reconcile.mjs'
 import { isAlertWorthy, buildAlertMessage } from './alerts.mjs'
 import { deliver, configuredChannels } from './notify.mjs'
 import { mapWithConcurrency } from './fetchWithRetry.mjs'
@@ -22,6 +22,10 @@ export function topCandidates(allCandidates) {
   return allCandidates.filter(([name]) => isTopCompany(name))
 }
 
+// Same job seen through two sources (an employer board and a community list).
+const urlKey = (u) => String(u ?? '').toLowerCase().replace(/^https?:\/\/(www\.)?/, '').replace(/[?#].*$/, '').replace(/\/(apply|application)\/?$/, '').replace(/\/$/, '')
+const titleKey = (company, title) => `${String(company).toLowerCase().replace(/[^a-z0-9]/g, '')}|${String(title).toLowerCase().replace(/[^a-z0-9]/g, '')}`
+
 /**
  * @returns {{ state, alerts, summary }} — `state` is the new state to
  * persist; jobs are only added to `seen` when their alert was delivered
@@ -35,10 +39,11 @@ export async function runWatch({
   siteUrl,
   fetchImpl = fetch,
   collect = collectFromCandidate,
-  concurrency = 6,
+  concurrency = 24,
 }) {
   const seen = { ...state.seen }
   const baselined = { ...state.companies }
+  const keys = { ...(state.keys ?? {}) } // url / company+title of jobs already handled
 
   const skipIdsFor = (candidate) => {
     const prefix = `${candidate.adapter}:${sourceKey(candidate)}:`
@@ -63,8 +68,15 @@ export async function runWatch({
     for (const raw of result.rawJobs) {
       if (!raw.title) continue
       const job = normalizeJob({ company: result, source: result.source, raw, nowIso, previousById: new Map() })
-      if (job.eligibility === 'excluded' || seen[job.id]) continue
-      if (firstPoll) baselineIds.push(job.id)
+      if (job.eligibility === 'excluded') continue
+      const legacy = legacyJobIdFor(result.source, raw.sourceJobId)
+      if (seen[job.id] || seen[legacy]) {
+        seen[job.id] = nowIso
+        continue
+      }
+      const dupe = keys[urlKey(job.applyUrl)] || keys[titleKey(job.companyName, job.title)]
+      keys[urlKey(job.applyUrl)] = keys[titleKey(job.companyName, job.title)] = nowIso
+      if (firstPoll || dupe) baselineIds.push(job.id)
       else if (isAlertWorthy(job)) newWorthy.push(job)
       else newOther.push(job.id)
     }
@@ -83,9 +95,10 @@ export async function runWatch({
   // Keep refreshing timestamps of what we still see; expire the rest.
   const cutoff = Date.parse(nowIso) - SEEN_TTL_MS
   for (const [id, at] of Object.entries(seen)) if (Date.parse(at) < cutoff) delete seen[id]
+  for (const [k, at] of Object.entries(keys)) if (Date.parse(at) < cutoff) delete keys[k]
 
   return {
-    state: { seen, companies: baselined, updatedAt: nowIso },
+    state: { seen, companies: baselined, keys, updatedAt: nowIso },
     alerts: newWorthy,
     summary: {
       polled: candidates.length,

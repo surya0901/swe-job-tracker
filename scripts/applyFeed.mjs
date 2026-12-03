@@ -1,6 +1,6 @@
 // Writes public/data/apply-feed.json: a small list of open, US, clearly
 // early-career software roles for the daily "apply to 10" checklist in
-// pyforge. Target companies first, then other big companies, newest first.
+// pyforge, across every tech family (software, AI/data, security, IT). Target companies first, then other big companies, newest first.
 import { readFileSync, writeFileSync } from 'node:fs';
 
 const TARGETS = ['citadel', 'hudson river trading', 'jane street', 'meta', 'microsoft', 'amazon', 'google', 'netflix', 'apple', 'nvidia', 'openai', 'goldman sachs', 'jpmorgan', 'j.p. morgan', 'jp morgan'];
@@ -9,7 +9,6 @@ const US = /united states|\busa?\b|\bremote\b|,\s*(A[KLRZ]|C[AOT]|D[CE]|FL|GA|HI
 function good(j) {
   if (j.status === 'closed' || j.verified === false) return false;
   if (j.reviewState === 'needs_review' || j.eligibility === 'possibly_eligible') return false;
-  if ((j.roleFamily ?? 'swe') !== 'swe') return false;
   if (j.locationScope === 'International') return false;
   if (j.locationScope !== 'US' && !US.test(j.location ?? '')) return false;
   const t = j.title ?? '';
@@ -26,7 +25,7 @@ const feed = jobs.filter(good).map((j) => {
   const posted = j.postedAt ?? j.firstSeenAt;
   const tier = isTarget(j.companyName) ? 'target' : j.isTopCompany ? 'big' : 'other';
   const ageDays = Math.max(0, Math.floor((now - new Date(posted).getTime()) / 86_400_000));
-  return { id: j.id, company: j.companyName, title: j.title, location: j.location, url: j.applyUrl, posted, ageDays, eligibility: j.eligibility, programType: j.programType, tier };
+  return { id: j.id, company: j.companyName, title: j.title, location: j.location, url: j.applyUrl, posted, ageDays, eligibility: j.eligibility, programType: j.programType, family: j.roleFamily ?? 'swe', tier };
 });
 // Freshness matters most (early applicants get read), with a head start for
 // your target companies and other big names.

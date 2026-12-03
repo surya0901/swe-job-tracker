@@ -10,7 +10,13 @@
 // rather than "connected", and the UI/report says so explicitly. Treat
 // them as a researched starting point, not verified live postings.
 
+import { readFileSync } from 'node:fs'
+
 export const atsCandidateCompanies = [
+  // DTCC's EDGE early career program lives on Oracle Recruiting Cloud
+  // (found from its own careers search: ebxr.fa.us2.oraclecloud.com, site CX_1).
+  ['DTCC', 'Finance', [{ adapter: 'oracle', host: 'ebxr.fa.us2.oraclecloud.com', site: 'CX_1' }]],
+  ['TIAA', 'Finance', [{ adapter: 'workday', tenant: 'tiaa', wd: 'wd1', site: 'Search' }]],
   // name, industry, [{adapter, token}, ...] — order = try priority
   // Amazon: amazon.jobs' own search JSON (verified live), newest-first.
   ['Amazon', 'Big Tech', [{ adapter: 'amazon', token: 'amazon-jobs' }]],
@@ -240,3 +246,23 @@ export const workdayCandidateCompanies = [
   ['State Street', 'Finance', wd('statestreet', 'wd1', 'Global')],
   ['Raymond James', 'Finance', wd('raymondjames', 'wd1', 'RaymondJamesCareers')],
 ]
+
+// Boards found automatically by scripts/discover.mjs from the apply links on
+// the community new grad lists, each verified with a live request before it
+// is written. Regenerated daily by .github/workflows/discover.yml.
+const norm = (n) => n.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]/g, '').replace(/(incorporated|inc|llc|corp|corporation|company|co|group|holdings|plc|ltd)$/, '')
+const discoveredRaw = (() => {
+  try {
+    return JSON.parse(readFileSync(new URL('./data/discovered-sources.json', import.meta.url), 'utf8'))
+  } catch {
+    return []
+  }
+})()
+export const discoveredCandidateCompanies = discoveredRaw.map((d) => [d.name, 'Discovered', d.candidates.map((c) => ({ ...c, discovered: true }))])
+
+// A manual-only company whose board was discovered is polled now, not listed as "check manually".
+const discoveredNames = new Set(discoveredRaw.map((d) => norm(d.name)))
+export const manualOnlyCompanies = manualCompanies.filter(([name]) => !discoveredNames.has(norm(name)))
+
+// Crowdsourced new grad lists (SimplifyJobs, vanshb03, speedyapply) as one extra source.
+export const communityCompany = ['Community new grad lists', 'Community', [{ adapter: 'community', token: 'community-lists' }]]

@@ -6,7 +6,7 @@ import { htmlToText } from '../htmlText.mjs'
 // not a documented public API the way Greenhouse/Lever/Ashby are, so each
 // tenant/site pair in scripts/companies.mjs has been individually
 // verified by an actual successful call, not guessed.
-const QUERIES = ['software engineer', 'technology development program', 'software developer']
+const QUERIES = ['software engineer', 'software developer', 'technology development program', 'technology analyst', 'developer', 'data', 'machine learning', 'early career', 'graduate', '2027']
 const PAGE_SIZE = 20
 const MAX_PAGES_PER_QUERY = 10 // operational cap — see listCoverageComplete
 const MAX_DETAIL_FETCHES = 120 // operational cap — see detailCoverageComplete
@@ -14,7 +14,7 @@ const DETAIL_CONCURRENCY = 5
 
 export async function fetchWorkdayJobs(
   { tenant, wd, site },
-  { queries = QUERIES, maxPages = MAX_PAGES_PER_QUERY, maxDetails = MAX_DETAIL_FETCHES, skipSourceIds = null } = {},
+  { queries = QUERIES, maxPages = MAX_PAGES_PER_QUERY, maxDetails = MAX_DETAIL_FETCHES, skipSourceIds = null, titleGate = null } = {},
 ) {
   const base = `https://${tenant}.${wd}.myworkdayjobs.com/wday/cxs/${tenant}/${site}`
   const candidatesByPath = new Map()
@@ -63,7 +63,8 @@ export async function fetchWorkdayJobs(
 
   // `skipSourceIds` lets the alert watcher skip postings it has already
   // processed, so a 1-minute poll only spends detail requests on new ones.
-  const candidates = [...candidatesByPath.values()].filter((j) => !skipSourceIds?.has(j.externalPath))
+  // Titles that would be dropped anyway (sales, senior, intern...) never cost a detail request.
+  const candidates = [...candidatesByPath.values()].filter((j) => !skipSourceIds?.has(j.externalPath) && (!titleGate || titleGate(j.title ?? '')))
   const toFetchDetails = candidates.slice(0, maxDetails)
   const detailCoverageComplete = candidates.length <= maxDetails
 

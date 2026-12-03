@@ -17,19 +17,35 @@ import { fetchEightfoldPcsxJobs } from './adapters/eightfoldPcsx.mjs'
 import { fetchWalmartJobs } from './adapters/walmart.mjs'
 import { fetchIntuitJobs } from './adapters/intuit.mjs'
 import { fetchIbmJobs } from './adapters/ibm.mjs'
+import { fetchSmartRecruitersJobs } from './adapters/smartrecruiters.mjs'
+import { fetchCommunityJobs } from './adapters/community.mjs'
+import { titleWorthChecking } from './eligibility.mjs'
 
 // "full" is the thorough collection (deep paging); "watch" is the light
 // newest-first poll used every minute — one or two pages, and Workday
 // detail requests only for postings not seen before.
 const ADAPTERS = {
-  greenhouse: (source) => fetchGreenhouseJobs(source.token),
+  greenhouse: (source, { mode }) =>
+    fetchGreenhouseJobs(source.token, source.discovered || mode === 'watch' ? { titleGate: titleWorthChecking, maxDetails: mode === 'watch' ? 15 : 40 } : {}),
   lever: (source) => fetchLeverJobs(source.token),
   ashby: (source) => fetchAshbyJobs(source.token),
   workday: (source, { mode, skipSourceIds }) =>
     mode === 'watch'
-      ? fetchWorkdayJobs(source, { queries: [''], maxPages: 2, maxDetails: 30, skipSourceIds })
-      : fetchWorkdayJobs(source),
-  apple: (_source, { mode }) => fetchAppleJobs({ query: 'software engineer', maxPages: mode === 'watch' ? 1 : 4 }),
+      ? fetchWorkdayJobs(source, { queries: source.discovered ? ['', 'software'] : ['', 'software', 'technology', 'graduate'], maxPages: 1, maxDetails: 20, skipSourceIds, titleGate: titleWorthChecking })
+      : source.discovered
+        ? fetchWorkdayJobs(source, { queries: ['', 'software', 'technology', 'data', 'graduate'], maxPages: 1, maxDetails: 40, titleGate: titleWorthChecking })
+        : fetchWorkdayJobs(source, { maxPages: 5, titleGate: titleWorthChecking }),
+  apple: async (_source, { mode }) => {
+    const queries = mode === 'watch' ? ['software engineer'] : ['software engineer', 'machine learning', 'data', 'new grad']
+    const all = new Map()
+    let complete = true
+    for (const query of queries) {
+      const r = await fetchAppleJobs({ query, maxPages: mode === 'watch' ? 1 : 4 })
+      for (const j of r.jobs) all.set(j.sourceJobId, j)
+      if (r.coverageComplete === false) complete = false
+    }
+    return { jobs: [...all.values()], coverageComplete: complete }
+  },
   jpmorgan: (_source, { mode }) =>
     mode === 'watch'
       ? fetchJpmorganJobs({ keywords: ['software engineer', 'technology'], maxPages: 1 })
@@ -38,30 +54,37 @@ const ADAPTERS = {
     fetchOracleJobs({
       host: source.host,
       site: source.site,
-      keywords: mode === 'watch' ? ['software engineer'] : ['software engineer', 'software engineer program', 'technology'],
+      // A blank keyword returns everything newest first, which is what catches a brand new posting.
+      keywords: mode === 'watch' ? ['', 'software', 'program'] : ['', 'software', 'developer', 'technology', 'program', 'data', 'analyst', 'graduate'],
       maxPages: mode === 'watch' ? 1 : 3,
     }),
   eightfold: (source, { mode }) => fetchEightfoldJobs({ host: source.host, domain: source.domain, maxPages: mode === 'watch' ? 1 : 4 }),
   goldman: (_source, { mode }) =>
     fetchGoldmanJobs({ searchTerms: mode === 'watch' ? ['software engineer'] : ['software engineer', 'engineer'], maxPages: mode === 'watch' ? 1 : 3 }),
-  google: (_source, { mode }) => fetchGoogleJobs({ queries: ['software engineer'], maxPages: mode === 'watch' ? 1 : 3 }),
+  google: (_source, { mode }) =>
+    fetchGoogleJobs({ queries: mode === 'watch' ? ['software engineer'] : ['software engineer', 'machine learning', 'data', 'university graduate'], maxPages: mode === 'watch' ? 1 : 3 }),
   walmart: (_source, { mode }) => fetchWalmartJobs({ maxPages: mode === 'watch' ? 1 : 4 }),
   intuit: (_source, { mode }) => fetchIntuitJobs({ maxPages: mode === 'watch' ? 1 : 3 }),
   ibm: (_source, { mode }) => fetchIbmJobs({ maxPages: mode === 'watch' ? 1 : 4 }),
   eightfoldPcsx: (source, { mode }) =>
-    fetchEightfoldPcsxJobs({ host: source.host, domain: source.domain, queries: ['software engineer'], maxPages: mode === 'watch' ? 1 : 4 }),
+    fetchEightfoldPcsxJobs({
+      host: source.host,
+      domain: source.domain,
+      queries: mode === 'watch' ? ['software engineer', 'new grad'] : ['software engineer', 'new grad', 'university', 'data scientist', 'machine learning', 'technology analyst'],
+      maxPages: mode === 'watch' ? 1 : 4,
+    }),
+  smartrecruiters: (source, { mode }) => fetchSmartRecruitersJobs({ token: source.token, maxPages: mode === 'watch' ? 1 : 5 }),
+  community: () => fetchCommunityJobs(),
   amazon: (_source, { mode }) =>
     fetchAmazonJobs({
-      categories: ['software-development', 'systems-quality-security-engineering'],
+      categories: ['software-development', 'systems-quality-security-engineering', 'machine-learning-science', 'data-science', 'solutions-architect'],
       maxPages: mode === 'watch' ? 1 : 4,
     }),
 }
 
 // A source's stable identity component for job-id construction: the ATS
 // board token, or the Workday tenant.
-export function sourceKey(source) {
-  return source.token ?? source.tenant ?? source.site ?? source.domain
-}
+export { sourceKey, legacySourceKey } from './sourceKey.mjs'
 
 export function slugify(name) {
   return name

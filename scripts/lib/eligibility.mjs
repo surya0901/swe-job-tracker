@@ -14,18 +14,37 @@
 const SOFTWARE_CORE_TITLE = [
   /software engineer/i,
   /\bswe\b/i,
+  /\bsde\b/i,
   /software develop/i,
+  /\bengineer,? software\b/i,
+  /\bsoftware\b[^,|]{0,30}\b(engineer|developer|programmer)\b/i,
   // Not strictly adjacent — real titles look like "Backend/API Engineer"
   // or "Backend, Payments Engineer" as often as "Backend Engineer".
-  /\b(backend|back-end|frontend|front-end|full[\s-]?stack|\bAPI\b)\b[^,|]{0,40}\b(engineer|developer)\b/i,
+  /\b(backend|back-end|frontend|front-end|full[\s-]?stack|\bAPI\b|web|mobile|ios|android|game|embedded software|firmware)\b[^,|]{0,40}\b(engineer|developer)\b/i,
   /platform engineer/i,
   /infrastructure engineer/i,
   /site reliability|\bsre\b/i,
-  /qa engineer|test engineer|sdet|quality assurance engineer/i,
-  /data engineer/i,
+  /qa engineer|test engineer|sdet|quality assurance engineer|automation engineer/i,
   /\bprogrammer\b/i,
-  /application developer/i,
+  /application(s)? (developer|engineer|programmer)/i,
+  /(?<!business |real estate |land |talent |product |course |curriculum |content |sales |site )developer\b/i,
+  /\b(devops|devsecops|cloud|systems software|solutions?|forward deployed|integration|implementation|production) engineer/i,
+  /\bmember of technical staff\b|\bmts\b|\bamts\b/i,
+  /\btechnology (associate|analyst|engineer)\b/i,
 ]
+
+// AI / ML / data roles: the user wants these alongside software.
+const AI_DATA_TITLE = [
+  /machine learning|\bml\b|\bmlops\b/i,
+  /\bai\b|artificial intelligence|\bgenai\b|\bllm\b|deep learning|computer vision|\bnlp\b/i,
+  /data (engineer|scientist|science|platform|infrastructure)/i,
+  /analytics engineer/i,
+  /applied scien|research (engineer|scientist)/i,
+  /\bquant(itative)? (developer|engineer|researcher)\b/i,
+]
+
+// Security engineering / analyst roles.
+const SECURITY_TITLE = [/(cyber|information|application|cloud|network|product|offensive|detection)?\s*security (engineer|analyst|developer|associate)/i, /cybersecurity/i, /\binfosec\b/i, /penetration tester|\bsoc analyst\b/i]
 
 // Technology-operations style roles: running and supporting production
 // systems rather than writing product code. Deliberately limited to
@@ -45,6 +64,12 @@ const TECH_OPS_TITLE = [
   /systems administrator/i,
   /(technology|it) analyst/i,
   /\bnoc (engineer|analyst)\b/i,
+  /\b(it|technology|technical|systems?) (business )?(systems )?analyst/i,
+  /business systems analyst/i,
+  /\bit (associate|specialist|engineer)\b/i,
+  /network engineer|systems engineer,? (it|infrastructure|cloud)|database (administrator|engineer)|\bdba\b/i,
+  /\bdigital technology\b|\bdigital & technology\b|\binformation technology\b/i,
+  /\btechnology\b.*\b(program|rotation|graduate|analyst|associate)\b/i,
 ]
 
 const PROGRAM_TITLE = [
@@ -56,6 +81,10 @@ const PROGRAM_TITLE = [
   /leadership program/i,
   /engineering (development|rotation|leadership)/i,
   /technology (development|leadership) program/i,
+  // Year-stamped early-career programs: "[2027 EDGE Program]", "2027 Analyst Program"
+  /\b20(2[6-9])\b[^|]{0,60}\bprogram(me)?\b/i,
+  /\bprogram(me)?\b[^|]{0,60}\b20(2[6-9])\b/i,
+  /\b(analyst|associate|graduate|early (career|talent)|emerging talent|campus) program(me)?\b/i,
 ]
 
 const NON_SOFTWARE_DISCIPLINE = [
@@ -108,9 +137,24 @@ function matchesAny(patterns, text) {
   return text ? patterns.some((re) => re.test(text)) : false
 }
 
+// Titles that mention AI, data, security or "developer" but are not technical
+// jobs: sales, recruiting, AI training/annotation gigs, writers and so on.
+const NON_TECH_ROLE = /\b(sales|account (executive|manager)|marketing|recruit(er|ing)|trainer|tutor|writer|annotat\w*|labell?er|customer success|attorney|counsel|paralegal|nurse|driver|accountant|teacher|instructor|lecturer|professor)\b/i
+
 export function classifySoftwareRelevance({ title, description = '' }) {
+  if (NON_TECH_ROLE.test(title) && !/software engineer|developer|data engineer/i.test(title)) {
+    return { relevance: 'not_software', roleFamily: null, reason: 'Title names a non-technical function (sales, recruiting, training, writing...).' }
+  }
   if (matchesAny(SOFTWARE_CORE_TITLE, title)) {
     return { relevance: 'confirmed', roleFamily: 'swe', reason: 'Title names a specific software engineering discipline.' }
+  }
+
+  if (matchesAny(AI_DATA_TITLE, title) && !matchesAny(NON_SOFTWARE_DISCIPLINE, title)) {
+    return { relevance: 'confirmed', roleFamily: 'ai_data', reason: 'Title names an AI, machine learning or data discipline.' }
+  }
+
+  if (matchesAny(SECURITY_TITLE, title)) {
+    return { relevance: 'confirmed', roleFamily: 'security', reason: 'Title names a security engineering or analyst discipline.' }
   }
 
   if (matchesAny(TECH_OPS_TITLE, title)) {
@@ -121,7 +165,7 @@ export function classifySoftwareRelevance({ title, description = '' }) {
     if (matchesAny(NON_SOFTWARE_DISCIPLINE, title)) {
       return { relevance: 'not_software', roleFamily: null, reason: 'Title names a non-software discipline (e.g. welding, materials, mechanical).' }
     }
-    if (matchesAny(SOFTWARE_TRACK_EVIDENCE, title) || matchesAny(SOFTWARE_TRACK_EVIDENCE, description)) {
+    if (matchesAny(SOFTWARE_TRACK_EVIDENCE, title) || matchesAny(SOFTWARE_TRACK_EVIDENCE, description) || /\b(technology|tech|digital|data|cyber|software)\b/i.test(title) || /\b(IT|AI)\b/.test(title)) {
       return { relevance: 'confirmed', roleFamily: 'swe', reason: 'Rotational/development program with an explicit software track.' }
     }
     if (matchesAny(NON_SOFTWARE_DISCIPLINE, description)) {
@@ -213,7 +257,7 @@ const HARD_EXCLUDE_TITLE = [
 
 const ROTATIONAL_SIGNAL = PROGRAM_TITLE
 
-const NEW_GRAD_TITLE_SIGNAL = [/new grad/i, /university grad/i, /college grad/i, /class of \d{4}/i, /new college grad/i]
+const NEW_GRAD_TITLE_SIGNAL = [/new grad/i, /university grad/i, /college grad/i, /class of \d{4}/i, /new college grad/i, /recent grad/i, /\bcampus\b/i, /early[\s-]?career/i, /early talent/i, /emerging talent/i, /graduate (program|scheme|hire|analyst|engineer|developer)/i, /\b20(2[6-9])\b/]
 
 const NEW_GRAD_DESC_SIGNAL = [
   /new grad(uate)?/i,
@@ -226,7 +270,7 @@ const NEW_GRAD_DESC_SIGNAL = [
 ]
 
 const ENTRY_LEVEL_TITLE_SIGNAL = [
-  /\b(?:[Ee]ngineer|[Dd]eveloper)\s*I\b/,
+  /\b(?:[Ee]ngineer|[Dd]eveloper|[Ss]cientist|[Aa]nalyst|[Pp]rogrammer)\s*I\b/,
   /\bassociate\b/i,
   /\bjunior\b/i,
   /\bentry[\s-]?level\b/i,
@@ -356,3 +400,11 @@ export function classifyEligibility({ title, description = '' }) {
 }
 
 export { classifySoftwareRelevance as _classifySoftwareRelevance }
+
+/** Cheap title-only check: could this posting survive classification? Used to
+ * skip detail requests for titles that would be dropped anyway. */
+export function titleWorthChecking(title) {
+  if (!title) return false
+  if (classifySoftwareRelevance({ title }).relevance === 'not_software') return false
+  return !HARD_EXCLUDE_TITLE.some(({ re }) => re.test(title))
+}

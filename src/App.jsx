@@ -512,5 +512,6 @@ function isAlertWorthy(job) {
   // "Unknown" often hides plainly foreign cities, so only announce those
   // when the text itself looks US or remote.
   if (job.locationScope === 'Unknown' && !US_HINT.test(job.location || '')) return false
-  return (job.roleFamily ?? 'swe') === 'swe'
+  // Every tech family counts: software, AI/data, security, IT and tech ops.
+  return true
 }

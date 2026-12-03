@@ -1,0 +1,46 @@
+name: Discover new employer job boards
+
+# Reads the apply links on the community new grad lists (SimplifyJobs,
+# vanshb03, speedyapply), finds every Workday / Oracle / Greenhouse / Lever /
+# Ashby / SmartRecruiters board behind them, checks each with a live request,
+# and commits the verified list. The collector and the alert watcher then
+# poll those boards directly, so new postings are caught at the source.
+
+on:
+  schedule:
+    - cron: '23 9 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: discover
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Find and verify boards
+        run: node scripts/discover.mjs
+      - name: Commit the verified list
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scripts/data/discovered-sources.json
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git commit -m "chore: update discovered job boards"
+          git pull --rebase origin main
+          git push
+      # Pushes made with GITHUB_TOKEN do not trigger other workflows, so refresh the site explicitly.
+      - name: Refresh the site with the new boards
+        run: gh workflow run deploy.yml -R ${{ github.repository }}
+        env:
+          GH_TOKEN: ${{ github.token }}

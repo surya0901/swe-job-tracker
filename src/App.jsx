@@ -167,6 +167,16 @@ export default function App() {
     saveUserData(userData)
   }, [userData])
 
+  // pyforge (same site, surya0901.github.io) writes "Applied" into this same
+  // storage key. Pick those changes up live when it is open in another tab.
+  useEffect(() => {
+    const onStorage = (e) => {
+      if (e.key === 'swe-tracker:userdata:v2') setUserData((prev) => ({ ...loadUserData(), lastVisitAt: prev.lastVisitAt }))
+    }
+    window.addEventListener('storage', onStorage)
+    return () => window.removeEventListener('storage', onStorage)
+  }, [])
+
   const handleRefresh = async () => {
     setRefreshing(true)
     setRefreshError(null)
@@ -328,7 +338,15 @@ export default function App() {
         ...prev,
         overrides: {
           ...prev.overrides,
-          [id]: { status: 'To Apply', notes: '', ...prev.overrides[id], ...patch },
+          [id]: {
+            status: 'To Apply',
+            notes: '',
+            ...prev.overrides[id],
+            ...patch,
+            // pyforge counts applications by day, so remember when a job first left "To Apply".
+            ...(patch.status && patch.status !== 'To Apply' && !prev.overrides[id]?.appliedAt ? { appliedAt: new Date().toISOString() } : {}),
+            updatedAt: new Date().toISOString(),
+          },
         },
       }
     })

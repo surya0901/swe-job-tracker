@@ -86,6 +86,7 @@ async function main() {
   const previousJobs = previousJobsRaw.map((j) => {
     const src = sourceByCompanyId.get(j.companyId)
     if (!src || !j.id.includes(':undefined:') || legacySourceKey(src) !== undefined) return j
+    // (Oracle/Eightfold only: their legacy key was undefined.)
     return { ...j, id: jobIdFor(src, j.id.split(':undefined:')[1]) }
   })
   const previousMeta = await readJsonIfExists(path.join(DATA_DIR, 'collection-meta.json'), {
@@ -93,7 +94,29 @@ async function main() {
   })
   const previousById = new Map(previousJobs.map((j) => [j.id, j]))
 
-  const results = await mapWithConcurrency(allCandidateCompanies, CONCURRENCY, collectFromCandidate)
+  // Time budget: 3,900 boards behind Workday's rate limit took over an hour, and
+  // the site only updates when a run ends. So each run checks the important
+  // sources first (hand-picked, community lists, big companies, NJ employers,
+  // boards that posted in the last 30 days), then as many of the rest as fit,
+  // starting from a different third each run. Unchecked companies keep their
+  // previous jobs untouched; nothing is closed for not being checked.
+  const budgetMs = Number(process.env.COLLECT_BUDGET_MINUTES || 25) * 60000
+  const deadline = Date.now() + budgetMs
+  const isHot = ([name, , cands]) => {
+    const c = cands[0] ?? {}
+    return !c.discovered || isTopCompany(name) || c.nj || Date.now() / 1000 - (c.latestPostingSec ?? 0) < 30 * 86400
+  }
+  const hot = allCandidateCompanies.filter(isHot)
+  const cold = allCandidateCompanies.filter((c) => !isHot(c))
+  const shift = Math.floor(Date.now() / (2 * 3600000)) % 3
+  const coldOrdered = [...cold.slice(Math.floor((cold.length * shift) / 3)), ...cold.slice(0, Math.floor((cold.length * shift) / 3))]
+  const ordered = [...hot, ...coldOrdered]
+  const allResults = await mapWithConcurrency(ordered, CONCURRENCY, (company) =>
+    Date.now() > deadline ? { companyId: slugify(company[0]), name: company[0], status: 'not_checked' } : collectFromCandidate(company),
+  )
+  const notChecked = allResults.filter((r) => r.status === 'not_checked')
+  const results = allResults.filter((r) => r.status !== 'not_checked')
+  console.log(`Checked ${results.length} of ${ordered.length} sources (${hot.length} priority); ${notChecked.length} left for the next runs.`)
 
   const connected = results.filter((r) => r.status === 'connected')
   const failing = results.filter((r) => r.status === 'source_failing')
@@ -201,7 +224,10 @@ async function main() {
     failureCategory: categorizeFailure(r.error),
   }))
 
-  const companies = [...connectedRecords, ...failingRecords, ...manualRecords]
+  // Companies not reached this run keep their last known record.
+  const previousCompanies = new Map((await readJsonIfExists(path.join(DATA_DIR, 'companies.json'), [])).map((c) => [c.companyId, c]))
+  const carriedRecords = notChecked.map((r) => previousCompanies.get(r.companyId)).filter(Boolean)
+  const companies = [...connectedRecords, ...failingRecords, ...carriedRecords, ...manualRecords]
 
   const finishedAt = new Date().toISOString()
   const runSummary = {

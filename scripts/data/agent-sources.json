@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "name": "Harmonic",
+    "found": "2026-12-04T23:45:31.868056Z",
+    "nj": false,
+    "candidates": [
+      {
+        "adapter": "greenhouse",
+        "token": "harmonic"
+      }
+    ]
+  }
+]

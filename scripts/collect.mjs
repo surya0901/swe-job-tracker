@@ -13,6 +13,7 @@
 
 import { readFile, writeFile, mkdir } from 'node:fs/promises'
 import { gzipSync, gunzipSync } from 'node:zlib'
+import { classifyEligibility } from './lib/eligibility.mjs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -93,7 +94,11 @@ async function main() {
   const previousMeta = await readJsonIfExists(path.join(DATA_DIR, 'collection-meta.json'), {
     history: [],
   })
-  const previousById = new Map(previousJobs.map((j) => [j.id, j]))
+  // Full posting text from the last run, so roles whose detail we skip are still
+  // classified on the whole posting (requirements often sit past the first 1,500 characters).
+  let savedPostings = {}
+  try { savedPostings = JSON.parse(gunzipSync(await readFile(path.join(DATA_DIR, 'postings.json.gz'))).toString('utf8')) } catch { /* first run */ }
+  const previousById = new Map(previousJobs.map((j) => [j.id, savedPostings[j.id] && savedPostings[j.id].length > (j.description?.length ?? 0) ? { ...j, description: savedPostings[j.id] } : j]))
 
   // Time budget: 3,900 boards behind Workday's rate limit took over an hour, and
   // the site only updates when a run ends. So each run checks the important
@@ -324,6 +329,16 @@ async function main() {
 
   await mkdir(DATA_DIR, { recursive: true })
   await writeFile(path.join(DATA_DIR, 'companies.json'), JSON.stringify(companies, null, 2))
+  // Roles carried over without a fresh fetch are re-checked against their saved posting, so a
+  // newly added rule (like 2+ required years) applies to them too.
+  for (const j of finalJobs) {
+    if (j.status !== 'open' || j.eligibility === 'excluded' || j.fullDescription) continue
+    const text = savedPostings[j.id]
+    if (!text) continue
+    const e = classifyEligibility({ title: j.title, description: text })
+    if (e.category === 'excluded') { j.eligibility = 'excluded'; j.eligibilityEvidence = e.evidence; j.eligibilityExcerpts = e.excerpts }
+  }
+
   // Full posting text for open early career roles, gzipped and kept apart from jobs.json.
   // Roles not re-fetched this run keep the text from the previous file.
   const postingsPath = path.join(DATA_DIR, 'postings.json.gz')

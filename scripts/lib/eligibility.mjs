@@ -226,14 +226,30 @@ const YEARS_PATTERN = /(\d+)\+?\s*(?:-\s*\d+\s*)?(?:years?|yrs?)/i
 function findRequiredYearsClause(description) {
   if (!description) return null
   let strictest = null
-  for (const clause of splitSentences(description)) {
-    if (/(preferred|nice to have|a plus|bonus|ideally)/i.test(clause)) continue
-    if (!/(require|must have|minimum of|at least)/i.test(clause)) continue
-    const match = clause.match(YEARS_PATTERN)
-    if (!match) continue
-    const years = Number(match[1])
-    if (!strictest || years < strictest.minYears) {
-      strictest = { minYears: years, clauseText: clause.trim().slice(0, 300) }
+  // Walk line by line so a "Preferred qualifications" section is skipped as a whole,
+  // while "Basic/Minimum/Required qualifications" sections count even without the word "require".
+  let inPreferred = false
+  for (const rawLine of description.split(/\n+/)) {
+    const line = rawLine.replace(/[\u2010-\u2015]/g, '-')
+    const head = line.trim()
+    if (/^(preferred|desired|bonus|nice to have|additional|plus)\b.{0,40}$/i.test(head) || /preferred (qualifications|skills|experience)\s*:?$/i.test(head)) { inPreferred = true; continue }
+    if (/^(basic|minimum|required|requirements|qualifications|what you (need|bring)|you have|must have|who you are)\b.{0,40}$/i.test(head)) { inPreferred = false; continue }
+    if (inPreferred) continue
+    for (const clause of splitSentences(line)) {
+      if (/(preferred|nice to have|a plus|bonus|ideally|desired)/i.test(clause)) continue
+      const match = clause.match(YEARS_PATTERN)
+      if (!match) continue
+      // Needs to be about the candidate's experience, not company history or benefits.
+      if (!/(experience|exp\.|background|working (in|with|as)|professional)/i.test(clause)) continue
+      if (/(company|founded|history|anniversary|vesting|benefit|tenure|401)/i.test(clause)) continue
+      // "less than 2 years" is a ceiling, not a requirement.
+      if (/(less than|under|up to|no more than|fewer than|maximum of)\s*\d/i.test(clause)) continue
+      // "a degree OR 3 years" and "2 years ... or an advanced degree" are alternatives that a degree satisfies.
+      if (/,?\s\bor\b\s*(?:a minimum of\s*|at least\s*|equivalent\s*)?\d+\+?\s*(?:-\s*\d+\s*)?(years?|yrs?)/i.test(clause) && /degree|bachelor|master/i.test(clause)) continue
+      if (/\bor (an? )?(advanced|graduate|master'?s?|ms|phd)\b/i.test(clause)) continue
+      const years = Number(match[1])
+      if (years > 15) continue
+      if (!strictest || years < strictest.minYears) strictest = { minYears: years, clauseText: clause.trim().slice(0, 300) }
     }
   }
   return strictest
@@ -333,7 +349,9 @@ export function classifyEligibility({ title, description = '' }) {
   }
 
   const requiredYears = findRequiredYearsClause(description)
-  if (requiredYears && requiredYears.minYears >= 3) {
+  // Surya has internships and part-time roles but no full-time years, so 2+ required years rules a role out,
+  // unless the title itself says new grad or early career.
+  if (requiredYears && requiredYears.minYears >= 2 && !matchesAny(NEW_GRAD_TITLE_SIGNAL, title)) {
     return {
       category: 'excluded',
       softwareRelevance: softwareRelevance.relevance,
@@ -389,13 +407,13 @@ export function classifyEligibility({ title, description = '' }) {
       excerpts: [],
     }
   }
-  if (requiredYears && requiredYears.minYears <= 2) {
+  if (requiredYears && requiredYears.minYears <= 1) {
     return {
       category: 'entry_level',
       softwareRelevance: softwareRelevance.relevance,
       roleFamily: softwareRelevance.roleFamily,
       reviewState,
-      evidence: ['Description requires limited (0-2 year range) experience — see excerpt for the source\'s exact wording.'],
+      evidence: ['Description requires at most 1 year of experience — see excerpt for the source\'s exact wording.'],
       excerpts: [requiredYears.clauseText],
     }
   }

@@ -1095,17 +1095,17 @@
     "coverageStats": {}
   },
   {
-    "companyId": "pnc-financial-services",
-    "name": "PNC Financial Services",
-    "industry": "Finance",
+    "companyId": "adobe",
+    "name": "Adobe",
+    "industry": "SaaS",
     "status": "connected",
-    "isTopCompany": false,
+    "isTopCompany": true,
     "discovered": false,
     "source": {
       "adapter": "workday",
-      "tenant": "pnc",
+      "tenant": "adobe",
       "wd": "wd5",
-      "site": "External"
+      "site": "external_experienced"
     },
     "careersUrl": null,
     "programName": null,
@@ -1113,22 +1113,22 @@
     "coverageStats": {
       "listCoverageComplete": true,
       "detailCoverageComplete": true,
-      "candidatesFound": 8,
-      "detailsFetched": 3
+      "candidatesFound": 25,
+      "detailsFetched": 0
     }
   },
   {
-    "companyId": "target",
-    "name": "Target",
-    "industry": "Retail",
+    "companyId": "mastercard",
+    "name": "Mastercard",
+    "industry": "Finance",
     "status": "connected",
-    "isTopCompany": false,
+    "isTopCompany": true,
     "discovered": false,
     "source": {
       "adapter": "workday",
-      "tenant": "target",
-      "wd": "wd5",
-      "site": "targetcareers"
+      "tenant": "mastercard",
+      "wd": "wd1",
+      "site": "CorporateCareers"
     },
     "careersUrl": null,
     "programName": null,
@@ -1137,6 +1137,167 @@
       "listCoverageComplete": true,
       "detailCoverageComplete": true,
       "candidatesFound": 2,
+      "detailsFetched": 0
+    }
+  },
+  {
+    "companyId": "ebay",
+    "name": "eBay",
+    "industry": "E-commerce",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": false,
+    "source": {
+      "adapter": "workday",
+      "tenant": "ebay",
+      "wd": "wd5",
+      "site": "apply"
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {
+      "listCoverageComplete": true,
+      "detailCoverageComplete": true,
+      "candidatesFound": 33,
+      "detailsFetched": 9
+    }
+  },
+  {
+    "companyId": "capital-one",
+    "name": "Capital One",
+    "industry": "Finance",
+    "status": "connected",
+    "isTopCompany": true,
+    "discovered": false,
+    "source": {
+      "adapter": "workday",
+      "tenant": "capitalone",
+      "wd": "wd12",
+      "site": "Capital_One"
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 1,
+      "detailsFetched": 0
+    }
+  },
+  {
+    "companyId": "salesforce",
+    "name": "Salesforce",
+    "industry": "SaaS",
+    "status": "connected",
+    "isTopCompany": true,
+    "discovered": false,
+    "source": {
+      "adapter": "workday",
+      "tenant": "salesforce",
+      "wd": "wd12",
+      "site": "External_Career_Site"
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {
+      "listCoverageComplete": true,
+      "detailCoverageComplete": true,
+      "candidatesFound": 25,
+      "detailsFetched": 6
+    }
+  },
+  {
+    "companyId": "visa",
+    "name": "Visa",
+    "industry": "Finance",
+    "status": "connected",
+    "isTopCompany": true,
+    "discovered": false,
+    "source": {
+      "adapter": "workday",
+      "tenant": "visa",
+      "wd": "wd5",
+      "site": "Visa"
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {
+      "listCoverageComplete": true,
+      "detailCoverageComplete": true,
+      "candidatesFound": 18,
+      "detailsFetched": 2
+    }
+  },
+  {
+    "companyId": "cvs-health",
+    "name": "CVS Health",
+    "industry": "Healthcare",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": false,
+    "source": {
+      "adapter": "workday",
+      "tenant": "cvshealth",
+      "wd": "wd1",
+      "site": "CVS_Health_Careers"
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 7,
+      "detailsFetched": 1
+    }
+  },
+  {
+    "companyId": "usaa",
+    "name": "USAA",
+    "industry": "Insurance",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": false,
+    "source": {
+      "adapter": "workday",
+      "tenant": "usaa",
+      "wd": "wd1",
+      "site": "USAAJOBSWD"
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 4,
+      "detailsFetched": 1
+    }
+  },
+  {
+    "companyId": "at-t",
+    "name": "AT&T",
+    "industry": "Telecom",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": false,
+    "source": {
+      "adapter": "workday",
+      "tenant": "att",
+      "wd": "wd1",
+      "site": "ATTCollege"
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {
+      "listCoverageComplete": true,
+      "detailCoverageComplete": true,
+      "candidatesFound": 1,
       "detailsFetched": 0
     }
   },
@@ -1285,7 +1446,7 @@
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
       "candidatesFound": 5,
-      "detailsFetched": 5
+      "detailsFetched": 0
     }
   },
   {
@@ -1551,7 +1712,7 @@
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
       "candidatesFound": 4,
-      "detailsFetched": 1
+      "detailsFetched": 0
     }
   },
   {
@@ -1681,6 +1842,58 @@
     "coverageStats": {}
   },
   {
+    "companyId": "aig",
+    "name": "AIG",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "aig",
+      "wd": "wd1",
+      "site": "early_careers",
+      "discovered": true,
+      "nj": true,
+      "latestPostingSec": 1792540800
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {
+      "listCoverageComplete": true,
+      "detailCoverageComplete": true,
+      "candidatesFound": 0,
+      "detailsFetched": 0
+    }
+  },
+  {
+    "companyId": "aig-aig",
+    "name": "AIG (aig)",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "aig",
+      "wd": "wd1",
+      "site": "aig",
+      "discovered": true,
+      "nj": true,
+      "latestPostingSec": 1792540800
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 2,
+      "detailsFetched": 0
+    }
+  },
+  {
     "companyId": "air",
     "name": "Air",
     "industry": "Discovered",
@@ -1758,6 +1971,58 @@
     "programName": null,
     "coverageComplete": true,
     "coverageStats": {}
+  },
+  {
+    "companyId": "allegion",
+    "name": "Allegion",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "allegion",
+      "wd": "wd5",
+      "site": "careers",
+      "discovered": true,
+      "nj": true,
+      "latestPostingSec": 1796367552.813
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 10,
+      "detailsFetched": 8
+    }
+  },
+  {
+    "companyId": "allegion-earlytalent-careers",
+    "name": "Allegion (earlytalent_careers)",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "allegion",
+      "wd": "wd5",
+      "site": "earlytalent_careers",
+      "discovered": true,
+      "nj": true,
+      "latestPostingSec": 1796367552.813
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 3,
+      "detailsFetched": 3
+    }
   },
   {
     "companyId": "allen-control-systems",
@@ -1851,6 +2116,32 @@
     "coverageStats": {}
   },
   {
+    "companyId": "amentum",
+    "name": "Amentum",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "pae",
+      "wd": "wd1",
+      "site": "amentum_careers",
+      "discovered": true,
+      "nj": true,
+      "latestPostingSec": 1796367552.813
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 1,
+      "detailsFetched": 1
+    }
+  },
+  {
     "companyId": "american-bureau-of-shipping",
     "name": "American Bureau of Shipping",
     "industry": "Discovered",
@@ -1867,6 +2158,25 @@
     "careersUrl": null,
     "programName": null,
     "coverageComplete": true,
+    "coverageStats": {}
+  },
+  {
+    "companyId": "american-express",
+    "name": "American Express",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": true,
+    "discovered": true,
+    "source": {
+      "adapter": "oracle",
+      "host": "egug.fa.us2.oraclecloud.com",
+      "site": "CX_1",
+      "discovered": true,
+      "latestPostingSec": 1795101204
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
     "coverageStats": {}
   },
   {
@@ -2062,15 +2372,15 @@
     "failureCategory": "not_found"
   },
   {
-    "companyId": "adobe",
-    "name": "Adobe",
-    "industry": "SaaS",
+    "companyId": "nvidia",
+    "name": "NVIDIA",
+    "industry": "Semiconductors",
     "status": "source_failing",
     "isTopCompany": true,
     "source": null,
     "careersUrl": null,
     "programName": null,
-    "error": "workday:adobe -> HTTP 429",
+    "error": "workday:nvidia -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -2086,18 +2396,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "mastercard",
-    "name": "Mastercard",
-    "industry": "Finance",
-    "status": "source_failing",
-    "isTopCompany": true,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:mastercard -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "cisco",
     "name": "Cisco",
     "industry": "Networking",
@@ -2107,54 +2405,6 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:cisco -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "ebay",
-    "name": "eBay",
-    "industry": "E-commerce",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:ebay -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "capital-one",
-    "name": "Capital One",
-    "industry": "Finance",
-    "status": "source_failing",
-    "isTopCompany": true,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:capitalone -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "salesforce",
-    "name": "Salesforce",
-    "industry": "SaaS",
-    "status": "source_failing",
-    "isTopCompany": true,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:salesforce -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "visa",
-    "name": "Visa",
-    "industry": "Finance",
-    "status": "source_failing",
-    "isTopCompany": true,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:visa -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -2206,6 +2456,18 @@
     "failureCategory": "rate_limited"
   },
   {
+    "companyId": "pnc-financial-services",
+    "name": "PNC Financial Services",
+    "industry": "Finance",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:pnc -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
     "companyId": "u-s-bank",
     "name": "U.S. Bank",
     "industry": "Finance",
@@ -2215,6 +2477,18 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:usbank -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "vanguard",
+    "name": "Vanguard",
+    "industry": "Finance",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:vanguard -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -2230,15 +2504,15 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "cvs-health",
-    "name": "CVS Health",
-    "industry": "Healthcare",
+    "companyId": "target",
+    "name": "Target",
+    "industry": "Retail",
     "status": "source_failing",
     "isTopCompany": false,
     "source": null,
     "careersUrl": null,
     "programName": null,
-    "error": "workday:cvshealth -> HTTP 429",
+    "error": "workday:target -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -2254,15 +2528,15 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "rtx-raytheon",
-    "name": "RTX (Raytheon)",
-    "industry": "Aerospace/Defense",
+    "companyId": "general-motors",
+    "name": "General Motors",
+    "industry": "Automotive",
     "status": "source_failing",
     "isTopCompany": false,
     "source": null,
     "careersUrl": null,
     "programName": null,
-    "error": "workday:globalhr -> HTTP 429",
+    "error": "workday:generalmotors -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -2299,42 +2573,6 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:wf -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "usaa",
-    "name": "USAA",
-    "industry": "Insurance",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:usaa -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "the-cigna-group",
-    "name": "The Cigna Group",
-    "industry": "Healthcare",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:cigna -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "at-t",
-    "name": "AT&T",
-    "industry": "Telecom",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:att -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -2398,6 +2636,66 @@
     "failureCategory": "rate_limited"
   },
   {
+    "companyId": "alexion",
+    "name": "Alexion",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:astrazeneca -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "american-express-global-business-travel",
+    "name": "American Express Global Business Travel",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:travelhrportal -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "american-family-insurance-group",
+    "name": "American Family Insurance Group",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:amfam -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "rtx-raytheon",
+    "name": "RTX (Raytheon)",
+    "industry": "Aerospace/Defense",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:globalhr -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "the-cigna-group",
+    "name": "The Cigna Group",
+    "industry": "Healthcare",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:cigna -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
     "companyId": "aerovironment",
     "name": "AeroVironment",
     "industry": "Discovered",
@@ -2410,39 +2708,15 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "aig",
-    "name": "AIG",
+    "companyId": "allstate-insurance-company",
+    "name": "Allstate Insurance Company",
     "industry": "Discovered",
     "status": "source_failing",
     "isTopCompany": false,
     "source": null,
     "careersUrl": null,
     "programName": null,
-    "error": "workday:aig -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "aig-aig",
-    "name": "AIG (aig)",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:aig -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "alexion",
-    "name": "Alexion",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:astrazeneca -> HTTP 429",
+    "error": "workday:allstate -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -2458,18 +2732,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "amentum",
-    "name": "Amentum",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:pae -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "ameren",
     "name": "Ameren",
     "industry": "Discovered",
@@ -2479,78 +2741,6 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:ameren -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "nvidia",
-    "name": "NVIDIA",
-    "industry": "Semiconductors",
-    "status": "source_failing",
-    "isTopCompany": true,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:nvidia -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "vanguard",
-    "name": "Vanguard",
-    "industry": "Finance",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:vanguard -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "general-motors",
-    "name": "General Motors",
-    "industry": "Automotive",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:generalmotors -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "allegion",
-    "name": "Allegion",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:allegion -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "allegion-earlytalent-careers",
-    "name": "Allegion (earlytalent_careers)",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:allegion -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "allstate-insurance-company",
-    "name": "Allstate Insurance Company",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:allstate -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -2587,49 +2777,6 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:aep -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "american-express",
-    "name": "American Express",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": true,
-    "discovered": true,
-    "source": {
-      "adapter": "oracle",
-      "host": "egug.fa.us2.oraclecloud.com",
-      "site": "CX_1",
-      "discovered": true,
-      "latestPostingSec": 1795101204
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {}
-  },
-  {
-    "companyId": "american-express-global-business-travel",
-    "name": "American Express Global Business Travel",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:travelhrportal -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "american-family-insurance-group",
-    "name": "American Family Insurance Group",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:amfam -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -4534,17 +4681,6 @@
     }
   },
   {
-    "companyId": "southern-company",
-    "name": "Southern Company",
-    "industry": "Energy",
-    "status": "manual_verification_needed",
-    "isTopCompany": false,
-    "careersUrl": "https://careers.southerncompany.com",
-    "programName": "Engineering Rotational Program",
-    "source": null,
-    "error": null
-  },
-  {
     "companyId": "3m",
     "name": "3M",
     "industry": "Industrial",
@@ -4638,6 +4774,17 @@
     "isTopCompany": false,
     "careersUrl": "https://www.duke-energy.com/our-company/careers",
     "programName": "Engineering Development Program",
+    "source": null,
+    "error": null
+  },
+  {
+    "companyId": "southern-company",
+    "name": "Southern Company",
+    "industry": "Energy",
+    "status": "manual_verification_needed",
+    "isTopCompany": false,
+    "careersUrl": "https://careers.southerncompany.com",
+    "programName": "Engineering Rotational Program",
     "source": null,
     "error": null
   },

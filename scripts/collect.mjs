@@ -14,6 +14,7 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises'
 import { gzipSync, gunzipSync } from 'node:zlib'
 import { classifyEligibility } from './lib/eligibility.mjs'
+import { enrichPostings } from './lib/enrich.mjs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -329,12 +330,18 @@ async function main() {
 
   await mkdir(DATA_DIR, { recursive: true })
   await writeFile(path.join(DATA_DIR, 'companies.json'), JSON.stringify(companies, null, 2))
+  // Read the full posting for list roles that link to an employer job board (bounded, 4 minutes max).
+  try {
+    const r = await Promise.race([enrichPostings(finalJobs, savedPostings), new Promise((res) => setTimeout(() => res({ timedOut: true }), 4 * 60 * 1000))])
+    console.log('Posting text for list roles:', JSON.stringify(r))
+  } catch (e) { console.log('Posting enrichment failed:', e.message) }
+
   // Roles carried over without a fresh fetch are re-checked against their saved posting, so a
   // newly added rule (like 2+ required years) applies to them too.
   for (const j of finalJobs) {
     if (j.status !== 'open' || j.eligibility === 'excluded' || j.fullDescription) continue
     const text = savedPostings[j.id]
-    if (!text) continue
+    if (!text || text.length <= (j.description?.length ?? 0)) continue
     const e = classifyEligibility({ title: j.title, description: text })
     if (e.category === 'excluded') { j.eligibility = 'excluded'; j.eligibilityEvidence = e.evidence; j.eligibilityExcerpts = e.excerpts }
   }
@@ -347,7 +354,7 @@ async function main() {
   const postings = {}
   for (const j of finalJobs) {
     if (j.status !== 'open' || j.eligibility === 'excluded') continue
-    const text = j.fullDescription || previousPostings[j.id] || j.description || ''
+    const text = j.fullDescription || savedPostings[j.id] || previousPostings[j.id] || j.description || ''
     if (text.length >= 200) postings[j.id] = text
   }
   await writeFile(postingsPath, gzipSync(JSON.stringify(postings), { level: 9 }))

@@ -9,6 +9,7 @@ const US = /united states|\busa?\b|\bremote\b|,\s*(A[KLRZ]|C[AOT]|D[CE]|FL|GA|HI
 function good(j) {
   if (j.status === 'closed' || j.verified === false) return false;
   if (j.reviewState === 'needs_review' || j.eligibility === 'possibly_eligible') return false;
+  if (j.eligibility === 'excluded') return false; // e.g. the posting requires 2+ years
   if (j.locationScope === 'International') return false;
   if (j.locationScope !== 'US' && !US.test(j.location ?? '')) return false;
   const t = j.title ?? '';

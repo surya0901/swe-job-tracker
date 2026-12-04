@@ -1,5 +1,39 @@
 [
   {
+    "companyId": "community-new-grad-lists",
+    "name": "Community new grad lists",
+    "industry": "Community",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": false,
+    "source": {
+      "adapter": "community",
+      "token": "community-lists"
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {
+      "errors": []
+    }
+  },
+  {
+    "companyId": "claude-scout-agent",
+    "name": "Claude scout agent",
+    "industry": "Agent",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": false,
+    "source": {
+      "adapter": "agent",
+      "token": "scout"
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {}
+  },
+  {
     "companyId": "dtcc",
     "name": "DTCC",
     "industry": "Finance",
@@ -1952,15 +1986,15 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "visa",
-    "name": "Visa",
-    "industry": "Finance",
+    "companyId": "paypal",
+    "name": "PayPal",
+    "industry": "Fintech",
     "status": "source_failing",
     "isTopCompany": true,
     "source": null,
     "careersUrl": null,
     "programName": null,
-    "error": "workday:visa -> HTTP 429",
+    "error": "workday:paypal -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -1985,6 +2019,18 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:ghr -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "fidelity-investments",
+    "name": "Fidelity Investments",
+    "industry": "Finance",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:fmr -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -2108,6 +2154,30 @@
     "failureCategory": "rate_limited"
   },
   {
+    "companyId": "wells-fargo",
+    "name": "Wells Fargo",
+    "industry": "Finance",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:bah -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "usaa",
+    "name": "USAA",
+    "industry": "Insurance",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:usaa -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
     "companyId": "usaa",
     "name": "USAA",
     "industry": "Insurance",
@@ -2180,6 +2250,18 @@
     "failureCategory": "rate_limited"
   },
   {
+    "companyId": "raymond-james",
+    "name": "Raymond James",
+    "industry": "Finance",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:raymondjames -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
     "companyId": "abb",
     "name": "ABB",
     "industry": "Discovered",
@@ -2192,8 +2274,8 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "abbott",
-    "name": "Abbott",
+    "companyId": "abbott-abbottcareers2",
+    "name": "Abbott (abbottcareers2)",
     "industry": "Discovered",
     "status": "source_failing",
     "isTopCompany": false,
@@ -2276,42 +2358,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "allegion",
-    "name": "Allegion",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:allegion -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "allegion-earlytalent-careers",
-    "name": "Allegion (earlytalent_careers)",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:allegion -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "allstate-insurance-company",
-    "name": "Allstate Insurance Company",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:allstate -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "altera",
     "name": "Altera",
     "industry": "Discovered",
@@ -2336,39 +2382,15 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "capital-one",
-    "name": "Capital One",
+    "companyId": "visa",
+    "name": "Visa",
     "industry": "Finance",
     "status": "source_failing",
     "isTopCompany": true,
     "source": null,
     "careersUrl": null,
     "programName": null,
-    "error": "workday:capitalone -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "paypal",
-    "name": "PayPal",
-    "industry": "Fintech",
-    "status": "source_failing",
-    "isTopCompany": true,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:paypal -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "u-s-bank",
-    "name": "U.S. Bank",
-    "industry": "Finance",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:usbank -> HTTP 429",
+    "error": "workday:visa -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -2384,9 +2406,21 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "state-street",
-    "name": "State Street",
-    "industry": "Finance",
+    "companyId": "abbott",
+    "name": "Abbott",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:abbott -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "aerovironment",
+    "name": "AeroVironment",
+    "industry": "Discovered",
     "status": "source_failing",
     "isTopCompany": false,
     "source": null,
@@ -2433,6 +2467,42 @@
     }
   },
   {
+    "companyId": "allegion",
+    "name": "Allegion",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:allegion -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "allegion-earlytalent-careers",
+    "name": "Allegion (earlytalent_careers)",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:allegion -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "allstate-insurance-company",
+    "name": "Allstate Insurance Company",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:allstate -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
     "companyId": "ameren",
     "name": "Ameren",
     "industry": "Discovered",
@@ -2457,25 +2527,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "american-bureau-of-shipping",
-    "name": "American Bureau of Shipping",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "oracle",
-      "host": "hbbq.fa.us2.oraclecloud.com",
-      "site": "CX_1",
-      "discovered": true,
-      "latestPostingSec": 1796253760
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": true,
-    "coverageStats": {}
-  },
-  {
     "companyId": "american-century-investments",
     "name": "American Century Investments",
     "industry": "Discovered",
@@ -2485,6 +2536,18 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:americancentury -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "american-electric-power",
+    "name": "American Electric Power",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:aep -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -4424,24 +4487,6 @@
     "programName": "Technology Leadership Development Program",
     "source": null,
     "error": null
-  },
-  {
-    "companyId": "community-new-grad-lists",
-    "name": "Community new grad lists",
-    "industry": "Community",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": false,
-    "source": {
-      "adapter": "community",
-      "token": "community-lists"
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": true,
-    "coverageStats": {
-      "errors": []
-    }
   },
   {
     "companyId": "southern-company",

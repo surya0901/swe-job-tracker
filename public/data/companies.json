@@ -1124,7 +1124,7 @@
       "adapter": "ashby",
       "token": "2ndwave",
       "discovered": true,
-      "latestPostingSec": 1796266519.644
+      "latestPostingSec": 1796367552.577
     },
     "careersUrl": null,
     "programName": null,
@@ -1160,7 +1160,7 @@
       "adapter": "ashby",
       "token": "abaka.ai",
       "discovered": true,
-      "latestPostingSec": 1796266519.644
+      "latestPostingSec": 1796367552.577
     },
     "careersUrl": null,
     "programName": null,
@@ -1196,7 +1196,7 @@
       "adapter": "greenhouse",
       "token": "abilitypath",
       "discovered": true,
-      "latestPostingSec": 1796266519.568
+      "latestPostingSec": 1796367552.567
     },
     "careersUrl": null,
     "programName": null,
@@ -1214,7 +1214,7 @@
       "adapter": "smartrecruiters",
       "token": "ABOUTYOUGmbH",
       "discovered": true,
-      "latestPostingSec": 1796266519.568
+      "latestPostingSec": 1796367552.567
     },
     "careersUrl": null,
     "programName": null,
@@ -1269,7 +1269,8 @@
       "adapter": "greenhouse",
       "token": "accenturefederalservices",
       "discovered": true,
-      "latestPostingSec": 1796266519.644
+      "nj": true,
+      "latestPostingSec": 1796367552.577
     },
     "careersUrl": null,
     "programName": null,
@@ -1287,7 +1288,8 @@
       "adapter": "smartrecruiters",
       "token": "AccentureFederalServices",
       "discovered": true,
-      "latestPostingSec": 1796266519.644
+      "nj": true,
+      "latestPostingSec": 1796367552.577
     },
     "careersUrl": null,
     "programName": null,
@@ -1325,7 +1327,7 @@
       "adapter": "lever",
       "token": "acronaviation",
       "discovered": true,
-      "latestPostingSec": 1796266519.911
+      "latestPostingSec": 1796367552.813
     },
     "careersUrl": null,
     "programName": null,
@@ -1343,7 +1345,7 @@
       "adapter": "greenhouse",
       "token": "acuitymd",
       "discovered": true,
-      "latestPostingSec": 1796266519.644
+      "latestPostingSec": 1796367552.577
     },
     "careersUrl": null,
     "programName": null,
@@ -1379,7 +1381,7 @@
       "adapter": "greenhouse",
       "token": "addepar1",
       "discovered": true,
-      "latestPostingSec": 1796266519.942
+      "latestPostingSec": 1796367552.825
     },
     "careersUrl": null,
     "programName": null,
@@ -1435,7 +1437,7 @@
       "adapter": "smartrecruiters",
       "token": "AECOM2",
       "discovered": true,
-      "latestPostingSec": 1794323818
+      "latestPostingSec": 1796289285
     },
     "careersUrl": null,
     "programName": null,
@@ -1471,7 +1473,7 @@
       "adapter": "ashby",
       "token": "AfterQuery",
       "discovered": true,
-      "latestPostingSec": 1796266519.942
+      "latestPostingSec": 1796367552.825
     },
     "careersUrl": null,
     "programName": null,
@@ -1489,7 +1491,7 @@
       "adapter": "ashby",
       "token": "agzen",
       "discovered": true,
-      "latestPostingSec": 1796266519.911
+      "latestPostingSec": 1796367552.813
     },
     "careersUrl": null,
     "programName": null,
@@ -1525,7 +1527,7 @@
       "adapter": "greenhouse",
       "token": "aidashinc",
       "discovered": true,
-      "latestPostingSec": 1796266519.911
+      "latestPostingSec": 1796367552.813
     },
     "careersUrl": null,
     "programName": null,
@@ -1561,7 +1563,7 @@
       "adapter": "smartrecruiters",
       "token": "AJBell1",
       "discovered": true,
-      "latestPostingSec": 1795425652
+      "latestPostingSec": 1796312254
     },
     "careersUrl": null,
     "programName": null,
@@ -1597,7 +1599,7 @@
       "adapter": "ashby",
       "token": "allen-control-systems",
       "discovered": true,
-      "latestPostingSec": 1796266519.942
+      "latestPostingSec": 1796367552.825
     },
     "careersUrl": null,
     "programName": null,
@@ -1615,7 +1617,7 @@
       "adapter": "lever",
       "token": "alloy",
       "discovered": true,
-      "latestPostingSec": 1796266519.644
+      "latestPostingSec": 1796367552.577
     },
     "careersUrl": null,
     "programName": null,
@@ -1980,30 +1982,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "capital-one",
-    "name": "Capital One",
-    "industry": "Finance",
-    "status": "source_failing",
-    "isTopCompany": true,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:capitalone -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "salesforce",
-    "name": "Salesforce",
-    "industry": "SaaS",
-    "status": "source_failing",
-    "isTopCompany": true,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:salesforce -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "visa",
     "name": "Visa",
     "industry": "Finance",
@@ -2196,6 +2174,18 @@
     "failureCategory": "rate_limited"
   },
   {
+    "companyId": "wells-fargo",
+    "name": "Wells Fargo",
+    "industry": "Finance",
+    "status": "source_failing",
+    "isTopCompany": true,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:wf -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
     "companyId": "usaa",
     "name": "USAA",
     "industry": "Insurance",
@@ -2304,18 +2294,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "accenture",
-    "name": "Accenture",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:accenture -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "advance-auto-parts",
     "name": "Advance Auto Parts",
     "industry": "Discovered",
@@ -2328,8 +2306,32 @@
     "failureCategory": "rate_limited"
   },
   {
+    "companyId": "aerovironment",
+    "name": "AeroVironment",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:avav -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
     "companyId": "aig",
     "name": "AIG",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:aig -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "aig-aig",
+    "name": "AIG (aig)",
     "industry": "Discovered",
     "status": "source_failing",
     "isTopCompany": false,
@@ -2376,51 +2378,51 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "amentum",
-    "name": "Amentum",
+    "companyId": "allstate-insurance-company",
+    "name": "Allstate Insurance Company",
     "industry": "Discovered",
     "status": "source_failing",
     "isTopCompany": false,
     "source": null,
     "careersUrl": null,
     "programName": null,
-    "error": "workday:pae -> HTTP 429",
+    "error": "workday:allstate -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "ameren",
-    "name": "Ameren",
+    "companyId": "ameresco",
+    "name": "Ameresco",
     "industry": "Discovered",
     "status": "source_failing",
     "isTopCompany": false,
     "source": null,
     "careersUrl": null,
     "programName": null,
-    "error": "workday:ameren -> HTTP 429",
+    "error": "workday:ameresco -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "american-electric-power",
-    "name": "American Electric Power",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:aep -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "wells-fargo",
-    "name": "Wells Fargo",
+    "companyId": "capital-one",
+    "name": "Capital One",
     "industry": "Finance",
     "status": "source_failing",
     "isTopCompany": true,
     "source": null,
     "careersUrl": null,
     "programName": null,
-    "error": "workday:wf -> HTTP 429",
+    "error": "workday:capitalone -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "salesforce",
+    "name": "Salesforce",
+    "industry": "SaaS",
+    "status": "source_failing",
+    "isTopCompany": true,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:salesforce -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -2436,27 +2438,15 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "aerovironment",
-    "name": "AeroVironment",
+    "companyId": "accenture",
+    "name": "Accenture",
     "industry": "Discovered",
     "status": "source_failing",
     "isTopCompany": false,
     "source": null,
     "careersUrl": null,
     "programName": null,
-    "error": "workday:avav -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "aig-early-careers",
-    "name": "AIG (early_careers)",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:aig -> HTTP 429",
+    "error": "workday:accenture -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -2485,18 +2475,6 @@
     }
   },
   {
-    "companyId": "allstate-insurance-company",
-    "name": "Allstate Insurance Company",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:allstate -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "altera",
     "name": "Altera",
     "industry": "Discovered",
@@ -2509,15 +2487,27 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "ameresco",
-    "name": "Ameresco",
+    "companyId": "amentum",
+    "name": "Amentum",
     "industry": "Discovered",
     "status": "source_failing",
     "isTopCompany": false,
     "source": null,
     "careersUrl": null,
     "programName": null,
-    "error": "workday:ameresco -> HTTP 429",
+    "error": "workday:pae -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "ameren",
+    "name": "Ameren",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:ameren -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -2544,6 +2534,18 @@
       "candidatesFound": 2,
       "detailsFetched": 2
     }
+  },
+  {
+    "companyId": "american-electric-power",
+    "name": "American Electric Power",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:aep -> HTTP 429",
+    "failureCategory": "rate_limited"
   },
   {
     "companyId": "american-express-global-business-travel",
@@ -3247,24 +3249,6 @@
     "coverageStats": {}
   },
   {
-    "companyId": "artefact-artefactlinkedin",
-    "name": "Artefact (artefactlinkedin)",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "greenhouse",
-      "token": "artefactlinkedin",
-      "discovered": true,
-      "latestPostingSec": 1795393411
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": true,
-    "coverageStats": {}
-  },
-  {
     "companyId": "artera",
     "name": "Artera",
     "industry": "Discovered",
@@ -3454,24 +3438,6 @@
     "source": {
       "adapter": "greenhouse",
       "token": "asteraearlycareer2026",
-      "discovered": true,
-      "latestPostingSec": 1795212404
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": true,
-    "coverageStats": {}
-  },
-  {
-    "companyId": "astera-labs-asteralabs",
-    "name": "Astera Labs (asteralabs)",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "greenhouse",
-      "token": "asteralabs",
       "discovered": true,
       "latestPostingSec": 1795212404
     },
@@ -3683,18 +3649,6 @@
   {
     "companyId": "autodesk",
     "name": "Autodesk",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:autodesk -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "autodesk-uni",
-    "name": "Autodesk (uni)",
     "industry": "Discovered",
     "status": "source_failing",
     "isTopCompany": false,
@@ -4228,24 +4182,6 @@
     "source": {
       "adapter": "greenhouse",
       "token": "bgeinccampus",
-      "discovered": true,
-      "latestPostingSec": 1794858251
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": true,
-    "coverageStats": {}
-  },
-  {
-    "companyId": "bge-bgeinc",
-    "name": "BGE (bgeinc)",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "greenhouse",
-      "token": "bgeinc",
       "discovered": true,
       "latestPostingSec": 1794858251
     },

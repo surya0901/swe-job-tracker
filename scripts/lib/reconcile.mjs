@@ -67,6 +67,9 @@ export function normalizeJob({ company, source, raw, nowIso, previousById }) {
     sourceUrl: raw.sourceUrl,
     sourceAdapter: source.adapter,
     description: raw.description && raw.description.length > DESCRIPTION_LIMIT ? raw.description.slice(0, DESCRIPTION_LIMIT) + '…' : raw.description,
+    // Full posting text for this run only (written to postings.json.gz, not jobs.json), so
+    // pyforge can tailor a resume against the whole posting.
+    fullDescription: raw.description ? raw.description.slice(0, 8000) : '',
     // Posted date only ever comes from a source-documented "posted" or
     // "published" semantic (see each adapter's comments) — never a
     // last-modified/updated timestamp. If a fresh fetch doesn't carry

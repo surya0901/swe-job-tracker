@@ -12,6 +12,7 @@
 // published jobs.json is left in place — see `shouldKeepPreviousDataset`.
 
 import { readFile, writeFile, mkdir } from 'node:fs/promises'
+import { gzipSync, gunzipSync } from 'node:zlib'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -323,7 +324,20 @@ async function main() {
 
   await mkdir(DATA_DIR, { recursive: true })
   await writeFile(path.join(DATA_DIR, 'companies.json'), JSON.stringify(companies, null, 2))
-  await writeFile(path.join(DATA_DIR, 'jobs.json'), JSON.stringify(finalJobs))
+  // Full posting text for open early career roles, gzipped and kept apart from jobs.json.
+  // Roles not re-fetched this run keep the text from the previous file.
+  const postingsPath = path.join(DATA_DIR, 'postings.json.gz')
+  let previousPostings = {}
+  try { previousPostings = JSON.parse(gunzipSync(await readFile(postingsPath)).toString('utf8')) } catch { /* first run */ }
+  const postings = {}
+  for (const j of finalJobs) {
+    if (j.status !== 'open' || j.eligibility === 'excluded') continue
+    const text = j.fullDescription || previousPostings[j.id] || j.description || ''
+    if (text.length >= 200) postings[j.id] = text
+  }
+  await writeFile(postingsPath, gzipSync(JSON.stringify(postings), { level: 9 }))
+  // eslint-disable-next-line no-unused-vars
+  await writeFile(path.join(DATA_DIR, 'jobs.json'), JSON.stringify(finalJobs.map(({ fullDescription, ...j }) => j)))
   await writeFile(path.join(DATA_DIR, 'collection-meta.json'), JSON.stringify(meta, null, 2))
 
   console.log(`Collection run finished at ${finishedAt}`)

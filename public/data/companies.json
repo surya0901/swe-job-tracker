@@ -160,7 +160,7 @@
     },
     "careersUrl": null,
     "programName": null,
-    "coverageComplete": true,
+    "coverageComplete": false,
     "coverageStats": {}
   },
   {
@@ -1718,6 +1718,43 @@
     "coverageStats": {}
   },
   {
+    "companyId": "ami-labs",
+    "name": "AMI Labs",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "ashby",
+      "token": "ami",
+      "discovered": true,
+      "latestPostingSec": 1793836800
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {}
+  },
+  {
+    "companyId": "amnet-services",
+    "name": "AmNet Services",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "smartrecruiters",
+      "token": "AmNetServicesInc",
+      "discovered": true,
+      "nj": true,
+      "latestPostingSec": 1786514779
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {}
+  },
+  {
     "companyId": "tiaa",
     "name": "TIAA",
     "industry": "Finance",
@@ -1946,18 +1983,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "mastercard",
-    "name": "Mastercard",
-    "industry": "Finance",
-    "status": "source_failing",
-    "isTopCompany": true,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:mastercard -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "cisco",
     "name": "Cisco",
     "industry": "Networking",
@@ -1979,6 +2004,18 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:ebay -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "capital-one",
+    "name": "Capital One",
+    "industry": "Finance",
+    "status": "source_failing",
+    "isTopCompany": true,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:capitalone -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -2051,6 +2088,18 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:fmr -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "pnc-financial-services",
+    "name": "PNC Financial Services",
+    "industry": "Finance",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:pnc -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -2354,103 +2403,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "allstate-insurance-company",
-    "name": "Allstate Insurance Company",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:allstate -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "ameresco",
-    "name": "Ameresco",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:ameresco -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "american-electric-power",
-    "name": "American Electric Power",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:aep -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "capital-one",
-    "name": "Capital One",
-    "industry": "Finance",
-    "status": "source_failing",
-    "isTopCompany": true,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:capitalone -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "pnc-financial-services",
-    "name": "PNC Financial Services",
-    "industry": "Finance",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:pnc -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "aig-aig",
-    "name": "AIG (aig)",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:aig -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "alberta-investment-management-corporation",
-    "name": "Alberta Investment Management Corporation",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "aimco",
-      "wd": "wd10",
-      "site": "AIMCoCareers",
-      "discovered": true,
-      "latestPostingSec": 1794960000
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": true,
-    "coverageStats": {
-      "listCoverageComplete": true,
-      "detailCoverageComplete": true,
-      "candidatesFound": 0,
-      "detailsFetched": 0
-    }
-  },
-  {
     "companyId": "alexion",
     "name": "Alexion",
     "industry": "Discovered",
@@ -2484,6 +2436,18 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:allegion -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "allstate-insurance-company",
+    "name": "Allstate Insurance Company",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:allstate -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -2526,16 +2490,64 @@
     "companyId": "american-century-investments",
     "name": "American Century Investments",
     "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:americancentury -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "american-electric-power",
+    "name": "American Electric Power",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:aep -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "mastercard",
+    "name": "Mastercard",
+    "industry": "Finance",
+    "status": "source_failing",
+    "isTopCompany": true,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:mastercard -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "aig-aig",
+    "name": "AIG (aig)",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:aig -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "alberta-investment-management-corporation",
+    "name": "Alberta Investment Management Corporation",
+    "industry": "Discovered",
     "status": "connected",
     "isTopCompany": false,
     "discovered": true,
     "source": {
       "adapter": "workday",
-      "tenant": "americancentury",
-      "wd": "wd5",
-      "site": "AmericanCenturyInvestments",
+      "tenant": "aimco",
+      "wd": "wd10",
+      "site": "AIMCoCareers",
       "discovered": true,
-      "latestPostingSec": 1794355200
+      "latestPostingSec": 1794960000
     },
     "careersUrl": null,
     "programName": null,
@@ -2543,9 +2555,21 @@
     "coverageStats": {
       "listCoverageComplete": true,
       "detailCoverageComplete": true,
-      "candidatesFound": 2,
-      "detailsFetched": 2
+      "candidatesFound": 0,
+      "detailsFetched": 0
     }
+  },
+  {
+    "companyId": "ameresco",
+    "name": "Ameresco",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:ameresco -> HTTP 429",
+    "failureCategory": "rate_limited"
   },
   {
     "companyId": "american-express-global-business-travel",
@@ -2606,43 +2630,6 @@
     "programName": null,
     "error": "workday:amgen -> HTTP 429",
     "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "ami-labs",
-    "name": "AMI Labs",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "ashby",
-      "token": "ami",
-      "discovered": true,
-      "latestPostingSec": 1793836800
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": true,
-    "coverageStats": {}
-  },
-  {
-    "companyId": "amnet-services",
-    "name": "AmNet Services",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "smartrecruiters",
-      "token": "AmNetServicesInc",
-      "discovered": true,
-      "nj": true,
-      "latestPostingSec": 1786514779
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": true,
-    "coverageStats": {}
   },
   {
     "companyId": "amplify",

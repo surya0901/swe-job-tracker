@@ -117,7 +117,9 @@ async function main() {
   const cold = allCandidateCompanies.filter((c) => !isHot(c))
   const shift = Math.floor(Date.now() / (2 * 3600000)) % 3
   const coldOrdered = [...cold.slice(Math.floor((cold.length * shift) / 3)), ...cold.slice(0, Math.floor((cold.length * shift) / 3))]
-  const ordered = [...hot, ...coldOrdered]
+  // Community lists and scout finds go first: they are a single fast request each and carry the freshest roles.
+  const first = (c) => c === communityCompany || c === agentCompany
+  const ordered = [...hot.filter(first), ...hot.filter((c) => !first(c)), ...coldOrdered]
   // Hard stop 3 minutes after the budget: a board still loading then is left for the next run.
   const hardStop = deadline + 3 * 60000
   // Source job ids we already have a description for, per source, so Workday skips those detail requests.

@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-04T08:35:20.570Z",
-  "lastSuccessAt": "2026-12-04T08:35:20.570Z",
+  "lastRunAt": "2026-12-04T12:16:26.623Z",
+  "lastSuccessAt": "2026-12-04T12:16:26.623Z",
   "lastRunPublished": true,
   "counts": {
     "totalCompanies": 349,
@@ -8,24 +8,24 @@
     "fullyCheckedCompanies": 83,
     "partiallyCheckedCompanies": 19,
     "manualCompanies": 45,
-    "failingCompanies": 57,
-    "openJobs": 12075,
+    "failingCompanies": 56,
+    "openJobs": 12081,
     "closedJobs": 1154,
     "supportedEarlyCareerJobs": 2971,
-    "uncertainJobs": 5536,
+    "uncertainJobs": 5542,
     "softwareRotationalJobs": 74
   },
   "history": [
     {
-      "startedAt": "2026-12-04T08:07:18.785Z",
-      "finishedAt": "2026-12-04T08:35:20.570Z",
+      "startedAt": "2026-12-04T11:48:25.408Z",
+      "finishedAt": "2026-12-04T12:16:26.623Z",
       "published": true,
       "skippedReason": null,
       "companiesAttempted": 4006,
       "companiesConnected": 102,
-      "companiesFailing": 57,
+      "companiesFailing": 56,
       "manualCompanies": 45,
-      "openJobsThisRun": 12075,
+      "openJobsThisRun": 12081,
       "sources": [
         {
           "companyId": "dtcc",
@@ -1247,6 +1247,22 @@
           "error": "workday:ebay -> HTTP 429"
         },
         {
+          "companyId": "salesforce",
+          "name": "Salesforce",
+          "status": "source_failing",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "salesforce",
+              "wd": "wd12",
+              "site": "External_Career_Site",
+              "ok": false,
+              "error": "HTTP 429"
+            }
+          ],
+          "error": "workday:salesforce -> HTTP 429"
+        },
+        {
           "companyId": "visa",
           "name": "Visa",
           "status": "source_failing",
@@ -1325,22 +1341,6 @@
             }
           ],
           "error": "workday:fmr -> HTTP 429"
-        },
-        {
-          "companyId": "pnc-financial-services",
-          "name": "PNC Financial Services",
-          "status": "source_failing",
-          "attempts": [
-            {
-              "adapter": "workday",
-              "tenant": "pnc",
-              "wd": "wd5",
-              "site": "External",
-              "ok": false,
-              "error": "HTTP 429"
-            }
-          ],
-          "error": "workday:pnc -> HTTP 429"
         },
         {
           "companyId": "u-s-bank",
@@ -1646,6 +1646,24 @@
           "error": null
         },
         {
+          "companyId": "7-eleven",
+          "name": "7-Eleven",
+          "status": "source_failing",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "my7elevenhr",
+              "wd": "wd12",
+              "site": "Careers",
+              "discovered": true,
+              "latestPostingSec": 1796253357,
+              "ok": false,
+              "error": "HTTP 429"
+            }
+          ],
+          "error": "workday:my7elevenhr -> HTTP 429"
+        },
+        {
           "companyId": "abacus-insights",
           "name": "Abacus Insights",
           "status": "connected",
@@ -1804,6 +1822,25 @@
             }
           ],
           "error": null
+        },
+        {
+          "companyId": "accenture",
+          "name": "Accenture",
+          "status": "source_failing",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "accenture",
+              "wd": "wd103",
+              "site": "AccentureCareers",
+              "discovered": true,
+              "nj": true,
+              "latestPostingSec": 1796367552.577,
+              "ok": false,
+              "error": "HTTP 429"
+            }
+          ],
+          "error": "workday:accenture -> HTTP 429"
         },
         {
           "companyId": "accenture-accenturefederalservices",
@@ -2092,25 +2129,6 @@
           "error": "workday:aig -> HTTP 429"
         },
         {
-          "companyId": "aig-aig",
-          "name": "AIG (aig)",
-          "status": "source_failing",
-          "attempts": [
-            {
-              "adapter": "workday",
-              "tenant": "aig",
-              "wd": "wd1",
-              "site": "aig",
-              "discovered": true,
-              "nj": true,
-              "latestPostingSec": 1792540800,
-              "ok": false,
-              "error": "HTTP 429"
-            }
-          ],
-          "error": "workday:aig -> HTTP 429"
-        },
-        {
           "companyId": "air",
           "name": "Air",
           "status": "connected",
@@ -2141,24 +2159,6 @@
           "error": null
         },
         {
-          "companyId": "alexion",
-          "name": "Alexion",
-          "status": "source_failing",
-          "attempts": [
-            {
-              "adapter": "workday",
-              "tenant": "astrazeneca",
-              "wd": "wd3",
-              "site": "alexion",
-              "discovered": true,
-              "latestPostingSec": 1795478400,
-              "ok": false,
-              "error": "HTTP 429"
-            }
-          ],
-          "error": "workday:astrazeneca -> HTTP 429"
-        },
-        {
           "companyId": "algo1",
           "name": "algo1",
           "status": "connected",
@@ -2172,44 +2172,6 @@
             }
           ],
           "error": null
-        },
-        {
-          "companyId": "allegion",
-          "name": "Allegion",
-          "status": "source_failing",
-          "attempts": [
-            {
-              "adapter": "workday",
-              "tenant": "allegion",
-              "wd": "wd5",
-              "site": "careers",
-              "discovered": true,
-              "nj": true,
-              "latestPostingSec": 1796367552.813,
-              "ok": false,
-              "error": "HTTP 429"
-            }
-          ],
-          "error": "workday:allegion -> HTTP 429"
-        },
-        {
-          "companyId": "allegion-earlytalent-careers",
-          "name": "Allegion (earlytalent_careers)",
-          "status": "source_failing",
-          "attempts": [
-            {
-              "adapter": "workday",
-              "tenant": "allegion",
-              "wd": "wd5",
-              "site": "earlytalent_careers",
-              "discovered": true,
-              "nj": true,
-              "latestPostingSec": 1796367552.813,
-              "ok": false,
-              "error": "HTTP 429"
-            }
-          ],
-          "error": "workday:allegion -> HTTP 429"
         },
         {
           "companyId": "allen-control-systems",
@@ -2340,6 +2302,24 @@
           "error": null
         },
         {
+          "companyId": "american-electric-power",
+          "name": "American Electric Power",
+          "status": "source_failing",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "aep",
+              "wd": "wd1",
+              "site": "AEPCareerSite",
+              "discovered": true,
+              "latestPostingSec": 1795830166,
+              "ok": false,
+              "error": "HTTP 429"
+            }
+          ],
+          "error": "workday:aep -> HTTP 429"
+        },
+        {
           "companyId": "american-express",
           "name": "American Express",
           "status": "connected",
@@ -2356,6 +2336,17 @@
           "error": null
         }
       ]
+    },
+    {
+      "startedAt": "2026-12-04T08:07:18.785Z",
+      "finishedAt": "2026-12-04T08:35:20.570Z",
+      "published": true,
+      "skippedReason": null,
+      "companiesAttempted": 4006,
+      "companiesConnected": 102,
+      "companiesFailing": 57,
+      "manualCompanies": 45,
+      "openJobsThisRun": 12075
     },
     {
       "startedAt": "2026-12-04T05:51:59.761Z",
@@ -3434,17 +3425,6 @@
       "companiesFailing": 15,
       "manualCompanies": 72,
       "openJobsThisRun": 2781
-    },
-    {
-      "startedAt": "2026-11-06T22:21:38.971Z",
-      "finishedAt": "2026-11-06T22:24:47.757Z",
-      "published": true,
-      "skippedReason": null,
-      "companiesAttempted": 113,
-      "companiesConnected": 98,
-      "companiesFailing": 15,
-      "manualCompanies": 72,
-      "openJobsThisRun": 2778
     }
   ]
 }

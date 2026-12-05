@@ -9,5 +9,44 @@
         "token": "harmonic"
       }
     ]
+  },
+  {
+    "name": "TD Bank",
+    "found": "2026-12-05T11:49:24.344954Z",
+    "nj": true,
+    "candidates": [
+      {
+        "adapter": "workday",
+        "tenant": "td",
+        "host": "td.wd3.myworkdayjobs.com",
+        "site": "TD_Bank_Careers"
+      }
+    ]
+  },
+  {
+    "name": "Church & Dwight",
+    "found": "2026-12-05T11:49:24.344954Z",
+    "nj": true,
+    "candidates": [
+      {
+        "adapter": "workday",
+        "tenant": "churchdwight",
+        "host": "churchdwight.wd1.myworkdayjobs.com",
+        "site": "chdcareers"
+      }
+    ]
+  },
+  {
+    "name": "RELX Risk Solutions",
+    "found": "2026-12-05T11:49:24.344954Z",
+    "nj": false,
+    "candidates": [
+      {
+        "adapter": "workday",
+        "tenant": "relx",
+        "host": "relx.wd3.myworkdayjobs.com",
+        "site": "RiskSolutions"
+      }
+    ]
   }
 ]

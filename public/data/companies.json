@@ -1166,6 +1166,31 @@
     "coverageStats": {}
   },
   {
+    "companyId": "7-eleven",
+    "name": "7-Eleven",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "my7elevenhr",
+      "wd": "wd12",
+      "site": "Careers",
+      "discovered": true,
+      "latestPostingSec": 1796253357
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 2,
+      "detailsFetched": 0
+    }
+  },
+  {
     "companyId": "abacus-insights",
     "name": "Abacus Insights",
     "industry": "Discovered",
@@ -1585,6 +1610,31 @@
     "programName": null,
     "coverageComplete": true,
     "coverageStats": {}
+  },
+  {
+    "companyId": "alberta-investment-management-corporation",
+    "name": "Alberta Investment Management Corporation",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "aimco",
+      "wd": "wd10",
+      "site": "AIMCoCareers",
+      "discovered": true,
+      "latestPostingSec": 1794960000
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {
+      "listCoverageComplete": true,
+      "detailCoverageComplete": true,
+      "candidatesFound": 0,
+      "detailsFetched": 0
+    }
   },
   {
     "companyId": "algo1",
@@ -2220,18 +2270,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "at-t",
-    "name": "AT&T",
-    "industry": "Telecom",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:att -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "lowe-s",
     "name": "Lowe's",
     "industry": "Retail",
@@ -2304,6 +2342,18 @@
     "failureCategory": "rate_limited"
   },
   {
+    "companyId": "accenture",
+    "name": "Accenture",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:accenture -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
     "companyId": "advance-auto-parts",
     "name": "Advance Auto Parts",
     "industry": "Discovered",
@@ -2330,6 +2380,18 @@
   {
     "companyId": "aig",
     "name": "AIG",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:aig -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "aig-aig",
+    "name": "AIG (aig)",
     "industry": "Discovered",
     "status": "source_failing",
     "isTopCompany": false,
@@ -2388,6 +2450,30 @@
     "failureCategory": "rate_limited"
   },
   {
+    "companyId": "altera",
+    "name": "Altera",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:altera -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "ameren",
+    "name": "Ameren",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:ameren -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
     "companyId": "ameresco",
     "name": "Ameresco",
     "industry": "Discovered",
@@ -2397,6 +2483,42 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:ameresco -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "american-century-investments",
+    "name": "American Century Investments",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:americancentury -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "american-express-global-business-travel",
+    "name": "American Express Global Business Travel",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:travelhrportal -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "american-family-insurance-group",
+    "name": "American Family Insurance Group",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:amfam -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -2470,64 +2592,15 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "accenture",
-    "name": "Accenture",
-    "industry": "Discovered",
+    "companyId": "at-t",
+    "name": "AT&T",
+    "industry": "Telecom",
     "status": "source_failing",
     "isTopCompany": false,
     "source": null,
     "careersUrl": null,
     "programName": null,
-    "error": "workday:accenture -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "aig-aig",
-    "name": "AIG (aig)",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:aig -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "alberta-investment-management-corporation",
-    "name": "Alberta Investment Management Corporation",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "aimco",
-      "wd": "wd10",
-      "site": "AIMCoCareers",
-      "discovered": true,
-      "latestPostingSec": 1794960000
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": true,
-    "coverageStats": {
-      "listCoverageComplete": true,
-      "detailCoverageComplete": true,
-      "candidatesFound": 0,
-      "detailsFetched": 0
-    }
-  },
-  {
-    "companyId": "altera",
-    "name": "Altera",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:altera -> HTTP 429",
+    "error": "workday:att -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -2543,30 +2616,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "ameren",
-    "name": "Ameren",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:ameren -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "american-century-investments",
-    "name": "American Century Investments",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:americancentury -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "american-electric-power",
     "name": "American Electric Power",
     "industry": "Discovered",
@@ -2579,30 +2628,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "american-express-global-business-travel",
-    "name": "American Express Global Business Travel",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:travelhrportal -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "american-family-insurance-group",
-    "name": "American Family Insurance Group",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:amfam -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "american-family-insurance-group-amfamgroupinterncareers",
     "name": "American Family Insurance Group (AmFamGroupInternCareers)",
     "industry": "Discovered",
@@ -2612,138 +2637,6 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:amfam -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "capital-one",
-    "name": "Capital One",
-    "industry": "Finance",
-    "status": "connected",
-    "isTopCompany": true,
-    "discovered": false,
-    "source": {
-      "adapter": "workday",
-      "tenant": "capitalone",
-      "wd": "wd12",
-      "site": "Capital_One"
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 1,
-      "detailsFetched": 0
-    }
-  },
-  {
-    "companyId": "salesforce",
-    "name": "Salesforce",
-    "industry": "SaaS",
-    "status": "connected",
-    "isTopCompany": true,
-    "discovered": false,
-    "source": {
-      "adapter": "workday",
-      "tenant": "salesforce",
-      "wd": "wd12",
-      "site": "External_Career_Site"
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": true,
-    "coverageStats": {
-      "listCoverageComplete": true,
-      "detailCoverageComplete": true,
-      "candidatesFound": 25,
-      "detailsFetched": 5
-    }
-  },
-  {
-    "companyId": "7-eleven",
-    "name": "7-Eleven",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "my7elevenhr",
-      "wd": "wd12",
-      "site": "Careers",
-      "discovered": true,
-      "latestPostingSec": 1796253357
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 2,
-      "detailsFetched": 0
-    }
-  },
-  {
-    "companyId": "alberta-investment-management-corporation",
-    "name": "Alberta Investment Management Corporation",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "aimco",
-      "wd": "wd10",
-      "site": "AIMCoCareers",
-      "discovered": true,
-      "latestPostingSec": 1794960000
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": true,
-    "coverageStats": {
-      "listCoverageComplete": true,
-      "detailCoverageComplete": true,
-      "candidatesFound": 0,
-      "detailsFetched": 0
-    }
-  },
-  {
-    "companyId": "allegion",
-    "name": "Allegion",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:allegion -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "allegion-earlytalent-careers",
-    "name": "Allegion (earlytalent_careers)",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:allegion -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "allstate-insurance-company",
-    "name": "Allstate Insurance Company",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:allstate -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -4514,6 +4407,17 @@
     "error": null
   },
   {
+    "companyId": "southern-company",
+    "name": "Southern Company",
+    "industry": "Energy",
+    "status": "manual_verification_needed",
+    "isTopCompany": false,
+    "careersUrl": "https://careers.southerncompany.com",
+    "programName": "Engineering Rotational Program",
+    "source": null,
+    "error": null
+  },
+  {
     "companyId": "3m",
     "name": "3M",
     "industry": "Industrial",
@@ -4691,17 +4595,6 @@
     "isTopCompany": false,
     "careersUrl": "https://www.duke-energy.com/our-company/careers",
     "programName": "Engineering Development Program",
-    "source": null,
-    "error": null
-  },
-  {
-    "companyId": "southern-company",
-    "name": "Southern Company",
-    "industry": "Energy",
-    "status": "manual_verification_needed",
-    "isTopCompany": false,
-    "careersUrl": "https://careers.southerncompany.com",
-    "programName": "Engineering Rotational Program",
     "source": null,
     "error": null
   },

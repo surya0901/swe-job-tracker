@@ -1,31 +1,31 @@
 {
-  "lastRunAt": "2026-12-05T20:16:57.148Z",
-  "lastSuccessAt": "2026-12-05T20:16:57.148Z",
+  "lastRunAt": "2026-12-05T21:56:46.756Z",
+  "lastSuccessAt": "2026-12-05T21:56:46.756Z",
   "lastRunPublished": true,
   "counts": {
-    "totalCompanies": 350,
-    "connectedCompanies": 105,
-    "fullyCheckedCompanies": 84,
+    "totalCompanies": 348,
+    "connectedCompanies": 106,
+    "fullyCheckedCompanies": 85,
     "partiallyCheckedCompanies": 21,
     "manualCompanies": 44,
-    "failingCompanies": 54,
-    "openJobs": 12522,
-    "closedJobs": 2464,
-    "supportedEarlyCareerJobs": 3721,
-    "uncertainJobs": 4519,
+    "failingCompanies": 60,
+    "openJobs": 12642,
+    "closedJobs": 2458,
+    "supportedEarlyCareerJobs": 3793,
+    "uncertainJobs": 4518,
     "softwareRotationalJobs": 82
   },
   "history": [
     {
-      "startedAt": "2026-12-05T19:48:53.333Z",
-      "finishedAt": "2026-12-05T20:16:57.148Z",
+      "startedAt": "2026-12-05T21:28:42.977Z",
+      "finishedAt": "2026-12-05T21:56:46.756Z",
       "published": true,
       "skippedReason": null,
       "companiesAttempted": 4028,
-      "companiesConnected": 105,
-      "companiesFailing": 54,
+      "companiesConnected": 106,
+      "companiesFailing": 60,
       "manualCompanies": 44,
-      "openJobsThisRun": 12522,
+      "openJobsThisRun": 12642,
       "sources": [
         {
           "companyId": "community-new-grad-lists",
@@ -1545,22 +1545,6 @@
           "error": "workday:cigna -> HTTP 429"
         },
         {
-          "companyId": "at-t",
-          "name": "AT&T",
-          "status": "source_failing",
-          "attempts": [
-            {
-              "adapter": "workday",
-              "tenant": "att",
-              "wd": "wd1",
-              "site": "ATTCollege",
-              "ok": false,
-              "error": "HTTP 429"
-            }
-          ],
-          "error": "workday:att -> HTTP 429"
-        },
-        {
           "companyId": "lowe-s",
           "name": "Lowe's",
           "status": "source_failing",
@@ -1815,6 +1799,25 @@
             }
           ],
           "error": null
+        },
+        {
+          "companyId": "accenture",
+          "name": "Accenture",
+          "status": "source_failing",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "accenture",
+              "wd": "wd103",
+              "site": "AccentureCareers",
+              "discovered": true,
+              "nj": true,
+              "latestPostingSec": 1796494133.787,
+              "ok": false,
+              "error": "HTTP 429"
+            }
+          ],
+          "error": "workday:accenture -> HTTP 429"
         },
         {
           "companyId": "accenture-accenturefederalservices",
@@ -2088,6 +2091,25 @@
           "error": "workday:aig -> HTTP 429"
         },
         {
+          "companyId": "aig-aig",
+          "name": "AIG (aig)",
+          "status": "source_failing",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "aig",
+              "wd": "wd1",
+              "site": "aig",
+              "discovered": true,
+              "nj": true,
+              "latestPostingSec": 1792540800,
+              "ok": false,
+              "error": "HTTP 429"
+            }
+          ],
+          "error": "workday:aig -> HTTP 429"
+        },
+        {
           "companyId": "air",
           "name": "Air",
           "status": "connected",
@@ -2112,6 +2134,23 @@
               "token": "AJBell1",
               "discovered": true,
               "latestPostingSec": 1796312254,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "alberta-investment-management-corporation",
+          "name": "Alberta Investment Management Corporation",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "aimco",
+              "wd": "wd10",
+              "site": "AIMCoCareers",
+              "discovered": true,
+              "latestPostingSec": 1794960000,
               "ok": true
             }
           ],
@@ -2283,6 +2322,24 @@
           "error": null
         },
         {
+          "companyId": "altera",
+          "name": "Altera",
+          "status": "source_failing",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "altera",
+              "wd": "wd1",
+              "site": "altera",
+              "discovered": true,
+              "latestPostingSec": 1795478400,
+              "ok": false,
+              "error": "HTTP 429"
+            }
+          ],
+          "error": "workday:altera -> HTTP 429"
+        },
+        {
           "companyId": "ambiq",
           "name": "Ambiq",
           "status": "connected",
@@ -2296,6 +2353,24 @@
             }
           ],
           "error": null
+        },
+        {
+          "companyId": "ameren",
+          "name": "Ameren",
+          "status": "source_failing",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "ameren",
+              "wd": "wd1",
+              "site": "External",
+              "discovered": true,
+              "latestPostingSec": 1796494133.787,
+              "ok": false,
+              "error": "HTTP 429"
+            }
+          ],
+          "error": "workday:ameren -> HTTP 429"
         },
         {
           "companyId": "ameresco",
@@ -2332,6 +2407,24 @@
           "error": null
         },
         {
+          "companyId": "american-century-investments",
+          "name": "American Century Investments",
+          "status": "source_failing",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "americancentury",
+              "wd": "wd5",
+              "site": "AmericanCenturyInvestments",
+              "discovered": true,
+              "latestPostingSec": 1794355200,
+              "ok": false,
+              "error": "HTTP 429"
+            }
+          ],
+          "error": "workday:americancentury -> HTTP 429"
+        },
+        {
           "companyId": "american-express",
           "name": "American Express",
           "status": "connected",
@@ -2346,8 +2439,55 @@
             }
           ],
           "error": null
+        },
+        {
+          "companyId": "american-express-global-business-travel",
+          "name": "American Express Global Business Travel",
+          "status": "source_failing",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "travelhrportal",
+              "wd": "wd1",
+              "site": "jobs",
+              "discovered": true,
+              "latestPostingSec": 1796342400,
+              "ok": false,
+              "error": "HTTP 429"
+            }
+          ],
+          "error": "workday:travelhrportal -> HTTP 429"
+        },
+        {
+          "companyId": "american-family-insurance-group",
+          "name": "American Family Insurance Group",
+          "status": "source_failing",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "amfam",
+              "wd": "wd1",
+              "site": "careers",
+              "discovered": true,
+              "latestPostingSec": 1796494133.777,
+              "ok": false,
+              "error": "HTTP 429"
+            }
+          ],
+          "error": "workday:amfam -> HTTP 429"
         }
       ]
+    },
+    {
+      "startedAt": "2026-12-05T19:48:53.333Z",
+      "finishedAt": "2026-12-05T20:16:57.148Z",
+      "published": true,
+      "skippedReason": null,
+      "companiesAttempted": 4028,
+      "companiesConnected": 105,
+      "companiesFailing": 54,
+      "manualCompanies": 44,
+      "openJobsThisRun": 12522
     },
     {
       "startedAt": "2026-12-05T15:46:42.474Z",
@@ -3426,17 +3566,6 @@
       "companiesFailing": 15,
       "manualCompanies": 72,
       "openJobsThisRun": 2885
-    },
-    {
-      "startedAt": "2026-11-10T11:43:05.896Z",
-      "finishedAt": "2026-11-10T11:45:23.577Z",
-      "published": true,
-      "skippedReason": null,
-      "companiesAttempted": 113,
-      "companiesConnected": 98,
-      "companiesFailing": 15,
-      "manualCompanies": 72,
-      "openJobsThisRun": 2854
     }
   ]
 }

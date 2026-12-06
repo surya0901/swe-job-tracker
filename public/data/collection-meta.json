@@ -1,31 +1,31 @@
 {
-  "lastRunAt": "2026-12-06T19:52:56.959Z",
-  "lastSuccessAt": "2026-12-06T19:52:56.959Z",
+  "lastRunAt": "2026-12-06T20:25:42.829Z",
+  "lastSuccessAt": "2026-12-06T20:25:42.829Z",
   "lastRunPublished": true,
   "counts": {
-    "totalCompanies": 349,
-    "connectedCompanies": 94,
-    "fullyCheckedCompanies": 76,
-    "partiallyCheckedCompanies": 18,
+    "totalCompanies": 354,
+    "connectedCompanies": 138,
+    "fullyCheckedCompanies": 104,
+    "partiallyCheckedCompanies": 34,
     "manualCompanies": 44,
-    "failingCompanies": 45,
-    "openJobs": 12519,
-    "closedJobs": 2938,
+    "failingCompanies": 51,
+    "openJobs": 12535,
+    "closedJobs": 2956,
     "supportedEarlyCareerJobs": 3735,
-    "uncertainJobs": 4567,
+    "uncertainJobs": 4588,
     "softwareRotationalJobs": 84
   },
   "history": [
     {
-      "startedAt": "2026-12-06T19:24:53.405Z",
-      "finishedAt": "2026-12-06T19:52:56.959Z",
+      "startedAt": "2026-12-06T19:57:38.317Z",
+      "finishedAt": "2026-12-06T20:25:42.829Z",
       "published": true,
       "skippedReason": null,
       "companiesAttempted": 4048,
-      "companiesConnected": 94,
-      "companiesFailing": 45,
+      "companiesConnected": 138,
+      "companiesFailing": 51,
       "manualCompanies": 44,
-      "openJobsThisRun": 12519,
+      "openJobsThisRun": 12535,
       "sources": [
         {
           "companyId": "community-new-grad-lists",
@@ -1195,18 +1195,17 @@
         {
           "companyId": "adobe",
           "name": "Adobe",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
               "tenant": "adobe",
               "wd": "wd5",
               "site": "external_experienced",
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:adobe -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "intel",
@@ -1255,6 +1254,52 @@
             }
           ],
           "error": "workday:cisco -> HTTP 429"
+        },
+        {
+          "companyId": "ebay",
+          "name": "eBay",
+          "status": "source_failing",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "ebay",
+              "wd": "wd5",
+              "site": "apply",
+              "ok": false,
+              "error": "HTTP 429"
+            }
+          ],
+          "error": "workday:ebay -> HTTP 429"
+        },
+        {
+          "companyId": "capital-one",
+          "name": "Capital One",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "capitalone",
+              "wd": "wd12",
+              "site": "Capital_One",
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "salesforce",
+          "name": "Salesforce",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "salesforce",
+              "wd": "wd12",
+              "site": "External_Career_Site",
+              "ok": true
+            }
+          ],
+          "error": null
         },
         {
           "companyId": "visa",
@@ -1323,18 +1368,17 @@
         {
           "companyId": "fidelity-investments",
           "name": "Fidelity Investments",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
               "tenant": "fmr",
               "wd": "wd1",
               "site": "FidelityCareers",
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:fmr -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "pnc-financial-services",
@@ -1351,6 +1395,22 @@
             }
           ],
           "error": "workday:pnc -> HTTP 429"
+        },
+        {
+          "companyId": "vanguard",
+          "name": "Vanguard",
+          "status": "source_failing",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "vanguard",
+              "wd": "wd5",
+              "site": "vanguard_external",
+              "ok": false,
+              "error": "HTTP 429"
+            }
+          ],
+          "error": "workday:vanguard -> HTTP 429"
         },
         {
           "companyId": "vanguard",
@@ -1499,18 +1559,32 @@
         {
           "companyId": "usaa",
           "name": "USAA",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
               "tenant": "usaa",
               "wd": "wd1",
               "site": "USAAJOBSWD",
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:usaa -> HTTP 429"
+          "error": null
+        },
+        {
+          "companyId": "the-cigna-group",
+          "name": "The Cigna Group",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "cigna",
+              "wd": "wd5",
+              "site": "cignacareers",
+              "ok": true
+            }
+          ],
+          "error": null
         },
         {
           "companyId": "at-t",
@@ -1562,18 +1636,17 @@
         {
           "companyId": "raymond-james",
           "name": "Raymond James",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
               "tenant": "raymondjames",
               "wd": "wd1",
               "site": "RaymondJamesCareers",
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:raymondjames -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "10beauty",
@@ -1623,6 +1696,40 @@
             }
           ],
           "error": "workday:aaaie -> HTTP 429"
+        },
+        {
+          "companyId": "aaa-club-alliance",
+          "name": "AAA Club Alliance",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "ace",
+              "wd": "wd5",
+              "site": "careers",
+              "discovered": true,
+              "latestPostingSec": 1796579920.164,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "aaa-club-alliance-csaacareers",
+          "name": "AAA Club Alliance (csaacareers)",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "aaaie",
+              "wd": "wd1",
+              "site": "csaacareers",
+              "discovered": true,
+              "latestPostingSec": 1796579920.164,
+              "ok": true
+            }
+          ],
+          "error": null
         },
         {
           "companyId": "abacus-insights",
@@ -1675,7 +1782,7 @@
         {
           "companyId": "abbott",
           "name": "Abbott",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -1684,11 +1791,10 @@
               "site": "abbottcareers",
               "discovered": true,
               "latestPostingSec": 1796579920.452,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:abbott -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "abbott-abbottcareers2",
@@ -1783,6 +1889,25 @@
             }
           ],
           "error": null
+        },
+        {
+          "companyId": "accenture",
+          "name": "Accenture",
+          "status": "source_failing",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "accenture",
+              "wd": "wd103",
+              "site": "AccentureCareers",
+              "discovered": true,
+              "nj": true,
+              "latestPostingSec": 1796579920.21,
+              "ok": false,
+              "error": "HTTP 429"
+            }
+          ],
+          "error": "workday:accenture -> HTTP 429"
         },
         {
           "companyId": "accenture-accenturefederalservices",
@@ -1896,6 +2021,23 @@
           "error": null
         },
         {
+          "companyId": "advance-auto-parts",
+          "name": "Advance Auto Parts",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "advanceauto",
+              "wd": "wd5",
+              "site": "advanceexternalcareers",
+              "discovered": true,
+              "latestPostingSec": 1796579920.451,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
           "companyId": "adyen",
           "name": "Adyen",
           "status": "connected",
@@ -1924,6 +2066,24 @@
             }
           ],
           "error": null
+        },
+        {
+          "companyId": "aerovironment",
+          "name": "AeroVironment",
+          "status": "source_failing",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "avav",
+              "wd": "wd1",
+              "site": "avav",
+              "discovered": true,
+              "latestPostingSec": 1796579920.452,
+              "ok": false,
+              "error": "HTTP 429"
+            }
+          ],
+          "error": "workday:avav -> HTTP 429"
         },
         {
           "companyId": "aeva",
@@ -2017,7 +2177,559 @@
               "error": "HTTP 429"
             }
           ],
-          "error": "workday:aig -> HTTP 429"
+          "error": "workday:astrazeneca -> HTTP 429"
+        },
+        {
+          "companyId": "algo1",
+          "name": "algo1",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "ashby",
+              "token": "algo1",
+              "discovered": true,
+              "latestPostingSec": 1795737600,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "allegion",
+          "name": "Allegion",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "allegion",
+              "wd": "wd5",
+              "site": "careers",
+              "discovered": true,
+              "nj": true,
+              "latestPostingSec": 1796579920.392,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "allegion-earlytalent-careers",
+          "name": "Allegion (earlytalent_careers)",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "allegion",
+              "wd": "wd5",
+              "site": "earlytalent_careers",
+              "discovered": true,
+              "nj": true,
+              "latestPostingSec": 1796579920.392,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "allen-control-systems",
+          "name": "Allen Control Systems",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "ashby",
+              "token": "allen-control-systems",
+              "discovered": true,
+              "latestPostingSec": 1796579920.452,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "alloy-ai",
+          "name": "Alloy.ai",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "lever",
+              "token": "alloy",
+              "discovered": true,
+              "latestPostingSec": 1796579920.211,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "allstate-insurance-company",
+          "name": "Allstate Insurance Company",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "allstate",
+              "wd": "wd5",
+              "site": "allstate_careers",
+              "discovered": true,
+              "latestPostingSec": 1796494133.778,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "alphalife-sciences",
+          "name": "AlphaLife Sciences",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "ashby",
+              "token": "alphalifesci",
+              "discovered": true,
+              "nj": true,
+              "latestPostingSec": 1782770892,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "alphasense",
+          "name": "AlphaSense",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "greenhouse",
+              "token": "alphasense",
+              "discovered": true,
+              "latestPostingSec": 1794957886,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "altera",
+          "name": "Altera",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "altera",
+              "wd": "wd1",
+              "site": "altera",
+              "discovered": true,
+              "latestPostingSec": 1795478400,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "ambiq",
+          "name": "Ambiq",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "greenhouse",
+              "token": "ambiqmicroinc",
+              "discovered": true,
+              "latestPostingSec": 1796403123,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "amentum",
+          "name": "Amentum",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "pae",
+              "wd": "wd1",
+              "site": "amentum_careers",
+              "discovered": true,
+              "nj": true,
+              "latestPostingSec": 1796579920.392,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "ameren",
+          "name": "Ameren",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "ameren",
+              "wd": "wd1",
+              "site": "External",
+              "discovered": true,
+              "latestPostingSec": 1796494133.787,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "ameresco",
+          "name": "Ameresco",
+          "status": "source_failing",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "ameresco",
+              "wd": "wd5",
+              "site": "Ameresco",
+              "discovered": true,
+              "latestPostingSec": 1796579920.21,
+              "ok": false,
+              "error": "HTTP 429"
+            }
+          ],
+          "error": "workday:ameresco -> HTTP 429"
+        },
+        {
+          "companyId": "american-bureau-of-shipping",
+          "name": "American Bureau of Shipping",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "oracle",
+              "host": "hbbq.fa.us2.oraclecloud.com",
+              "site": "CX_1",
+              "discovered": true,
+              "latestPostingSec": 1796253760,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "american-century-investments",
+          "name": "American Century Investments",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "americancentury",
+              "wd": "wd5",
+              "site": "AmericanCenturyInvestments",
+              "discovered": true,
+              "latestPostingSec": 1794355200,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "american-express",
+          "name": "American Express",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "oracle",
+              "host": "egug.fa.us2.oraclecloud.com",
+              "site": "CX_1",
+              "discovered": true,
+              "latestPostingSec": 1795101204,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "american-express-global-business-travel",
+          "name": "American Express Global Business Travel",
+          "status": "source_failing",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "travelhrportal",
+              "wd": "wd1",
+              "site": "jobs",
+              "discovered": true,
+              "latestPostingSec": 1796579920.164,
+              "ok": false,
+              "error": "HTTP 429"
+            }
+          ],
+          "error": "workday:travelhrportal -> HTTP 429"
+        },
+        {
+          "companyId": "american-family-insurance-group-careers",
+          "name": "American Family Insurance Group (Careers)",
+          "status": "source_failing",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "amfam",
+              "wd": "wd1",
+              "site": "Careers",
+              "discovered": true,
+              "latestPostingSec": 1796494133.777,
+              "ok": false,
+              "error": "HTTP 429"
+            }
+          ],
+          "error": "workday:amfam -> HTTP 429"
+        },
+        {
+          "companyId": "amgen",
+          "name": "Amgen",
+          "status": "source_failing",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "amgen",
+              "wd": "wd1",
+              "site": "careers",
+              "discovered": true,
+              "latestPostingSec": 1796579920.451,
+              "ok": false,
+              "error": "HTTP 429"
+            }
+          ],
+          "error": "workday:amgen -> HTTP 429"
+        },
+        {
+          "companyId": "amnet-services",
+          "name": "AmNet Services",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "smartrecruiters",
+              "token": "AmNetServicesInc",
+              "discovered": true,
+              "nj": true,
+              "latestPostingSec": 1786514779,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "amplify",
+          "name": "Amplify",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "ashby",
+              "token": "amplify",
+              "discovered": true,
+              "latestPostingSec": 1796579920.451,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "amplify-amplify-careers",
+          "name": "Amplify (Amplify_Careers)",
+          "status": "source_failing",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "amplify",
+              "wd": "wd1",
+              "site": "Amplify_Careers",
+              "discovered": true,
+              "latestPostingSec": 1796579920.451,
+              "ok": false,
+              "error": "Workday amplify/Amplify_Careers: HTTP 403 {\"errorCode\":\"S22\",\"errorCaseId\":\"27DFC1MXCAEKJ1\",\"httpStatus\":403,\"locale\":\"*\",\"message\":\"permission denied\",\"messageParams\":{}}"
+            }
+          ],
+          "error": "workday:amplify -> Workday amplify/Amplify_Careers: HTTP 403 {\"errorCode\":\"S22\",\"errorCaseId\":\"27DFC1MXCAEKJ1\",\"httpStatus\":403,\"locale\":\"*\",\"message\":\"permission denied\",\"messageParams\":{}}"
+        },
+        {
+          "companyId": "analytic-partners",
+          "name": "Analytic Partners",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "lever",
+              "token": "analyticpartners",
+              "discovered": true,
+              "latestPostingSec": 1796579920.451,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "anavation",
+          "name": "AnaVation",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "lever",
+              "token": "anavationllc",
+              "discovered": true,
+              "latestPostingSec": 1796579920.164,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "ande",
+          "name": "Ande",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "ashby",
+              "token": "ande",
+              "discovered": true,
+              "latestPostingSec": 1796579920.164,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "anduril",
+          "name": "Anduril",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "greenhouse",
+              "token": "andurilindustries",
+              "discovered": true,
+              "latestPostingSec": 1796579920.451,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "anglian-water",
+          "name": "Anglian Water",
+          "status": "source_failing",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "awg",
+              "wd": "wd3",
+              "site": "broadbean_external",
+              "discovered": true,
+              "latestPostingSec": 1795651200,
+              "ok": false,
+              "error": "HTTP 429"
+            }
+          ],
+          "error": "workday:awg -> HTTP 429"
+        },
+        {
+          "companyId": "anglian-water-aw",
+          "name": "Anglian Water (AW)",
+          "status": "source_failing",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "awg",
+              "wd": "wd3",
+              "site": "AW",
+              "discovered": true,
+              "latestPostingSec": 1795651200,
+              "ok": false,
+              "error": "HTTP 429"
+            }
+          ],
+          "error": "workday:awg -> HTTP 429"
+        },
+        {
+          "companyId": "anori",
+          "name": "Anori",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "ashby",
+              "token": "Anori",
+              "discovered": true,
+              "latestPostingSec": 1796579920.164,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "anser",
+          "name": "ANSER",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "greenhouse",
+              "token": "analyticservicesinc",
+              "discovered": true,
+              "latestPostingSec": 1796579920.21,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "antares-nuclear",
+          "name": "Antares Nuclear",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "ashby",
+              "token": "Antares",
+              "discovered": true,
+              "latestPostingSec": 1796579920.392,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "anton-paar",
+          "name": "Anton Paar",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "smartrecruiters",
+              "token": "AntonPaar1",
+              "discovered": true,
+              "latestPostingSec": 1796309259,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "anysignal",
+          "name": "AnySignal",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "ashby",
+              "token": "anysignal",
+              "discovered": true,
+              "latestPostingSec": 1796579920.164,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "aon3d",
+          "name": "AON3D",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "greenhouse",
+              "token": "aon3d",
+              "discovered": true,
+              "latestPostingSec": 1795181407,
+              "ok": true
+            }
+          ],
+          "error": null
         }
       ]
     },

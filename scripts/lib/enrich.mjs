@@ -77,20 +77,31 @@ async function resolve(url) {
   } catch { return url }
 }
 
-/** Fill in posting text for jobs that lack it. Newest first, at most `limit` fetches. */
-export async function enrichPostings(jobs, saved, { limit = 900, concurrency = 10 } = {}) {
+/**
+ * Fill in posting text for jobs that lack it, at most `limit` per run. Direct employer job board
+ * links go first (they almost always work), then list short links. A link that fails is not
+ * retried for 3 days (misses), so dead links stop crowding out new ones.
+ */
+export async function enrichPostings(jobs, saved, { limit = 900, concurrency = 10, misses = {} } = {}) {
+  const cutoff = new Date(Date.now() - 3 * 86400000).toISOString()
+  const host = (u) => { try { return new URL(u).hostname.replace(/^[^.]+\.(?=wd\d+\.myworkdayjobs)/, '*.') } catch { return 'bad-url' } }
   const todo = jobs
-    .filter((j) => j.status === 'open' && j.eligibility !== 'excluded' && !j.fullDescription && !saved[j.id] && (j.description ?? '').length < 400 && (SUPPORTED.test(j.applyUrl ?? '') || SHORT.test(j.applyUrl ?? '')))
-    .sort((a, b) => String(b.firstSeenAt ?? '').localeCompare(String(a.firstSeenAt ?? '')))
+    .filter((j) => j.status === 'open' && j.eligibility !== 'excluded' && !j.fullDescription && !saved[j.id] && (j.description ?? '').length < 400 && !(misses[j.id] > cutoff) && (SUPPORTED.test(j.applyUrl ?? '') || SHORT.test(j.applyUrl ?? '')))
+    .sort((a, b) => Number(SHORT.test(a.applyUrl)) - Number(SHORT.test(b.applyUrl)) || String(b.firstSeenAt ?? '').localeCompare(String(a.firstSeenAt ?? '')))
     .slice(0, limit)
   let got = 0
+  const stats = {}
+  const bump = (k) => { stats[k] = (stats[k] ?? 0) + 1 }
+  const samples = []
   await mapWithConcurrency(todo, concurrency, async (j) => {
+    const now = new Date().toISOString()
     try {
       const url = await resolve(j.applyUrl)
-      if (!SUPPORTED.test(url)) return
+      if (!SUPPORTED.test(url)) { bump(`unresolved ${host(j.applyUrl)}`); misses[j.id] = now; if (samples.length < 6) samples.push(`unresolved ${j.applyUrl}`); return }
       const text = await fetchPostingText(url)
-      if (text && text.length >= 200) { saved[j.id] = text.slice(0, 8000); got++ }
-    } catch { /* skip this one */ }
+      if (text && text.length >= 200) { saved[j.id] = text.slice(0, 8000); got++; bump(`ok ${host(url)}`); delete misses[j.id] }
+      else { bump(`empty ${host(url)}`); misses[j.id] = now; if (samples.length < 6) samples.push(`empty ${url}`) }
+    } catch (e) { bump(`error ${host(j.applyUrl)}`); misses[j.id] = now; if (samples.length < 6) samples.push(`error ${e.message} ${j.applyUrl}`) }
   })
-  return { tried: todo.length, got }
+  return { tried: todo.length, got, stats, samples }
 }

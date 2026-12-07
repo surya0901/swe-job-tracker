@@ -335,8 +335,13 @@ async function main() {
   await writeFile(path.join(DATA_DIR, 'companies.json'), JSON.stringify(companies, null, 2))
   // Read the full posting for list roles that link to an employer job board (bounded, 4 minutes max).
   try {
-    const r = await Promise.race([enrichPostings(finalJobs, savedPostings), new Promise((res) => setTimeout(() => res({ timedOut: true }), 8 * 60 * 1000))])
+    let misses = {}
+    try { misses = JSON.parse(await readFile(path.join(DATA_DIR, 'posting-misses.json'), 'utf8')) } catch { /* first run */ }
+    const r = await Promise.race([enrichPostings(finalJobs, savedPostings, { misses }), new Promise((res) => setTimeout(() => res({ timedOut: true }), 8 * 60 * 1000))])
     console.log('Posting text for list roles:', JSON.stringify(r))
+    const open = new Set(finalJobs.filter((j) => j.status === 'open').map((j) => j.id))
+    for (const id of Object.keys(misses)) if (!open.has(id)) delete misses[id]
+    await writeFile(path.join(DATA_DIR, 'posting-misses.json'), JSON.stringify(misses))
   } catch (e) { console.log('Posting enrichment failed:', e.message) }
 
   // Roles carried over without a fresh fetch are re-checked against their saved posting, so a
@@ -359,6 +364,11 @@ async function main() {
     if (j.status !== 'open' || j.eligibility === 'excluded') continue
     const text = j.fullDescription || savedPostings[j.id] || previousPostings[j.id] || j.description || ''
     if (text.length >= 200) postings[j.id] = text
+    // With the full posting in hand, re-check the experience rule (some sources only give a summary).
+    if (text.length >= 400 && j.eligibility !== 'excluded') {
+      const e = classifyEligibility({ title: j.title, description: text })
+      if (e.category === 'excluded') { j.eligibility = 'excluded'; j.eligibilityEvidence = e.evidence; j.eligibilityExcerpts = e.excerpts; delete j.fit; continue }
+    }
     // Estimated ATS match against Surya's profile (scripts/data/profile.json). Unscored without text.
     const fit = scoreFit({ title: j.title, text })
     if (fit) j.fit = fit

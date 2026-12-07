@@ -225,7 +225,7 @@ const YEARS_PATTERN = /(\d+)\+?\s*(?:-\s*\d+\s*)?(?:years?|yrs?)/i
 // an invented "0-2 years".
 function findRequiredYearsClause(description) {
   if (!description) return null
-  let strictest = null
+  let strictest = null // every required line counts, so the largest requirement decides
   // Walk line by line so a "Preferred qualifications" section is skipped as a whole,
   // while "Basic/Minimum/Required qualifications" sections count even without the word "require".
   let inPreferred = false
@@ -236,9 +236,12 @@ function findRequiredYearsClause(description) {
     if (/^(basic|minimum|required|requirements|qualifications|what you (need|bring)|you have|must have|who you are)\b.{0,40}$/i.test(head)) { inPreferred = false; continue }
     if (inPreferred) continue
     for (const clause of splitSentences(line)) {
-      if (/(preferred|nice to have|a plus|bonus|ideally|desired)/i.test(clause)) continue
       const match = clause.match(YEARS_PATTERN)
       if (!match) continue
+      // "preferred" before or right at the years makes it optional. "2+ years ..., ideally in fintech"
+      // only softens the domain, so a word after the years doesn't count.
+      const upTo = clause.slice(0, (match.index ?? 0) + match[0].length + 40)
+      if (/(preferred|nice to have|a plus|bonus|desired)/i.test(upTo) || /ideally|preferably/i.test(clause.slice(0, match.index ?? 0))) continue
       // Needs to be about the candidate's experience, not company history or benefits.
       if (!/(experience|exp\.|background|working (in|with|as)|professional)/i.test(clause)) continue
       if (/(company|founded|history|anniversary|vesting|benefit|tenure|401)/i.test(clause)) continue
@@ -249,7 +252,7 @@ function findRequiredYearsClause(description) {
       if (/\bor (an? )?(advanced|graduate|master'?s?|ms|phd)\b/i.test(clause)) continue
       const years = Number(match[1])
       if (years > 15) continue
-      if (!strictest || years < strictest.minYears) strictest = { minYears: years, clauseText: clause.trim().slice(0, 300) }
+      if (!strictest || years > strictest.minYears) strictest = { minYears: years, clauseText: clause.trim().slice(0, 300) }
     }
   }
   return strictest
@@ -258,7 +261,7 @@ function findRequiredYearsClause(description) {
 const HARD_EXCLUDE_TITLE = [
   { re: /\b(part[\s-]?time|temporary|temp|contract(or)?|fixed[\s-]term|seasonal)\b/i, reason: 'Title indicates a part-time, temporary or contract role, not full-time.' },
   {
-    re: /\b(senior|sr\.?|staff|principal|distinguished|lead|architect|fellow)\b/i,
+    re: /\b(senior|sr\.?|staff|principal|distinguished|lead|architect|fellow|chief)\b/i,
     reason: 'Title indicates a senior/lead-level role.',
   },
   { re: /\b(director|vp|vice president|head of)\b/i, reason: 'Title indicates a leadership/management role, not an IC engineering role.' },

@@ -14,3 +14,15 @@ describe('required years of experience', () => {
     expect(c('Minimum Qualifications\n2+ years of coding experience including school projects.', 'Software Engineer, New Grad')).not.toBe('excluded')
   })
 })
+
+describe('required years, more cases', () => {
+  it('uses the largest required number when several are listed', () => {
+    expect(c('Basic qualifications:\n- 3+ years of non-internship professional software development experience\n- 2+ years of non-internship design or architecture experience\n- 1+ years of software development engineer experience', 'Software Development Engineer, Finance Technology')).toBe('excluded')
+  })
+  it('a softener after the years does not make them optional', () => {
+    expect(c('Required Skills and Experience:\n2+ years of software engineering experience building and operating backend systems, ideally in fintech, payments, or crypto.')).toBe('excluded')
+  })
+  it('still treats years that are themselves preferred as optional', () => {
+    expect(c('Requirements:\nBS in Computer Science\n2+ years of experience preferred')).not.toBe('excluded')
+  })
+})

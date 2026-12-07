@@ -11,7 +11,7 @@
 // If a run fails badly (a source outage, network issue), the previously
 // published jobs.json is left in place — see `shouldKeepPreviousDataset`.
 
-import { readFile, writeFile, mkdir } from 'node:fs/promises'
+import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises'
 import { gzipSync, gunzipSync } from 'node:zlib'
 import { classifyEligibility } from './lib/eligibility.mjs'
 import { enrichPostings } from './lib/enrich.mjs'
@@ -30,6 +30,23 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const ROOT = path.resolve(__dirname, '..')
 const DATA_DIR = path.join(ROOT, 'public', 'data')
 const CONCURRENCY = 16
+const WORKDAY_CONCURRENCY = 4
+
+// `--shard i/N`: fetch only every Nth source and save the raw results (a parallel job in deploy.yml).
+// `--from-shards DIR`: skip fetching, merge the shard results in DIR, then reconcile and publish.
+const argValue = (flag) => {
+  const i = process.argv.indexOf(flag)
+  return i === -1 ? null : process.argv[i + 1]
+}
+const SHARD = (() => {
+  const v = argValue('--shard')
+  if (!v) return null
+  const [index, count] = v.split('/').map(Number)
+  if (!(count > 0 && index >= 0 && index < count)) throw new Error(`Bad --shard ${v}, expected i/N`)
+  return { index, count }
+})()
+const SHARD_DIR = path.resolve(argValue('--shard-dir') ?? '.shards')
+const FROM_SHARDS = argValue('--from-shards') ? path.resolve(argValue('--from-shards')) : null
 const CLOSED_RETENTION_DAYS = 30
 
 // Curated companies first, then every board discovered from the community
@@ -133,11 +150,41 @@ async function main() {
   }
   const knownIdsFor = (cand) => knownBySource.get(`${cand.adapter}:${sourceKeyOf(cand)}:`) ?? null
   const notChecked_ = (company) => ({ companyId: slugify(company[0]), name: company[0], status: 'not_checked' })
-  const allResults = await mapWithConcurrency(ordered, CONCURRENCY, (company) =>
+  const fetchOne = (company) =>
     Date.now() > deadline
       ? notChecked_(company)
-      : Promise.race([collectFromCandidate(company, { knownIdsFor }), new Promise((r) => setTimeout(() => r(notChecked_(company)), Math.max(0, hardStop - Date.now())).unref?.())]),
-  )
+      : Promise.race([collectFromCandidate(company, { knownIdsFor }), new Promise((r) => setTimeout(() => r(notChecked_(company)), Math.max(0, hardStop - Date.now())).unref?.())])
+
+  let allResults
+  if (FROM_SHARDS) {
+    // Publish step: the boards were fetched by the parallel shard jobs. Any company
+    // a shard didn't report (say that shard's job failed) counts as not checked this run.
+    allResults = []
+    for (const f of (await readdir(FROM_SHARDS)).filter((n) => n.endsWith('.json.gz'))) {
+      allResults.push(...JSON.parse(gunzipSync(await readFile(path.join(FROM_SHARDS, f))).toString('utf8')))
+    }
+    const reported = new Set(allResults.map((r) => r.companyId))
+    for (const c of ordered) if (!reported.has(slugify(c[0]))) allResults.push(notChecked_(c))
+  } else {
+    // With --shard i/N this job fetches every Nth source only (each GitHub runner has its
+    // own IP, so N shards also get N times Workday's per-IP rate limit).
+    const mine = SHARD ? ordered.filter((_, i) => i % SHARD.count === SHARD.index) : ordered
+    // Workday boards sit behind one small per-IP request pool. In their own lane they
+    // can't hold up the fast Greenhouse/Lever/Ashby/SmartRecruiters boards.
+    const isSlow = (c) => (c[2][0] ?? {}).adapter === 'workday'
+    const [fast, slow] = await Promise.all([
+      mapWithConcurrency(mine.filter((c) => !isSlow(c)), CONCURRENCY, fetchOne),
+      mapWithConcurrency(mine.filter(isSlow), WORKDAY_CONCURRENCY, fetchOne),
+    ])
+    allResults = [...fast, ...slow]
+    if (SHARD) {
+      const done = allResults.filter((r) => r.status !== 'not_checked').length
+      console.log(`Shard ${SHARD.index + 1}/${SHARD.count}: checked ${done} of ${mine.length} sources.`)
+      await mkdir(SHARD_DIR, { recursive: true })
+      await writeFile(path.join(SHARD_DIR, `shard-${SHARD.index}.json.gz`), gzipSync(JSON.stringify(allResults)))
+      return
+    }
+  }
   const notChecked = allResults.filter((r) => r.status === 'not_checked')
   const results = allResults.filter((r) => r.status !== 'not_checked')
   console.log(`Checked ${results.length} of ${ordered.length} sources (${hot.length} priority); ${notChecked.length} left for the next runs.`)

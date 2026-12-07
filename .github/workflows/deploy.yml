@@ -32,12 +32,17 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  collect-build-deploy:
+  # The ~4,000 employer boards are split across parallel runners. Each runner
+  # has its own IP, so Workday's per-IP rate limit (the slow part) is spread
+  # over all of them, and every board can be checked in one run instead of a
+  # few hundred per run.
+  collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -50,11 +55,48 @@ jobs:
 
       - run: npm ci
 
-      # Real collection against live source APIs. Writes public/data/*.json,
-      # reconciling against whatever is currently checked out in git (see
-      # the commit step below for why that's now always kept current).
-      - name: Collect job postings
-        run: npm run collect
+      - name: Collect job postings (shard ${{ matrix.shard }} of 12)
+        run: node scripts/collect.mjs --shard ${{ matrix.shard }}/12 --shard-dir "$RUNNER_TEMP/shard"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: collect-shard-${{ matrix.shard }}
+          path: ${{ runner.temp }}/shard/
+          retention-days: 1
+
+  collect-build-deploy:
+    needs: collect
+    # Publish whatever the shards found even if one shard failed; boards from a
+    # missing shard just keep their previous data (nothing is closed for it).
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment-retry.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - run: npm ci
+
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: collect-shard-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/shards
+
+      # Merges the shard results, reconciles against whatever is currently
+      # checked out in git (see the commit step below for why that's kept
+      # current), and writes public/data/*.json.
+      - name: Merge shards and publish job postings
+        run: node scripts/collect.mjs --from-shards "$RUNNER_TEMP/shards"
 
       - name: Build the daily apply feed for pyforge
         run: node scripts/applyFeed.mjs
@@ -89,5 +131,17 @@ jobs:
         with:
           path: dist
 
+      # GitHub Pages sometimes can't see the artifact that was just uploaded
+      # ("No artifacts named github-pages were found") or says "Deployment
+      # failed, try again later". The data is already committed by then, so
+      # one retry after a short wait is all these runs needed.
       - id: deployment
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      - if: steps.deployment.outcome == 'failure'
+        run: sleep 60
+
+      - id: deployment-retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4

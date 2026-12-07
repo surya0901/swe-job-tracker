@@ -34,7 +34,7 @@ const ADAPTERS = {
     mode === 'watch'
       ? fetchWorkdayJobs(source, { queries: source.discovered ? ['', 'software'] : ['', 'software', 'technology', 'graduate'], maxPages: 1, maxDetails: 20, skipSourceIds, titleGate: titleWorthChecking })
       : source.discovered
-        ? fetchWorkdayJobs(source, { queries: ['', 'software', 'technology', 'data', 'graduate', 'intern'], maxPages: 1, maxDetails: 40, titleGate: titleWorthChecking, knownPaths: knownIds })
+        ? fetchWorkdayJobs(source, { queries: ['', 'software', 'technology', 'data', 'graduate'], maxPages: 1, maxDetails: 40, titleGate: titleWorthChecking, knownPaths: knownIds })
         : fetchWorkdayJobs(source, { queries: ['', 'software engineer', 'developer', 'technology', 'data', 'graduate', 'intern', 'analyst program'], maxPages: 3, titleGate: titleWorthChecking, knownPaths: knownIds }),
   apple: async (_source, { mode }) => {
     const queries = mode === 'watch' ? ['software engineer'] : ['software engineer', 'machine learning', 'data', 'new grad']

@@ -42,7 +42,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -55,8 +55,8 @@ jobs:
 
       - run: npm ci
 
-      - name: Collect job postings (shard ${{ matrix.shard }} of 12)
-        run: node scripts/collect.mjs --shard ${{ matrix.shard }}/12 --shard-dir "$RUNNER_TEMP/shard"
+      - name: Collect job postings (shard ${{ matrix.shard }} of 18)
+        run: node scripts/collect.mjs --shard ${{ matrix.shard }}/18 --shard-dir "$RUNNER_TEMP/shard"
 
       - uses: actions/upload-artifact@v4
         with:

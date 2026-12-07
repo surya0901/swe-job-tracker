@@ -30,7 +30,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const ROOT = path.resolve(__dirname, '..')
 const DATA_DIR = path.join(ROOT, 'public', 'data')
 const CONCURRENCY = 16
-const WORKDAY_CONCURRENCY = 4
+const WORKDAY_CONCURRENCY = 8
 
 // `--shard i/N`: fetch only every Nth source and save the raw results (a parallel job in deploy.yml).
 // `--from-shards DIR`: skip fetching, merge the shard results in DIR, then reconcile and publish.

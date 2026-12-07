@@ -1,59 +1,76 @@
 const DEFAULT_TIMEOUT_MS = 12000
 const DEFAULT_RETRIES = 3
 
-// Workday appears to rate-limit by client IP across every company it hosts
-// (NVIDIA, Adobe, Cisco, BofA all returned 429 in the same poll), so all
-// Workday requests share one small pool no matter which company they are for.
-const HOST_LIMITS = [{ test: /myworkdayjobs\.com/, limit: 2, gapMs: 250 }, { test: /oraclecloud\.com/, limit: 6, gapMs: 0 }]
+// Workday rate-limits by client IP, per Workday cluster: in one run, boards on
+// wd1/wd3/wd5 got HTTP 429 while wd12/wd108/wd501 boards from the same runner
+// were fine. So each cluster (wd1, wd5, ...) gets its own small request pool
+// rather than one pool for all of Workday.
+const HOST_LIMITS = [
+  { test: /myworkdayjobs\.com/, key: (url) => `workday:${(url.match(/\.(wd\d+)\.myworkdayjobs\.com/) ?? [])[1] ?? 'other'}`, limit: 2, gapMs: 250 },
+  { test: /oraclecloud\.com/, key: () => 'oracle', limit: 6, gapMs: 0 },
+]
 const pools = new Map()
-async function withHostSlot(url, fn) {
+function poolFor(url) {
   const rule = HOST_LIMITS.find((r) => r.test.test(url))
-  if (!rule) return fn()
-  const pool = pools.get(rule) ?? { active: 0, queue: [] }
-  pools.set(rule, pool)
-  if (pool.active >= rule.limit) await new Promise((resolve) => pool.queue.push(resolve))
+  if (!rule) return null
+  const key = rule.key(url)
+  if (!pools.has(key)) pools.set(key, { rule, active: 0, queue: [], pausedUntil: 0 })
+  return pools.get(key)
+}
+async function withHostSlot(pool, fn) {
+  if (!pool) return fn()
+  if (pool.active >= pool.rule.limit) await new Promise((resolve) => pool.queue.push(resolve))
   pool.active++
   try {
+    // After a 429 the whole pool waits out the cooldown before its next request.
+    while (Date.now() < pool.pausedUntil) await new Promise((r) => setTimeout(r, pool.pausedUntil - Date.now()))
     return await fn()
   } finally {
     // A short gap before the next request in this pool keeps us under the host's rate limit.
-    if (rule.gapMs) await new Promise((r) => setTimeout(r, rule.gapMs))
+    if (pool.rule.gapMs) await new Promise((r) => setTimeout(r, pool.rule.gapMs))
     pool.active--
     pool.queue.shift()?.()
   }
 }
 
 export async function fetchWithRetry(url, options = {}) {
-  return withHostSlot(String(url), () => fetchWithRetryInner(url, options))
-}
-
-async function fetchWithRetryInner(url, options = {}) {
   const { timeoutMs = DEFAULT_TIMEOUT_MS, retries = DEFAULT_RETRIES, ...fetchOptions } = options
+  const pool = poolFor(String(url))
 
   let lastError
   for (let attempt = 0; attempt <= retries; attempt++) {
-    const controller = new AbortController()
-    const timer = setTimeout(() => controller.abort(), timeoutMs)
     try {
-      const res = await fetch(url, { ...fetchOptions, signal: controller.signal })
-      clearTimeout(timer)
-      if (res.status === 429 || res.status >= 500) {
-        throw Object.assign(new Error(`HTTP ${res.status}`), { rateLimited: res.status === 429 })
-      }
-      return res
+      return await withHostSlot(pool, () => fetchOnce(url, timeoutMs, fetchOptions))
     } catch (err) {
-      clearTimeout(timer)
       lastError = err
       if (attempt < retries) {
         // A 429 means the host is throttling us, so wait much longer than for
-        // a transient network error before the next attempt.
+        // a transient network error before the next attempt. The wait happens
+        // outside the pool slot, and a 429 pauses the whole pool, so one
+        // throttled board no longer holds a slot for a minute while others
+        // keep hitting the same limit.
         const base = err.rateLimited ? 8000 : 400
         const backoffMs = base * 2 ** attempt + Math.random() * 200
+        if (err.rateLimited && pool) pool.pausedUntil = Math.max(pool.pausedUntil, Date.now() + Math.min(backoffMs, 15000))
         await new Promise((r) => setTimeout(r, backoffMs))
       }
     }
   }
   throw lastError
+}
+
+async function fetchOnce(url, timeoutMs, fetchOptions) {
+  const controller = new AbortController()
+  const timer = setTimeout(() => controller.abort(), timeoutMs)
+  try {
+    const res = await fetch(url, { ...fetchOptions, signal: controller.signal })
+    if (res.status === 429 || res.status >= 500) {
+      throw Object.assign(new Error(`HTTP ${res.status}`), { rateLimited: res.status === 429 })
+    }
+    return res
+  } finally {
+    clearTimeout(timer)
+  }
 }
 
 // Simple bounded-concurrency runner — avoids hammering sources and avoids

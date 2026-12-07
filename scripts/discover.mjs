@@ -76,7 +76,12 @@ async function verify(c) {
 
 async function main() {
   const urls = [] // [companyName, url, postedSec]
-  for (const list of COMMUNITY_LISTS) {
+  // Older cycles' lists too: every company that ever hired interns or new grads through a
+  // board we can read gets polled directly, so its next role is caught before any list adds it.
+  const RAWGH = 'https://raw.githubusercontent.com'
+  const HISTORY = ['SimplifyJobs/Summer2026-Internships', 'SimplifyJobs/Summer2025-Internships', 'vanshb03/Summer2026-Internships', 'vanshb03/New-Grad-2026', 'cvrve/Summer2026-Internships']
+    .map((r) => ({ label: `history ${r}`, kind: 'simplify', url: `${RAWGH}/${r}/dev/.github/scripts/listings.json`, fallback: `${RAWGH}/${r}/main/.github/scripts/listings.json` }))
+  for (const list of [...COMMUNITY_LISTS, ...HISTORY]) {
     try {
       let res = await fetchWithRetry(list.url, { timeoutMs: 30000 })
       if (!res.ok && list.fallback) res = await fetchWithRetry(list.fallback, { timeoutMs: 30000 })

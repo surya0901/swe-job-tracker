@@ -337,7 +337,7 @@ async function main() {
   try {
     let misses = {}
     try { misses = JSON.parse(await readFile(path.join(DATA_DIR, 'posting-misses.json'), 'utf8')) } catch { /* first run */ }
-    const r = await Promise.race([enrichPostings(finalJobs, savedPostings, { misses }), new Promise((res) => setTimeout(() => res({ timedOut: true }), 8 * 60 * 1000))])
+    const r = await Promise.race([enrichPostings(finalJobs, savedPostings, { misses }), new Promise((res) => setTimeout(() => res({ timedOut: true }), 12 * 60 * 1000))])
     console.log('Posting text for list roles:', JSON.stringify(r))
     const open = new Set(finalJobs.filter((j) => j.status === 'open').map((j) => j.id))
     for (const id of Object.keys(misses)) if (!open.has(id)) delete misses[id]

@@ -87,7 +87,7 @@ export async function enrichPostings(jobs, saved, { limit = 900, concurrency = 1
   const host = (u) => { try { return new URL(u).hostname.replace(/^[^.]+\.(?=wd\d+\.myworkdayjobs)/, '*.') } catch { return 'bad-url' } }
   const todo = jobs
     .filter((j) => j.status === 'open' && j.eligibility !== 'excluded' && !j.fullDescription && !saved[j.id] && (j.description ?? '').length < 400 && !(misses[j.id] > cutoff) && (SUPPORTED.test(j.applyUrl ?? '') || SHORT.test(j.applyUrl ?? '')))
-    .sort((a, b) => Number(SHORT.test(a.applyUrl)) - Number(SHORT.test(b.applyUrl)) || String(b.firstSeenAt ?? '').localeCompare(String(a.firstSeenAt ?? '')))
+    .sort((a, b) => Number(SHORT.test(a.applyUrl)) - Number(SHORT.test(b.applyUrl)) || Number(/myworkdayjobs/.test(a.applyUrl)) - Number(/myworkdayjobs/.test(b.applyUrl)) || String(b.firstSeenAt ?? '').localeCompare(String(a.firstSeenAt ?? '')))
     .slice(0, limit)
   let got = 0
   const stats = {}

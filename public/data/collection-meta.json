@@ -1,31 +1,31 @@
 {
-  "lastRunAt": "2026-12-07T12:41:23.374Z",
-  "lastSuccessAt": "2026-12-07T12:41:23.374Z",
+  "lastRunAt": "2026-12-07T15:25:17.243Z",
+  "lastSuccessAt": "2026-12-07T15:25:17.243Z",
   "lastRunPublished": true,
   "counts": {
     "totalCompanies": 348,
-    "connectedCompanies": 102,
+    "connectedCompanies": 103,
     "fullyCheckedCompanies": 83,
-    "partiallyCheckedCompanies": 19,
+    "partiallyCheckedCompanies": 20,
     "manualCompanies": 44,
-    "failingCompanies": 64,
-    "openJobs": 12546,
-    "closedJobs": 3040,
-    "supportedEarlyCareerJobs": 3742,
-    "uncertainJobs": 4560,
-    "softwareRotationalJobs": 84
+    "failingCompanies": 59,
+    "openJobs": 12510,
+    "closedJobs": 3110,
+    "supportedEarlyCareerJobs": 3725,
+    "uncertainJobs": 4559,
+    "softwareRotationalJobs": 82
   },
   "history": [
     {
-      "startedAt": "2026-12-07T12:13:16.781Z",
-      "finishedAt": "2026-12-07T12:41:23.374Z",
+      "startedAt": "2026-12-07T14:57:12.324Z",
+      "finishedAt": "2026-12-07T15:25:17.243Z",
       "published": true,
       "skippedReason": null,
       "companiesAttempted": 4048,
-      "companiesConnected": 102,
-      "companiesFailing": 64,
+      "companiesConnected": 103,
+      "companiesFailing": 59,
       "manualCompanies": 44,
-      "openJobsThisRun": 12546,
+      "openJobsThisRun": 12510,
       "sources": [
         {
           "companyId": "community-new-grad-lists",
@@ -1594,22 +1594,6 @@
           "error": "workday:att -> HTTP 429"
         },
         {
-          "companyId": "lowe-s",
-          "name": "Lowe's",
-          "status": "source_failing",
-          "attempts": [
-            {
-              "adapter": "workday",
-              "tenant": "lowes",
-              "wd": "wd5",
-              "site": "LWS_External_CS",
-              "ok": false,
-              "error": "HTTP 429"
-            }
-          ],
-          "error": "workday:lowes -> HTTP 429"
-        },
-        {
           "companyId": "state-street",
           "name": "State Street",
           "status": "source_failing",
@@ -1667,6 +1651,23 @@
               "token": "2ndwave",
               "discovered": true,
               "latestPostingSec": 1796579920.211,
+              "ok": true
+            }
+          ],
+          "error": null
+        },
+        {
+          "companyId": "7-eleven",
+          "name": "7-Eleven",
+          "status": "connected",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "my7elevenhr",
+              "wd": "wd12",
+              "site": "Careers",
+              "discovered": true,
+              "latestPostingSec": 1796253357,
               "ok": true
             }
           ],
@@ -1737,6 +1738,24 @@
             }
           ],
           "error": null
+        },
+        {
+          "companyId": "abb",
+          "name": "ABB",
+          "status": "source_failing",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "abb",
+              "wd": "wd3",
+              "site": "external_career_page",
+              "discovered": true,
+              "latestPostingSec": 1796579920.451,
+              "ok": false,
+              "error": "HTTP 429"
+            }
+          ],
+          "error": "workday:abb -> HTTP 429"
         },
         {
           "companyId": "abbott",
@@ -1849,6 +1868,25 @@
             }
           ],
           "error": null
+        },
+        {
+          "companyId": "accenture",
+          "name": "Accenture",
+          "status": "source_failing",
+          "attempts": [
+            {
+              "adapter": "workday",
+              "tenant": "accenture",
+              "wd": "wd103",
+              "site": "AccentureCareers",
+              "discovered": true,
+              "nj": true,
+              "latestPostingSec": 1796579920.21,
+              "ok": false,
+              "error": "HTTP 429"
+            }
+          ],
+          "error": "workday:accenture -> HTTP 429"
         },
         {
           "companyId": "accenture-accenturefederalservices",
@@ -2272,24 +2310,6 @@
           "error": null
         },
         {
-          "companyId": "allstate-insurance-company",
-          "name": "Allstate Insurance Company",
-          "status": "source_failing",
-          "attempts": [
-            {
-              "adapter": "workday",
-              "tenant": "allstate",
-              "wd": "wd5",
-              "site": "allstate_careers",
-              "discovered": true,
-              "latestPostingSec": 1796494133.778,
-              "ok": false,
-              "error": "HTTP 429"
-            }
-          ],
-          "error": "workday:allstate -> HTTP 429"
-        },
-        {
           "companyId": "alphalife-sciences",
           "name": "AlphaLife Sciences",
           "status": "connected",
@@ -2321,24 +2341,6 @@
           "error": null
         },
         {
-          "companyId": "altera",
-          "name": "Altera",
-          "status": "source_failing",
-          "attempts": [
-            {
-              "adapter": "workday",
-              "tenant": "altera",
-              "wd": "wd1",
-              "site": "altera",
-              "discovered": true,
-              "latestPostingSec": 1795478400,
-              "ok": false,
-              "error": "HTTP 429"
-            }
-          ],
-          "error": "workday:altera -> HTTP 429"
-        },
-        {
           "companyId": "ambiq",
           "name": "Ambiq",
           "status": "connected",
@@ -2352,25 +2354,6 @@
             }
           ],
           "error": null
-        },
-        {
-          "companyId": "amentum",
-          "name": "Amentum",
-          "status": "source_failing",
-          "attempts": [
-            {
-              "adapter": "workday",
-              "tenant": "pae",
-              "wd": "wd1",
-              "site": "amentum_careers",
-              "discovered": true,
-              "nj": true,
-              "latestPostingSec": 1796579920.392,
-              "ok": false,
-              "error": "HTTP 429"
-            }
-          ],
-          "error": "workday:pae -> HTTP 429"
         },
         {
           "companyId": "ameren",
@@ -2407,42 +2390,6 @@
           "error": null
         },
         {
-          "companyId": "american-century-investments",
-          "name": "American Century Investments",
-          "status": "source_failing",
-          "attempts": [
-            {
-              "adapter": "workday",
-              "tenant": "americancentury",
-              "wd": "wd5",
-              "site": "AmericanCenturyInvestments",
-              "discovered": true,
-              "latestPostingSec": 1794355200,
-              "ok": false,
-              "error": "HTTP 429"
-            }
-          ],
-          "error": "workday:americancentury -> HTTP 429"
-        },
-        {
-          "companyId": "american-electric-power",
-          "name": "American Electric Power",
-          "status": "source_failing",
-          "attempts": [
-            {
-              "adapter": "workday",
-              "tenant": "aep",
-              "wd": "wd1",
-              "site": "AEPCareerSite",
-              "discovered": true,
-              "latestPostingSec": 1795830166,
-              "ok": false,
-              "error": "HTTP 429"
-            }
-          ],
-          "error": "workday:aep -> HTTP 429"
-        },
-        {
           "companyId": "american-express",
           "name": "American Express",
           "status": "connected",
@@ -2457,27 +2404,19 @@
             }
           ],
           "error": null
-        },
-        {
-          "companyId": "americanredcross",
-          "name": "americanredcross",
-          "status": "source_failing",
-          "attempts": [
-            {
-              "adapter": "workday",
-              "tenant": "americanredcross",
-              "wd": "wd1",
-              "site": "american_red_cross_careers",
-              "discovered": true,
-              "nj": true,
-              "latestPostingSec": 1796579920.21,
-              "ok": false,
-              "error": "HTTP 429"
-            }
-          ],
-          "error": "workday:americanredcross -> HTTP 429"
         }
       ]
+    },
+    {
+      "startedAt": "2026-12-07T12:13:16.781Z",
+      "finishedAt": "2026-12-07T12:41:23.374Z",
+      "published": true,
+      "skippedReason": null,
+      "companiesAttempted": 4048,
+      "companiesConnected": 102,
+      "companiesFailing": 64,
+      "manualCompanies": 44,
+      "openJobsThisRun": 12546
     },
     {
       "startedAt": "2026-12-07T11:26:54.334Z",
@@ -3556,17 +3495,6 @@
       "companiesFailing": 27,
       "manualCompanies": 72,
       "openJobsThisRun": 3098
-    },
-    {
-      "startedAt": "2026-11-14T10:53:22.285Z",
-      "finishedAt": "2026-11-14T10:54:15.100Z",
-      "published": true,
-      "skippedReason": null,
-      "companiesAttempted": 113,
-      "companiesConnected": 70,
-      "companiesFailing": 43,
-      "manualCompanies": 72,
-      "openJobsThisRun": 3096
     }
   ]
 }

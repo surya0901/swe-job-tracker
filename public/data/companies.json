@@ -1166,81 +1166,6 @@
     "coverageStats": {}
   },
   {
-    "companyId": "7-eleven",
-    "name": "7-Eleven",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "my7elevenhr",
-      "wd": "wd12",
-      "site": "Careers",
-      "discovered": true,
-      "latestPostingSec": 1796253357
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 2,
-      "detailsFetched": 0
-    }
-  },
-  {
-    "companyId": "aaa-club-alliance",
-    "name": "AAA Club Alliance",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "ace",
-      "wd": "wd5",
-      "site": "careers",
-      "discovered": true,
-      "latestPostingSec": 1796579920.164
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 4,
-      "detailsFetched": 4
-    }
-  },
-  {
-    "companyId": "aaa-club-alliance-csaacareers",
-    "name": "AAA Club Alliance (csaacareers)",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "aaaie",
-      "wd": "wd1",
-      "site": "csaacareers",
-      "discovered": true,
-      "latestPostingSec": 1796579920.164
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 2,
-      "detailsFetched": 1
-    }
-  },
-  {
     "companyId": "abacus-insights",
     "name": "Abacus Insights",
     "industry": "Discovered",
@@ -1275,31 +1200,6 @@
     "programName": null,
     "coverageComplete": true,
     "coverageStats": {}
-  },
-  {
-    "companyId": "abbott",
-    "name": "Abbott",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "abbott",
-      "wd": "wd5",
-      "site": "abbottcareers",
-      "discovered": true,
-      "latestPostingSec": 1796579920.452
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 7,
-      "detailsFetched": 0
-    }
   },
   {
     "companyId": "abbvie",
@@ -1523,31 +1423,6 @@
     "programName": null,
     "coverageComplete": false,
     "coverageStats": {}
-  },
-  {
-    "companyId": "advance-auto-parts",
-    "name": "Advance Auto Parts",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "advanceauto",
-      "wd": "wd5",
-      "site": "advanceexternalcareers",
-      "discovered": true,
-      "latestPostingSec": 1796579920.451
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 4,
-      "detailsFetched": 0
-    }
   },
   {
     "companyId": "adyen",
@@ -2025,6 +1900,18 @@
     "failureCategory": "rate_limited"
   },
   {
+    "companyId": "adobe",
+    "name": "Adobe",
+    "industry": "SaaS",
+    "status": "source_failing",
+    "isTopCompany": true,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:adobe -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
     "companyId": "intel",
     "name": "Intel",
     "industry": "Semiconductors",
@@ -2157,18 +2044,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "vanguard",
-    "name": "Vanguard",
-    "industry": "Finance",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:vanguard -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "barclays",
     "name": "Barclays",
     "industry": "Finance",
@@ -2190,18 +2065,6 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:target -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "cvs-health",
-    "name": "CVS Health",
-    "industry": "Healthcare",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:cvshealth -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -2313,15 +2176,15 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "state-street",
-    "name": "State Street",
-    "industry": "Finance",
+    "companyId": "lowe-s",
+    "name": "Lowe's",
+    "industry": "Retail",
     "status": "source_failing",
     "isTopCompany": false,
     "source": null,
     "careersUrl": null,
     "programName": null,
-    "error": "workday:statestreet -> HTTP 429",
+    "error": "workday:lowes -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -2358,6 +2221,18 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:aaaie -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "abb",
+    "name": "ABB",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:abb -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -2409,18 +2284,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "aerovironment",
-    "name": "AeroVironment",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:avav -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "aig",
     "name": "AIG",
     "industry": "Discovered",
@@ -2445,6 +2308,42 @@
     "failureCategory": "rate_limited"
   },
   {
+    "companyId": "allegion",
+    "name": "Allegion",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:allegion -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "allegion-earlytalent-careers",
+    "name": "Allegion (earlytalent_careers)",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:allegion -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "allstate-insurance-company",
+    "name": "Allstate Insurance Company",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:allstate -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
     "companyId": "altera",
     "name": "Altera",
     "industry": "Discovered",
@@ -2454,30 +2353,6 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:altera -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "amentum",
-    "name": "Amentum",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:pae -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "ameren",
-    "name": "Ameren",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:ameren -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -2527,15 +2402,27 @@
     }
   },
   {
-    "companyId": "lowe-s",
-    "name": "Lowe's",
-    "industry": "Retail",
+    "companyId": "cvs-health",
+    "name": "CVS Health",
+    "industry": "Healthcare",
     "status": "source_failing",
     "isTopCompany": false,
     "source": null,
     "careersUrl": null,
     "programName": null,
-    "error": "workday:lowes -> HTTP 429",
+    "error": "workday:cvshealth -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "state-street",
+    "name": "State Street",
+    "industry": "Finance",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:statestreet -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -2564,15 +2451,15 @@
     }
   },
   {
-    "companyId": "abb",
-    "name": "ABB",
+    "companyId": "aerovironment",
+    "name": "AeroVironment",
     "industry": "Discovered",
     "status": "source_failing",
     "isTopCompany": false,
     "source": null,
     "careersUrl": null,
     "programName": null,
-    "error": "workday:abb -> HTTP 429",
+    "error": "workday:avav -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -2613,27 +2500,27 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "allegion",
-    "name": "Allegion",
+    "companyId": "amentum",
+    "name": "Amentum",
     "industry": "Discovered",
     "status": "source_failing",
     "isTopCompany": false,
     "source": null,
     "careersUrl": null,
     "programName": null,
-    "error": "workday:allegion -> HTTP 429",
+    "error": "workday:pae -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "allstate-insurance-company",
-    "name": "Allstate Insurance Company",
+    "companyId": "ameren",
+    "name": "Ameren",
     "industry": "Discovered",
     "status": "source_failing",
     "isTopCompany": false,
     "source": null,
     "careersUrl": null,
     "programName": null,
-    "error": "workday:allstate -> HTTP 429",
+    "error": "workday:ameren -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -2649,6 +2536,18 @@
     "failureCategory": "rate_limited"
   },
   {
+    "companyId": "american-electric-power",
+    "name": "American Electric Power",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:aep -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
     "companyId": "american-express-global-business-travel",
     "name": "American Express Global Business Travel",
     "industry": "Discovered",
@@ -2661,6 +2560,18 @@
     "failureCategory": "rate_limited"
   },
   {
+    "companyId": "american-family-insurance-group",
+    "name": "American Family Insurance Group",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:amfam -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
     "companyId": "american-family-insurance-group-careers",
     "name": "American Family Insurance Group (Careers)",
     "industry": "Discovered",
@@ -2670,6 +2581,18 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:amfam -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "americanredcross",
+    "name": "americanredcross",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:americanredcross -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -2695,66 +2618,6 @@
     "programName": null,
     "error": "workday:amplify -> Workday amplify/Amplify_Careers: HTTP 403 {\"errorCode\":\"S22\",\"errorCaseId\":\"27DFC1MXCAEKJ1\",\"httpStatus\":403,\"locale\":\"*\",\"message\":\"permission denied\",\"messageParams\":{}}",
     "failureCategory": "unknown"
-  },
-  {
-    "companyId": "anglian-water",
-    "name": "Anglian Water",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:awg -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "anglian-water-aw",
-    "name": "Anglian Water (AW)",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:awg -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "american-electric-power",
-    "name": "American Electric Power",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:aep -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "american-family-insurance-group",
-    "name": "American Family Insurance Group",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:amfam -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "americanredcross",
-    "name": "americanredcross",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:americanredcross -> HTTP 429",
-    "failureCategory": "rate_limited"
   },
   {
     "companyId": "analog-devices",
@@ -2818,6 +2681,30 @@
       "candidatesFound": 4,
       "detailsFetched": 4
     }
+  },
+  {
+    "companyId": "anglian-water",
+    "name": "Anglian Water",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:awg -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "anglian-water-aw",
+    "name": "Anglian Water (AW)",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:awg -> HTTP 429",
+    "failureCategory": "rate_limited"
   },
   {
     "companyId": "apache-industrial",

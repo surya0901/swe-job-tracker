@@ -15,6 +15,7 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises'
 import { gzipSync, gunzipSync } from 'node:zlib'
 import { classifyEligibility } from './lib/eligibility.mjs'
 import { enrichPostings } from './lib/enrich.mjs'
+import { scoreFit } from './lib/fit.mjs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -334,7 +335,7 @@ async function main() {
   await writeFile(path.join(DATA_DIR, 'companies.json'), JSON.stringify(companies, null, 2))
   // Read the full posting for list roles that link to an employer job board (bounded, 4 minutes max).
   try {
-    const r = await Promise.race([enrichPostings(finalJobs, savedPostings), new Promise((res) => setTimeout(() => res({ timedOut: true }), 4 * 60 * 1000))])
+    const r = await Promise.race([enrichPostings(finalJobs, savedPostings), new Promise((res) => setTimeout(() => res({ timedOut: true }), 8 * 60 * 1000))])
     console.log('Posting text for list roles:', JSON.stringify(r))
   } catch (e) { console.log('Posting enrichment failed:', e.message) }
 
@@ -358,7 +359,13 @@ async function main() {
     if (j.status !== 'open' || j.eligibility === 'excluded') continue
     const text = j.fullDescription || savedPostings[j.id] || previousPostings[j.id] || j.description || ''
     if (text.length >= 200) postings[j.id] = text
+    // Estimated ATS match against Surya's profile (scripts/data/profile.json). Unscored without text.
+    const fit = scoreFit({ title: j.title, text })
+    if (fit) j.fit = fit
+    else delete j.fit
   }
+  const scored = finalJobs.filter((j) => j.fit)
+  console.log(`Match scores: ${scored.length} open roles scored, ${scored.filter((j) => j.fit.score >= 80).length} at 80 or more`)
   await writeFile(postingsPath, gzipSync(JSON.stringify(postings), { level: 9 }))
   // eslint-disable-next-line no-unused-vars
   await writeFile(path.join(DATA_DIR, 'jobs.json'), JSON.stringify(finalJobs.map(({ fullDescription, ...j }) => j)))

@@ -37,6 +37,21 @@ export async function fetchPostingText(url) {
     const job = d?.jobs?.find((j) => j.id === m[2])
     return job?.descriptionPlain ?? (job?.descriptionHtml ? htmlToText(job.descriptionHtml) : null)
   }
+  // Oracle Recruiting Cloud: HOST/hcmUI/CandidateExperience/en/sites/SITE/job/ID
+  if ((m = url.match(/^https?:\/\/([^/]+\.oraclecloud\.com)\/hcmUI\/CandidateExperience\/[a-z-]+\/sites\/([^/]+)\/job\/(\d+)/i))) {
+    const [, host, site, id] = m
+    const d = await json(`https://${host}/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%22${id}%22,siteNumber=${site}`)
+    const it = d?.items?.[0]
+    return it ? htmlToText([it.ExternalDescriptionStr, it.ExternalResponsibilitiesStr, it.ExternalQualificationsStr].filter(Boolean).join('\n')) : null
+  }
+  // iCIMS: careers-X.icims.com/jobs/ID/slug/job — the posting body is served in an iframe view.
+  if ((m = url.match(/^(https?:\/\/[^/]+\.icims\.com\/jobs\/\d+)/i))) {
+    const r = await fetchWithRetry(`${m[1]}/job?in_iframe=1`, { timeoutMs: 10000, retries: 1 })
+    if (!r.ok) return null
+    const text = htmlToText(await r.text())
+    const start = text.search(/overview|description|responsibilities|qualifications/i)
+    return start >= 0 ? text.slice(start, start + 8000) : null
+  }
   // SmartRecruiters: jobs.smartrecruiters.com/COMPANY/ID-slug
   if ((m = url.match(/smartrecruiters\.com\/([^/?#]+)\/(\d{6,})/))) {
     const d = await json(`https://api.smartrecruiters.com/v1/companies/${m[1]}/postings/${m[2]}`)
@@ -46,16 +61,34 @@ export async function fetchPostingText(url) {
   return null
 }
 
+const SHORT = /vansh\.nyc|zapply\.jobs|jobright\.ai|simplify\.jobs\/p|bit\.ly|lnkd\.in/
+const SUPPORTED = /myworkdayjobs|greenhouse|lever\.co|ashbyhq|smartrecruiters|oraclecloud\.com\/hcmUI|icims\.com\/jobs/
+
+/** Follow a list site's short link to the employer's real posting URL, when it redirects there. */
+async function resolve(url) {
+  if (!SHORT.test(url)) return url
+  try {
+    const r = await fetchWithRetry(url, { timeoutMs: 10000, retries: 0, redirect: 'follow' })
+    if (r.url && !SHORT.test(r.url)) return r.url
+    // Some list sites show a page with an Apply link instead of redirecting.
+    const html = await r.text()
+    const m = html.match(/https?:\/\/[^"'<>\s]+(?:myworkdayjobs\.com|greenhouse\.io|lever\.co|ashbyhq\.com|smartrecruiters\.com|oraclecloud\.com\/hcmUI|icims\.com\/jobs)[^"'<>\s]*/)
+    return m ? m[0].replace(/&amp;/g, '&') : url
+  } catch { return url }
+}
+
 /** Fill in posting text for jobs that lack it. Newest first, at most `limit` fetches. */
-export async function enrichPostings(jobs, saved, { limit = 400, concurrency = 6 } = {}) {
+export async function enrichPostings(jobs, saved, { limit = 900, concurrency = 10 } = {}) {
   const todo = jobs
-    .filter((j) => j.status === 'open' && !j.fullDescription && !saved[j.id] && (j.description ?? '').length < 400 && /myworkdayjobs|greenhouse|lever\.co|ashbyhq|smartrecruiters/.test(j.applyUrl ?? ''))
+    .filter((j) => j.status === 'open' && j.eligibility !== 'excluded' && !j.fullDescription && !saved[j.id] && (j.description ?? '').length < 400 && (SUPPORTED.test(j.applyUrl ?? '') || SHORT.test(j.applyUrl ?? '')))
     .sort((a, b) => String(b.firstSeenAt ?? '').localeCompare(String(a.firstSeenAt ?? '')))
     .slice(0, limit)
   let got = 0
   await mapWithConcurrency(todo, concurrency, async (j) => {
     try {
-      const text = await fetchPostingText(j.applyUrl)
+      const url = await resolve(j.applyUrl)
+      if (!SUPPORTED.test(url)) return
+      const text = await fetchPostingText(url)
       if (text && text.length >= 200) { saved[j.id] = text.slice(0, 8000); got++ }
     } catch { /* skip this one */ }
   })

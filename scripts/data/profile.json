@@ -1,0 +1,5 @@
+{
+  "note": "Surya's master profile for match scoring. strong = backed by a named project or job; listed = on the resume without project detail. Everything else counts as missing. Never add C++, C#, Rust, Kubernetes, Terraform or Kafka unless he confirms real use.",
+  "strong": ["python", "go", "typescript", "javascript", "sql", "react", "node", "express", "fastapi", "rest", "microservices", "postgres", "supabase", "vectordb", "aws", "docker", "cicd", "git", "linux", "llm", "rag", "agents", "pytorch", "sklearn", "cv", "testing", "agile", "activedirectory", "itsupport", "html", "css", "electron", "distributed", "data_modeling", "geospatial", "dsa", "oop", "frontend", "backend", "fullstack", "ml"],
+  "listed": ["java", "spring", "c", "azure", "gcp", "mysql", "mongodb", "dynamodb", "pandas", "numpy", "tensorflow", "langchain", "jira", "etl", "dl", "nlp", "bash", "security", "systemdesign", "observability", "networking", "mlops", "nosql"]
+}

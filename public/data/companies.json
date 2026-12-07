@@ -1718,115 +1718,6 @@
     "coverageStats": {}
   },
   {
-    "companyId": "amnet-services",
-    "name": "AmNet Services",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "smartrecruiters",
-      "token": "AmNetServicesInc",
-      "discovered": true,
-      "nj": true,
-      "latestPostingSec": 1786514779
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": true,
-    "coverageStats": {}
-  },
-  {
-    "companyId": "amplify",
-    "name": "Amplify",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "ashby",
-      "token": "amplify",
-      "discovered": true,
-      "latestPostingSec": 1796579920.451
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": true,
-    "coverageStats": {}
-  },
-  {
-    "companyId": "analytic-partners",
-    "name": "Analytic Partners",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "lever",
-      "token": "analyticpartners",
-      "discovered": true,
-      "latestPostingSec": 1796579920.451
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": true,
-    "coverageStats": {}
-  },
-  {
-    "companyId": "anavation",
-    "name": "AnaVation",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "lever",
-      "token": "anavationllc",
-      "discovered": true,
-      "latestPostingSec": 1796579920.164
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": true,
-    "coverageStats": {}
-  },
-  {
-    "companyId": "ande",
-    "name": "Ande",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "ashby",
-      "token": "ande",
-      "discovered": true,
-      "latestPostingSec": 1796579920.164
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": true,
-    "coverageStats": {}
-  },
-  {
-    "companyId": "anduril",
-    "name": "Anduril",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "greenhouse",
-      "token": "andurilindustries",
-      "discovered": true,
-      "latestPostingSec": 1796579920.451
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": true,
-    "coverageStats": {}
-  },
-  {
     "companyId": "tiaa",
     "name": "TIAA",
     "industry": "Finance",
@@ -2403,18 +2294,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "abb",
-    "name": "ABB",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:abb -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "abbott",
     "name": "Abbott",
     "industry": "Discovered",
@@ -2436,18 +2315,6 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:abbott -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "accenture",
-    "name": "Accenture",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:accenture -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -2583,18 +2450,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "ameresco",
-    "name": "Ameresco",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:ameresco -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "american-century-investments",
     "name": "American Century Investments",
     "industry": "Discovered",
@@ -2619,30 +2474,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "american-express-global-business-travel",
-    "name": "American Express Global Business Travel",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:travelhrportal -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "american-family-insurance-group-careers",
-    "name": "American Family Insurance Group (Careers)",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:amfam -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "americanredcross",
     "name": "americanredcross",
     "industry": "Discovered",
@@ -2652,30 +2483,6 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:americanredcross -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "amgen",
-    "name": "Amgen",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:amgen -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "amplify-amplify-careers",
-    "name": "Amplify (Amplify_Careers)",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:amplify -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -2750,6 +2557,30 @@
     }
   },
   {
+    "companyId": "abb",
+    "name": "ABB",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:abb -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "accenture",
+    "name": "Accenture",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:accenture -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
     "companyId": "alberta-investment-management-corporation",
     "name": "Alberta Investment Management Corporation",
     "industry": "Discovered",
@@ -2775,6 +2606,30 @@
     }
   },
   {
+    "companyId": "ameresco",
+    "name": "Ameresco",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:ameresco -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "american-express-global-business-travel",
+    "name": "American Express Global Business Travel",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:travelhrportal -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
     "companyId": "american-family-insurance-group",
     "name": "American Family Insurance Group",
     "industry": "Discovered",
@@ -2784,6 +2639,79 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:amfam -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "american-family-insurance-group-careers",
+    "name": "American Family Insurance Group (Careers)",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:amfam -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "amgen",
+    "name": "Amgen",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:amgen -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "amnet-services",
+    "name": "AmNet Services",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "smartrecruiters",
+      "token": "AmNetServicesInc",
+      "discovered": true,
+      "nj": true,
+      "latestPostingSec": 1786514779
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {}
+  },
+  {
+    "companyId": "amplify",
+    "name": "Amplify",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "ashby",
+      "token": "amplify",
+      "discovered": true,
+      "latestPostingSec": 1796579920.451
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {}
+  },
+  {
+    "companyId": "amplify-amplify-careers",
+    "name": "Amplify (Amplify_Careers)",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:amplify -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -2797,6 +2725,24 @@
     "programName": null,
     "error": "workday:analogdevices -> HTTP 429",
     "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "analytic-partners",
+    "name": "Analytic Partners",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "lever",
+      "token": "analyticpartners",
+      "discovered": true,
+      "latestPostingSec": 1796579920.451
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {}
   },
   {
     "companyId": "analytical-mechanics-associates",
@@ -2825,6 +2771,24 @@
     }
   },
   {
+    "companyId": "anavation",
+    "name": "AnaVation",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "lever",
+      "token": "anavationllc",
+      "discovered": true,
+      "latestPostingSec": 1796579920.164
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {}
+  },
+  {
     "companyId": "ancestry",
     "name": "Ancestry",
     "industry": "Discovered",
@@ -2848,6 +2812,42 @@
       "candidatesFound": 4,
       "detailsFetched": 4
     }
+  },
+  {
+    "companyId": "ande",
+    "name": "Ande",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "ashby",
+      "token": "ande",
+      "discovered": true,
+      "latestPostingSec": 1796579920.164
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {}
+  },
+  {
+    "companyId": "anduril",
+    "name": "Anduril",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "greenhouse",
+      "token": "andurilindustries",
+      "discovered": true,
+      "latestPostingSec": 1796579920.451
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {}
   },
   {
     "companyId": "anglian-water",
@@ -4350,17 +4350,6 @@
     "error": null
   },
   {
-    "companyId": "southern-company",
-    "name": "Southern Company",
-    "industry": "Energy",
-    "status": "manual_verification_needed",
-    "isTopCompany": false,
-    "careersUrl": "https://careers.southerncompany.com",
-    "programName": "Engineering Rotational Program",
-    "source": null,
-    "error": null
-  },
-  {
     "companyId": "3m",
     "name": "3M",
     "industry": "Industrial",
@@ -4574,6 +4563,17 @@
     "isTopCompany": false,
     "careersUrl": "https://www.duke-energy.com/our-company/careers",
     "programName": "Engineering Development Program",
+    "source": null,
+    "error": null
+  },
+  {
+    "companyId": "southern-company",
+    "name": "Southern Company",
+    "industry": "Energy",
+    "status": "manual_verification_needed",
+    "isTopCompany": false,
+    "careersUrl": "https://careers.southerncompany.com",
+    "programName": "Engineering Rotational Program",
     "source": null,
     "error": null
   },

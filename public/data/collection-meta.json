@@ -1,31 +1,31 @@
 {
-  "lastRunAt": "2026-12-07T11:54:58.661Z",
-  "lastSuccessAt": "2026-12-07T11:54:58.661Z",
+  "lastRunAt": "2026-12-07T12:41:23.374Z",
+  "lastSuccessAt": "2026-12-07T12:41:23.374Z",
   "lastRunPublished": true,
   "counts": {
     "totalCompanies": 348,
-    "connectedCompanies": 108,
-    "fullyCheckedCompanies": 89,
+    "connectedCompanies": 102,
+    "fullyCheckedCompanies": 83,
     "partiallyCheckedCompanies": 19,
     "manualCompanies": 44,
-    "failingCompanies": 71,
-    "openJobs": 12555,
-    "closedJobs": 3024,
+    "failingCompanies": 64,
+    "openJobs": 12546,
+    "closedJobs": 3040,
     "supportedEarlyCareerJobs": 3742,
-    "uncertainJobs": 4570,
+    "uncertainJobs": 4560,
     "softwareRotationalJobs": 84
   },
   "history": [
     {
-      "startedAt": "2026-12-07T11:26:54.334Z",
-      "finishedAt": "2026-12-07T11:54:58.661Z",
+      "startedAt": "2026-12-07T12:13:16.781Z",
+      "finishedAt": "2026-12-07T12:41:23.374Z",
       "published": true,
       "skippedReason": null,
       "companiesAttempted": 4048,
-      "companiesConnected": 108,
-      "companiesFailing": 71,
+      "companiesConnected": 102,
+      "companiesFailing": 64,
       "manualCompanies": 44,
-      "openJobsThisRun": 12555,
+      "openJobsThisRun": 12546,
       "sources": [
         {
           "companyId": "community-new-grad-lists",
@@ -1739,24 +1739,6 @@
           "error": null
         },
         {
-          "companyId": "abb",
-          "name": "ABB",
-          "status": "source_failing",
-          "attempts": [
-            {
-              "adapter": "workday",
-              "tenant": "abb",
-              "wd": "wd3",
-              "site": "external_career_page",
-              "discovered": true,
-              "latestPostingSec": 1796579920.451,
-              "ok": false,
-              "error": "HTTP 429"
-            }
-          ],
-          "error": "workday:abb -> HTTP 429"
-        },
-        {
           "companyId": "abbott",
           "name": "Abbott",
           "status": "source_failing",
@@ -1867,25 +1849,6 @@
             }
           ],
           "error": null
-        },
-        {
-          "companyId": "accenture",
-          "name": "Accenture",
-          "status": "source_failing",
-          "attempts": [
-            {
-              "adapter": "workday",
-              "tenant": "accenture",
-              "wd": "wd103",
-              "site": "AccentureCareers",
-              "discovered": true,
-              "nj": true,
-              "latestPostingSec": 1796579920.21,
-              "ok": false,
-              "error": "HTTP 429"
-            }
-          ],
-          "error": "workday:accenture -> HTTP 429"
         },
         {
           "companyId": "accenture-accenturefederalservices",
@@ -2428,24 +2391,6 @@
           "error": "workday:ameren -> HTTP 429"
         },
         {
-          "companyId": "ameresco",
-          "name": "Ameresco",
-          "status": "source_failing",
-          "attempts": [
-            {
-              "adapter": "workday",
-              "tenant": "ameresco",
-              "wd": "wd5",
-              "site": "Ameresco",
-              "discovered": true,
-              "latestPostingSec": 1796579920.21,
-              "ok": false,
-              "error": "HTTP 429"
-            }
-          ],
-          "error": "workday:ameresco -> HTTP 429"
-        },
-        {
           "companyId": "american-bureau-of-shipping",
           "name": "American Bureau of Shipping",
           "status": "connected",
@@ -2514,42 +2459,6 @@
           "error": null
         },
         {
-          "companyId": "american-express-global-business-travel",
-          "name": "American Express Global Business Travel",
-          "status": "source_failing",
-          "attempts": [
-            {
-              "adapter": "workday",
-              "tenant": "travelhrportal",
-              "wd": "wd1",
-              "site": "jobs",
-              "discovered": true,
-              "latestPostingSec": 1796579920.164,
-              "ok": false,
-              "error": "HTTP 429"
-            }
-          ],
-          "error": "workday:travelhrportal -> HTTP 429"
-        },
-        {
-          "companyId": "american-family-insurance-group-careers",
-          "name": "American Family Insurance Group (Careers)",
-          "status": "source_failing",
-          "attempts": [
-            {
-              "adapter": "workday",
-              "tenant": "amfam",
-              "wd": "wd1",
-              "site": "Careers",
-              "discovered": true,
-              "latestPostingSec": 1796494133.777,
-              "ok": false,
-              "error": "HTTP 429"
-            }
-          ],
-          "error": "workday:amfam -> HTTP 429"
-        },
-        {
           "companyId": "americanredcross",
           "name": "americanredcross",
           "status": "source_failing",
@@ -2567,135 +2476,19 @@
             }
           ],
           "error": "workday:americanredcross -> HTTP 429"
-        },
-        {
-          "companyId": "amgen",
-          "name": "Amgen",
-          "status": "source_failing",
-          "attempts": [
-            {
-              "adapter": "workday",
-              "tenant": "amgen",
-              "wd": "wd1",
-              "site": "careers",
-              "discovered": true,
-              "latestPostingSec": 1796579920.451,
-              "ok": false,
-              "error": "HTTP 429"
-            }
-          ],
-          "error": "workday:amgen -> HTTP 429"
-        },
-        {
-          "companyId": "amnet-services",
-          "name": "AmNet Services",
-          "status": "connected",
-          "attempts": [
-            {
-              "adapter": "smartrecruiters",
-              "token": "AmNetServicesInc",
-              "discovered": true,
-              "nj": true,
-              "latestPostingSec": 1786514779,
-              "ok": true
-            }
-          ],
-          "error": null
-        },
-        {
-          "companyId": "amplify",
-          "name": "Amplify",
-          "status": "connected",
-          "attempts": [
-            {
-              "adapter": "ashby",
-              "token": "amplify",
-              "discovered": true,
-              "latestPostingSec": 1796579920.451,
-              "ok": true
-            }
-          ],
-          "error": null
-        },
-        {
-          "companyId": "amplify-amplify-careers",
-          "name": "Amplify (Amplify_Careers)",
-          "status": "source_failing",
-          "attempts": [
-            {
-              "adapter": "workday",
-              "tenant": "amplify",
-              "wd": "wd1",
-              "site": "Amplify_Careers",
-              "discovered": true,
-              "latestPostingSec": 1796579920.451,
-              "ok": false,
-              "error": "HTTP 429"
-            }
-          ],
-          "error": "workday:amplify -> HTTP 429"
-        },
-        {
-          "companyId": "analytic-partners",
-          "name": "Analytic Partners",
-          "status": "connected",
-          "attempts": [
-            {
-              "adapter": "lever",
-              "token": "analyticpartners",
-              "discovered": true,
-              "latestPostingSec": 1796579920.451,
-              "ok": true
-            }
-          ],
-          "error": null
-        },
-        {
-          "companyId": "anavation",
-          "name": "AnaVation",
-          "status": "connected",
-          "attempts": [
-            {
-              "adapter": "lever",
-              "token": "anavationllc",
-              "discovered": true,
-              "latestPostingSec": 1796579920.164,
-              "ok": true
-            }
-          ],
-          "error": null
-        },
-        {
-          "companyId": "ande",
-          "name": "Ande",
-          "status": "connected",
-          "attempts": [
-            {
-              "adapter": "ashby",
-              "token": "ande",
-              "discovered": true,
-              "latestPostingSec": 1796579920.164,
-              "ok": true
-            }
-          ],
-          "error": null
-        },
-        {
-          "companyId": "anduril",
-          "name": "Anduril",
-          "status": "connected",
-          "attempts": [
-            {
-              "adapter": "greenhouse",
-              "token": "andurilindustries",
-              "discovered": true,
-              "latestPostingSec": 1796579920.451,
-              "ok": true
-            }
-          ],
-          "error": null
         }
       ]
+    },
+    {
+      "startedAt": "2026-12-07T11:26:54.334Z",
+      "finishedAt": "2026-12-07T11:54:58.661Z",
+      "published": true,
+      "skippedReason": null,
+      "companiesAttempted": 4048,
+      "companiesConnected": 108,
+      "companiesFailing": 71,
+      "manualCompanies": 44,
+      "openJobsThisRun": 12555
     },
     {
       "startedAt": "2026-12-07T02:35:43.941Z",
@@ -3774,17 +3567,6 @@
       "companiesFailing": 43,
       "manualCompanies": 72,
       "openJobsThisRun": 3096
-    },
-    {
-      "startedAt": "2026-11-14T03:07:48.421Z",
-      "finishedAt": "2026-11-14T03:08:37.208Z",
-      "published": true,
-      "skippedReason": null,
-      "companiesAttempted": 113,
-      "companiesConnected": 69,
-      "companiesFailing": 44,
-      "manualCompanies": 72,
-      "openJobsThisRun": 3100
     }
   ]
 }

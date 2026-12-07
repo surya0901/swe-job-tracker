@@ -3266,26 +3266,28 @@
     "coverageStats": {}
   },
   {
-    "companyId": "citigroup",
-    "name": "Citigroup",
-    "industry": "Finance",
+    "companyId": "aaa-club-alliance",
+    "name": "AAA Club Alliance",
+    "industry": "Discovered",
     "status": "connected",
-    "isTopCompany": true,
-    "discovered": false,
+    "isTopCompany": false,
+    "discovered": true,
     "source": {
       "adapter": "workday",
-      "tenant": "citi",
+      "tenant": "ace",
       "wd": "wd5",
-      "site": "2"
+      "site": "careers",
+      "discovered": true,
+      "latestPostingSec": 1796657824.697
     },
     "careersUrl": null,
     "programName": null,
-    "coverageComplete": true,
+    "coverageComplete": false,
     "coverageStats": {
-      "listCoverageComplete": true,
+      "listCoverageComplete": false,
       "detailCoverageComplete": true,
-      "candidatesFound": 72,
-      "detailsFetched": 25
+      "candidatesFound": 3,
+      "detailsFetched": 0
     }
   },
   {
@@ -3310,7 +3312,7 @@
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
       "candidatesFound": 2,
-      "detailsFetched": 0
+      "detailsFetched": 2
     }
   },
   {
@@ -3339,19 +3341,20 @@
     }
   },
   {
-    "companyId": "camping-world",
-    "name": "Camping World",
+    "companyId": "broadridge",
+    "name": "Broadridge",
     "industry": "Discovered",
     "status": "connected",
     "isTopCompany": false,
     "discovered": true,
     "source": {
       "adapter": "workday",
-      "tenant": "campingworld",
+      "tenant": "broadridge",
       "wd": "wd5",
-      "site": "Jobs",
+      "site": "careers",
       "discovered": true,
-      "latestPostingSec": 1796657826.442
+      "nj": true,
+      "latestPostingSec": 1791849600
     },
     "careersUrl": null,
     "programName": null,
@@ -3359,7 +3362,32 @@
     "coverageStats": {
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
-      "candidatesFound": 6,
+      "candidatesFound": 8,
+      "detailsFetched": 3
+    }
+  },
+  {
+    "companyId": "cadence-design-systems-openeye-careers",
+    "name": "Cadence Design Systems (OpenEye_Careers)",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "cadence",
+      "wd": "wd1",
+      "site": "OpenEye_Careers",
+      "discovered": true,
+      "latestPostingSec": 1796657826.322
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {
+      "listCoverageComplete": true,
+      "detailCoverageComplete": true,
+      "candidatesFound": 0,
       "detailsFetched": 0
     }
   },
@@ -3377,6 +3405,56 @@
       "site": "CDPQ",
       "discovered": true,
       "latestPostingSec": 1795046400
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 1,
+      "detailsFetched": 1
+    }
+  },
+  {
+    "companyId": "chep",
+    "name": "CHEP",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "brambles",
+      "wd": "wd5",
+      "site": "Brambles_Careers",
+      "discovered": true,
+      "latestPostingSec": 1796657824.697
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 1,
+      "detailsFetched": 1
+    }
+  },
+  {
+    "companyId": "cincinnati-children-s-hospital-and-medical-center",
+    "name": "Cincinnati Children’s Hospital and Medical Center",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "cincinnatichildrens",
+      "wd": "wd5",
+      "site": "careersatcincinnatichildrens",
+      "discovered": true,
+      "latestPostingSec": 1796657824.698
     },
     "careersUrl": null,
     "programName": null,
@@ -3414,6 +3492,133 @@
     }
   },
   {
+    "companyId": "costar-group",
+    "name": "CoStar Group",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "costar",
+      "wd": "wd1",
+      "site": "CoStarCareers",
+      "discovered": true,
+      "latestPostingSec": 1796342400
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 4,
+      "detailsFetched": 4
+    }
+  },
+  {
+    "companyId": "deckers-brands",
+    "name": "Deckers Brands",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "deckers",
+      "wd": "wd5",
+      "site": "deckers",
+      "discovered": true,
+      "nj": true,
+      "latestPostingSec": 1796657824.697
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 3,
+      "detailsFetched": 3
+    }
+  },
+  {
+    "companyId": "excellus-bcbs",
+    "name": "Excellus BCBS",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "lthc",
+      "wd": "wd1",
+      "site": "ExcellusBCBSCareers",
+      "discovered": true,
+      "latestPostingSec": 1796657824.698
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 7,
+      "detailsFetched": 4
+    }
+  },
+  {
+    "companyId": "fort-bend-county",
+    "name": "Fort Bend County",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "fortbendcountytx",
+      "wd": "wd5",
+      "site": "externalcareers",
+      "discovered": true,
+      "latestPostingSec": 1794528000
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 6,
+      "detailsFetched": 1
+    }
+  },
+  {
+    "companyId": "ge-healthcare",
+    "name": "GE Healthcare",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "gehc",
+      "wd": "wd5",
+      "site": "GEHC_ExternalSite",
+      "discovered": true,
+      "nj": true,
+      "latestPostingSec": 1793750400
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 5,
+      "detailsFetched": 4
+    }
+  },
+  {
     "companyId": "graco",
     "name": "Graco",
     "industry": "Discovered",
@@ -3439,6 +3644,81 @@
     }
   },
   {
+    "companyId": "hcsc",
+    "name": "HCSC",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "hcsc",
+      "wd": "wd1",
+      "site": "HCSC_External",
+      "discovered": true,
+      "latestPostingSec": 1796657826.442
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 1,
+      "detailsFetched": 1
+    }
+  },
+  {
+    "companyId": "hitachi",
+    "name": "Hitachi",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "hitachi",
+      "wd": "wd1",
+      "site": "hitachi",
+      "discovered": true,
+      "latestPostingSec": 1796657826.442
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 20,
+      "detailsFetched": 17
+    }
+  },
+  {
+    "companyId": "humana",
+    "name": "Humana",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "humana",
+      "wd": "wd5",
+      "site": "humana_external_career_site",
+      "discovered": true,
+      "latestPostingSec": 1796657824.697
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 9,
+      "detailsFetched": 7
+    }
+  },
+  {
     "companyId": "intuitive-research-and-technology-corporation",
     "name": "Intuitive Research and Technology Corporation",
     "industry": "Discovered",
@@ -3460,7 +3740,7 @@
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
       "candidatesFound": 4,
-      "detailsFetched": 0
+      "detailsFetched": 4
     }
   },
   {
@@ -3485,7 +3765,32 @@
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
       "candidatesFound": 8,
-      "detailsFetched": 8
+      "detailsFetched": 6
+    }
+  },
+  {
+    "companyId": "louisiana-blue",
+    "name": "Louisiana Blue",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "bcbsla",
+      "wd": "wd1",
+      "site": "Generation_Blue",
+      "discovered": true,
+      "latestPostingSec": 1796266519.942
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {
+      "listCoverageComplete": true,
+      "detailCoverageComplete": true,
+      "candidatesFound": 0,
+      "detailsFetched": 0
     }
   },
   {
@@ -3511,6 +3816,232 @@
       "detailCoverageComplete": true,
       "candidatesFound": 2,
       "detailsFetched": 2
+    }
+  },
+  {
+    "companyId": "mfs",
+    "name": "MFS",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "mfs",
+      "wd": "wd1",
+      "site": "MFS-Careers",
+      "discovered": true,
+      "latestPostingSec": 1796342400
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 1,
+      "detailsFetched": 1
+    }
+  },
+  {
+    "companyId": "mobility-global",
+    "name": "Mobility Global",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "mobility",
+      "wd": "wd503",
+      "site": "Mobility",
+      "discovered": true,
+      "latestPostingSec": 1794268800
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 3,
+      "detailsFetched": 3
+    }
+  },
+  {
+    "companyId": "movado-group",
+    "name": "Movado Group",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "movadogroup",
+      "wd": "wd1",
+      "site": "careers",
+      "discovered": true,
+      "nj": true,
+      "latestPostingSec": 1776723598
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 1,
+      "detailsFetched": 1
+    }
+  },
+  {
+    "companyId": "nasa-jet-propulsion-laboratory",
+    "name": "NASA Jet Propulsion Laboratory",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "citjpl",
+      "wd": "wd5",
+      "site": "Jobs",
+      "discovered": true,
+      "latestPostingSec": 1795132800
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 2,
+      "detailsFetched": 0
+    }
+  },
+  {
+    "companyId": "oshkosh",
+    "name": "Oshkosh",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "oshkoshcorporation",
+      "wd": "wd5",
+      "site": "Oshkosh",
+      "discovered": true,
+      "latestPostingSec": 1796657826.442
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 1,
+      "detailsFetched": 1
+    }
+  },
+  {
+    "companyId": "pennsylvania-state-university",
+    "name": "Pennsylvania State University",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "psu",
+      "wd": "wd1",
+      "site": "PSU_Staff",
+      "discovered": true,
+      "latestPostingSec": 1796494133.778
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 3,
+      "detailsFetched": 3
+    }
+  },
+  {
+    "companyId": "rady-children-s-health",
+    "name": "Rady Children's Health",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "rch",
+      "wd": "wd108",
+      "site": "Careers",
+      "discovered": true,
+      "latestPostingSec": 1796169600
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 0,
+      "detailsFetched": 0
+    }
+  },
+  {
+    "companyId": "reliaquest",
+    "name": "ReliaQuest",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "reliaquest",
+      "wd": "wd5",
+      "site": "ReliaQuest_Careers",
+      "discovered": true,
+      "latestPostingSec": 1796657824.698
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 5,
+      "detailsFetched": 5
+    }
+  },
+  {
+    "companyId": "s-t-bank",
+    "name": "S&T Bank",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "stbancorp",
+      "wd": "wd5",
+      "site": "ST_Bank_Careers",
+      "discovered": true,
+      "latestPostingSec": 1795996800
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 1,
+      "detailsFetched": 1
     }
   },
   {
@@ -3632,10 +4163,12 @@
     "industry": "HR Tech",
     "status": "connected",
     "isTopCompany": false,
-    "discovered": false,
+    "discovered": true,
     "source": {
       "adapter": "ashby",
-      "token": "deel"
+      "token": "algo1",
+      "discovered": true,
+      "latestPostingSec": 1795737600
     },
     "careersUrl": null,
     "programName": null,
@@ -7089,33 +7622,7 @@
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
       "candidatesFound": 2,
-      "detailsFetched": 2
-    }
-  },
-  {
-    "companyId": "allegion-earlytalent-careers",
-    "name": "Allegion (earlytalent_careers)",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "allegion",
-      "wd": "wd5",
-      "site": "earlytalent_careers",
-      "discovered": true,
-      "nj": true,
-      "latestPostingSec": 1796657826.322
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 3,
-      "detailsFetched": 0
+      "detailsFetched": 1
     }
   },
   {
@@ -7170,31 +7677,6 @@
     }
   },
   {
-    "companyId": "ares-management",
-    "name": "Ares Management",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "aresmgmt",
-      "wd": "wd1",
-      "site": "External",
-      "discovered": true,
-      "latestPostingSec": 1796657824.77
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 3,
-      "detailsFetched": 0
-    }
-  },
-  {
     "companyId": "blackrock",
     "name": "BlackRock",
     "industry": "Discovered",
@@ -7216,32 +7698,7 @@
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
       "candidatesFound": 12,
-      "detailsFetched": 10
-    }
-  },
-  {
-    "companyId": "brown-brown-insurance",
-    "name": "Brown & Brown Insurance",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "bbinsurance",
-      "wd": "wd1",
-      "site": "careers",
-      "discovered": true,
-      "latestPostingSec": 1796657824.698
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 7,
-      "detailsFetched": 4
+      "detailsFetched": 9
     }
   },
   {
@@ -7266,7 +7723,32 @@
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
       "candidatesFound": 4,
-      "detailsFetched": 4
+      "detailsFetched": 3
+    }
+  },
+  {
+    "companyId": "chewy",
+    "name": "Chewy",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "chewy",
+      "wd": "wd5",
+      "site": "external",
+      "discovered": true,
+      "latestPostingSec": 1796657824.697
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 3,
+      "detailsFetched": 3
     }
   },
   {
@@ -7371,31 +7853,6 @@
     }
   },
   {
-    "companyId": "drivetime",
-    "name": "DriveTime",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "drivetime",
-      "wd": "wd1",
-      "site": "DriveTime",
-      "discovered": true,
-      "latestPostingSec": 1795996800
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 2,
-      "detailsFetched": 2
-    }
-  },
-  {
     "companyId": "easterseals-southern-california",
     "name": "Easterseals Southern California",
     "industry": "Discovered",
@@ -7467,7 +7924,7 @@
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
       "candidatesFound": 4,
-      "detailsFetched": 4
+      "detailsFetched": 3
     }
   },
   {
@@ -7492,7 +7949,7 @@
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
       "candidatesFound": 3,
-      "detailsFetched": 3
+      "detailsFetched": 2
     }
   },
   {
@@ -7517,7 +7974,7 @@
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
       "candidatesFound": 4,
-      "detailsFetched": 4
+      "detailsFetched": 2
     }
   },
   {
@@ -7542,32 +7999,7 @@
       "listCoverageComplete": true,
       "detailCoverageComplete": true,
       "candidatesFound": 2,
-      "detailsFetched": 2
-    }
-  },
-  {
-    "companyId": "hospital-for-special-surgery-hss",
-    "name": "Hospital for Special Surgery (HSS)",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "hss",
-      "wd": "wd1",
-      "site": "HSS_Careers",
-      "discovered": true,
-      "latestPostingSec": 1796657824.77
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 4,
-      "detailsFetched": 4
+      "detailsFetched": 0
     }
   },
   {
@@ -7596,32 +8028,6 @@
     }
   },
   {
-    "companyId": "johnson-johnson",
-    "name": "Johnson & Johnson",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "jj",
-      "wd": "wd5",
-      "site": "JJ",
-      "discovered": true,
-      "nj": true,
-      "latestPostingSec": 1796342400
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 2,
-      "detailsFetched": 2
-    }
-  },
-  {
     "companyId": "kbp-brands",
     "name": "KBP Brands",
     "industry": "Discovered",
@@ -7647,19 +8053,19 @@
     }
   },
   {
-    "companyId": "ksb",
-    "name": "KSB",
+    "companyId": "leonardo",
+    "name": "Leonardo",
     "industry": "Discovered",
     "status": "connected",
     "isTopCompany": false,
     "discovered": true,
     "source": {
       "adapter": "workday",
-      "tenant": "ksb",
+      "tenant": "leonardocompany",
       "wd": "wd3",
-      "site": "KSB_ExternalCareerSite",
+      "site": "LeonardoCareerSite",
       "discovered": true,
-      "latestPostingSec": 1796256000
+      "latestPostingSec": 1795996800
     },
     "careersUrl": null,
     "programName": null,
@@ -7667,33 +8073,8 @@
     "coverageStats": {
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
-      "candidatesFound": 2,
-      "detailsFetched": 2
-    }
-  },
-  {
-    "companyId": "lpl-financial-holdings",
-    "name": "LPL Financial Holdings",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "lplfinancial",
-      "wd": "wd1",
-      "site": "university",
-      "discovered": true,
-      "latestPostingSec": 1796657826.442
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 9,
-      "detailsFetched": 9
+      "candidatesFound": 21,
+      "detailsFetched": 7
     }
   },
   {
@@ -7718,32 +8099,7 @@
       "listCoverageComplete": false,
       "detailCoverageComplete": false,
       "candidatesFound": 49,
-      "detailsFetched": 36
-    }
-  },
-  {
-    "companyId": "markel-group",
-    "name": "Markel Group",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "markelcorp",
-      "wd": "wd5",
-      "site": "GlobalCareers",
-      "discovered": true,
-      "latestPostingSec": 1796494134.011
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 1,
-      "detailsFetched": 1
+      "detailsFetched": 35
     }
   },
   {
@@ -7768,33 +8124,8 @@
     "coverageStats": {
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
-      "candidatesFound": 4,
+      "candidatesFound": 5,
       "detailsFetched": 4
-    }
-  },
-  {
-    "companyId": "michaels-stores",
-    "name": "Michaels Stores",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "michaels",
-      "wd": "wd5",
-      "site": "external",
-      "discovered": true,
-      "latestPostingSec": 1794787200
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 3,
-      "detailsFetched": 3
     }
   },
   {
@@ -7823,94 +8154,20 @@
     }
   },
   {
-    "companyId": "nasdaq",
-    "name": "Nasdaq",
+    "companyId": "msig-usa",
+    "name": "MSIG USA",
     "industry": "Discovered",
     "status": "connected",
     "isTopCompany": false,
     "discovered": true,
     "source": {
       "adapter": "workday",
-      "tenant": "nasdaq",
-      "wd": "wd1",
-      "site": "Global_External_Site",
-      "discovered": true,
-      "latestPostingSec": 1795478400
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 18,
-      "detailsFetched": 15
-    }
-  },
-  {
-    "companyId": "ncr-voyix-ext-non-us",
-    "name": "NCR Voyix (ext_non_us)",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "ncr",
-      "wd": "wd1",
-      "site": "ext_non_us",
-      "discovered": true,
-      "latestPostingSec": 1796657826.322
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 0,
-      "detailsFetched": 0
-    }
-  },
-  {
-    "companyId": "new-york-mets",
-    "name": "New York Mets",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "sterlingmets",
+      "tenant": "msigna",
       "wd": "wd5",
-      "site": "Mets",
+      "site": "gbl",
       "discovered": true,
-      "latestPostingSec": 1796657826.442
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": true,
-    "coverageStats": {
-      "listCoverageComplete": true,
-      "detailCoverageComplete": true,
-      "candidatesFound": 3,
-      "detailsFetched": 3
-    }
-  },
-  {
-    "companyId": "onemain-financial",
-    "name": "OneMain Financial",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "myhrhome",
-      "wd": "wd1",
-      "site": "OneMainCareers",
-      "discovered": true,
-      "latestPostingSec": 1795392000
+      "nj": true,
+      "latestPostingSec": 1781733981
     },
     "careersUrl": null,
     "programName": null,
@@ -7920,56 +8177,6 @@
       "detailCoverageComplete": true,
       "candidatesFound": 1,
       "detailsFetched": 1
-    }
-  },
-  {
-    "companyId": "pennsylvania-state-university-psu-academic",
-    "name": "Pennsylvania State University (PSU_Academic)",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "psu",
-      "wd": "wd1",
-      "site": "PSU_Academic",
-      "discovered": true,
-      "latestPostingSec": 1796494133.778
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 6,
-      "detailsFetched": 5
-    }
-  },
-  {
-    "companyId": "rochester-regional-health",
-    "name": "Rochester Regional Health",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "rrhs",
-      "wd": "wd5",
-      "site": "RRH",
-      "discovered": true,
-      "latestPostingSec": 1795996800
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 0,
-      "detailsFetched": 0
     }
   },
   {
@@ -8019,158 +8226,7 @@
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
       "candidatesFound": 3,
-      "detailsFetched": 3
-    }
-  },
-  {
-    "companyId": "silicon-laboratories",
-    "name": "Silicon Laboratories",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "silabs",
-      "wd": "wd1",
-      "site": "SiliconlabsCareers",
-      "discovered": true,
-      "latestPostingSec": 1796657824.698
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 8,
-      "detailsFetched": 8
-    }
-  },
-  {
-    "companyId": "solventum",
-    "name": "Solventum",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "healthcare",
-      "wd": "wd1",
-      "site": "search",
-      "discovered": true,
-      "latestPostingSec": 1796515200
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 11,
-      "detailsFetched": 10
-    }
-  },
-  {
-    "companyId": "state-of-wisconsin-investment-board",
-    "name": "State of Wisconsin Investment Board",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "swib",
-      "wd": "wd12",
-      "site": "ext",
-      "discovered": true,
-      "latestPostingSec": 1796657826.441
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": true,
-    "coverageStats": {
-      "listCoverageComplete": true,
-      "detailCoverageComplete": true,
-      "candidatesFound": 2,
       "detailsFetched": 2
-    }
-  },
-  {
-    "companyId": "t-mobile",
-    "name": "T-Mobile",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "tmobile",
-      "wd": "wd1",
-      "site": "External",
-      "discovered": true,
-      "nj": true,
-      "latestPostingSec": 1796657826.442
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 14,
-      "detailsFetched": 11
-    }
-  },
-  {
-    "companyId": "the-boeing-company",
-    "name": "The Boeing Company",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "boeing",
-      "wd": "wd1",
-      "site": "external_careers",
-      "discovered": true,
-      "latestPostingSec": 1796657824.697
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 15,
-      "detailsFetched": 8
-    }
-  },
-  {
-    "companyId": "the-north-face",
-    "name": "The North Face",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "vfc",
-      "wd": "wd5",
-      "site": "northface_careers",
-      "discovered": true,
-      "latestPostingSec": 1794960000
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 1,
-      "detailsFetched": 1
     }
   },
   {
@@ -8270,15 +8326,124 @@
     "coverageStats": {}
   },
   {
-    "companyId": "2ndwave",
-    "name": "2ndWave",
+    "companyId": "astera-labs",
+    "name": "Astera Labs",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "greenhouse",
+      "token": "asteralabs",
+      "discovered": true,
+      "latestPostingSec": 1795212404
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {}
+  },
+  {
+    "companyId": "attain-partners",
+    "name": "Attain Partners",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "greenhouse",
+      "token": "attainpartners",
+      "discovered": true,
+      "latestPostingSec": 1796657826.442
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {}
+  },
+  {
+    "companyId": "belvedere-trading",
+    "name": "Belvedere Trading",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "lever",
+      "token": "belvederetrading",
+      "discovered": true,
+      "latestPostingSec": 1796266519.644
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {}
+  },
+  {
+    "companyId": "boston-properties",
+    "name": "Boston Properties",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "oracle",
+      "host": "edxn.fa.us2.oraclecloud.com",
+      "site": "CX_5001",
+      "discovered": true,
+      "latestPostingSec": 1796252653
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {}
+  },
+  {
+    "companyId": "cambridge-mobile-telematics",
+    "name": "Cambridge Mobile Telematics",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "greenhouse",
+      "token": "cmt",
+      "discovered": true,
+      "latestPostingSec": 1796266519.568
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {}
+  },
+  {
+    "companyId": "clockwork-systems",
+    "name": "Clockwork Systems",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "greenhouse",
+      "token": "clockworksystems",
+      "discovered": true,
+      "latestPostingSec": 1796657826.322
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {}
+  },
+  {
+    "companyId": "concourse",
+    "name": "Concourse",
     "industry": "Discovered",
     "status": "connected",
     "isTopCompany": false,
     "discovered": true,
     "source": {
       "adapter": "ashby",
-      "token": "2ndwave",
+      "token": "concourse",
       "discovered": true,
       "latestPostingSec": 1796657824.77
     },
@@ -11727,54 +11892,6 @@
     "coverageStats": {}
   },
   {
-    "companyId": "visa",
-    "name": "Visa",
-    "industry": "Finance",
-    "status": "connected",
-    "isTopCompany": true,
-    "discovered": false,
-    "source": {
-      "adapter": "workday",
-      "tenant": "visa",
-      "wd": "wd5",
-      "site": "Visa"
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": true,
-    "coverageStats": {
-      "listCoverageComplete": true,
-      "detailCoverageComplete": true,
-      "candidatesFound": 13,
-      "detailsFetched": 0
-    }
-  },
-  {
-    "companyId": "atrium-hospitality",
-    "name": "Atrium Hospitality",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "atriumhospitality",
-      "wd": "wd5",
-      "site": "atriumhospitality",
-      "discovered": true,
-      "latestPostingSec": 1794182400
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 0,
-      "detailsFetched": 0
-    }
-  },
-  {
     "companyId": "bloom-nutrition",
     "name": "Bloom Nutrition",
     "industry": "Discovered",
@@ -11797,31 +11914,6 @@
       "detailCoverageComplete": true,
       "candidatesFound": 0,
       "detailsFetched": 0
-    }
-  },
-  {
-    "companyId": "boston-dynamics",
-    "name": "Boston Dynamics",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "bostondynamics",
-      "wd": "wd1",
-      "site": "Boston_Dynamics",
-      "discovered": true,
-      "latestPostingSec": 1796169600
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 6,
-      "detailsFetched": 5
     }
   },
   {
@@ -11850,31 +11942,6 @@
     }
   },
   {
-    "companyId": "carebridge",
-    "name": "CareBridge",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "elevancehealth",
-      "wd": "wd1",
-      "site": "ANT",
-      "discovered": true,
-      "latestPostingSec": 1796342400
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 0,
-      "detailsFetched": 0
-    }
-  },
-  {
     "companyId": "clemson-university",
     "name": "Clemson University",
     "industry": "Discovered",
@@ -11900,19 +11967,19 @@
     }
   },
   {
-    "companyId": "comscore",
-    "name": "Comscore",
+    "companyId": "curtiss-wright-corporation",
+    "name": "Curtiss-Wright Corporation",
     "industry": "Discovered",
     "status": "connected",
     "isTopCompany": false,
     "discovered": true,
     "source": {
       "adapter": "workday",
-      "tenant": "comscore",
-      "wd": "wd5",
-      "site": "External",
+      "tenant": "curtisswright",
+      "wd": "wd1",
+      "site": "cw_external_career_site",
       "discovered": true,
-      "latestPostingSec": 1796657824.698
+      "latestPostingSec": 1796083200
     },
     "careersUrl": null,
     "programName": null,
@@ -11920,8 +11987,8 @@
     "coverageStats": {
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
-      "candidatesFound": 5,
-      "detailsFetched": 3
+      "candidatesFound": 12,
+      "detailsFetched": 5
     }
   },
   {
@@ -11946,7 +12013,7 @@
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
       "candidatesFound": 3,
-      "detailsFetched": 3
+      "detailsFetched": 2
     }
   },
   {
@@ -11975,332 +12042,6 @@
     }
   },
   {
-    "companyId": "frost",
-    "name": "Frost",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "frostbank",
-      "wd": "wd5",
-      "site": "External",
-      "discovered": true,
-      "latestPostingSec": 1796657824.697
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 4,
-      "detailsFetched": 4
-    }
-  },
-  {
-    "companyId": "genuine-parts-company",
-    "name": "Genuine Parts Company",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "genpt",
-      "wd": "wd1",
-      "site": "Careers",
-      "discovered": true,
-      "latestPostingSec": 1796657826.322
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 2,
-      "detailsFetched": 2
-    }
-  },
-  {
-    "companyId": "gordon-food-service",
-    "name": "Gordon Food Service",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "gfs",
-      "wd": "wd5",
-      "site": "usjobs-gen-gfs",
-      "discovered": true,
-      "latestPostingSec": 1795996800
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 6,
-      "detailsFetched": 3
-    }
-  },
-  {
-    "companyId": "greystar-worldwide-international-career-site",
-    "name": "Greystar Worldwide (International_Career_Site)",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "greystar",
-      "wd": "wd1",
-      "site": "International_Career_Site",
-      "discovered": true,
-      "latestPostingSec": 1796657826.442
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 0,
-      "detailsFetched": 0
-    }
-  },
-  {
-    "companyId": "horizon-media",
-    "name": "Horizon media",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "horizonmedia",
-      "wd": "wd1",
-      "site": "CareerOpportunities",
-      "discovered": true,
-      "latestPostingSec": 1796657824.77
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 1,
-      "detailsFetched": 1
-    }
-  },
-  {
-    "companyId": "icf-international",
-    "name": "ICF International",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "icf",
-      "wd": "wd5",
-      "site": "icfexternal_career_site",
-      "discovered": true,
-      "latestPostingSec": 1796657826.442
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 26,
-      "detailsFetched": 22
-    }
-  },
-  {
-    "companyId": "ingredion",
-    "name": "Ingredion",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "ingredion",
-      "wd": "wd1",
-      "site": "IngredionCareers",
-      "discovered": true,
-      "nj": true,
-      "latestPostingSec": 1796657826.442
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 2,
-      "detailsFetched": 2
-    }
-  },
-  {
-    "companyId": "interdigital-interdigital-career",
-    "name": "Interdigital (InterDigital_Career)",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "interdigital",
-      "wd": "wd5",
-      "site": "InterDigital_Career",
-      "discovered": true,
-      "latestPostingSec": 1796657826.441
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": true,
-    "coverageStats": {
-      "listCoverageComplete": true,
-      "detailCoverageComplete": true,
-      "candidatesFound": 5,
-      "detailsFetched": 2
-    }
-  },
-  {
-    "companyId": "lattice-semiconductor",
-    "name": "Lattice Semiconductor",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "latticesemi",
-      "wd": "wd5",
-      "site": "latticesemiconductorscareers",
-      "discovered": true,
-      "latestPostingSec": 1796657824.77
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 8,
-      "detailsFetched": 5
-    }
-  },
-  {
-    "companyId": "manhattan-associates",
-    "name": "Manhattan Associates",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "manh",
-      "wd": "wd5",
-      "site": "campus",
-      "discovered": true,
-      "latestPostingSec": 1796266519.568
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": true,
-    "coverageStats": {
-      "listCoverageComplete": true,
-      "detailCoverageComplete": true,
-      "candidatesFound": 1,
-      "detailsFetched": 1
-    }
-  },
-  {
-    "companyId": "mass-general-brigham",
-    "name": "Mass General Brigham",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "massgeneralbrigham",
-      "wd": "wd1",
-      "site": "mgbexternal",
-      "discovered": true,
-      "latestPostingSec": 1796083200
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 4,
-      "detailsFetched": 0
-    }
-  },
-  {
-    "companyId": "mks-instruments",
-    "name": "MKS Instruments",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "mksinst",
-      "wd": "wd1",
-      "site": "mkscareersamericas",
-      "discovered": true,
-      "latestPostingSec": 1794355200
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 4,
-      "detailsFetched": 4
-    }
-  },
-  {
-    "companyId": "mosaic",
-    "name": "Mosaic",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "mosaic",
-      "wd": "wd5",
-      "site": "mosaic",
-      "discovered": true,
-      "latestPostingSec": 1796657826.442
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 1,
-      "detailsFetched": 1
-    }
-  },
-  {
     "companyId": "nightwing-intelligence-solutions",
     "name": "Nightwing Intelligence Solutions",
     "industry": "Discovered",
@@ -12323,207 +12064,6 @@
       "detailCoverageComplete": true,
       "candidatesFound": 26,
       "detailsFetched": 26
-    }
-  },
-  {
-    "companyId": "orion-steel",
-    "name": "Orion Steel",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "orionsteel",
-      "wd": "wd5",
-      "site": "externalcareers",
-      "discovered": true,
-      "latestPostingSec": 1796657826.442
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 3,
-      "detailsFetched": 1
-    }
-  },
-  {
-    "companyId": "ptc",
-    "name": "PTC",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "ptc",
-      "wd": "wd1",
-      "site": "ptc",
-      "discovered": true,
-      "latestPostingSec": 1796657826.322
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 10,
-      "detailsFetched": 8
-    }
-  },
-  {
-    "companyId": "radiance-technologies",
-    "name": "Radiance Technologies",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "radiancetech",
-      "wd": "wd12",
-      "site": "Radiance_External",
-      "discovered": true,
-      "latestPostingSec": 1796657826.322
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 14,
-      "detailsFetched": 14
-    }
-  },
-  {
-    "companyId": "shi-international",
-    "name": "SHI International",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "shi",
-      "wd": "wd12",
-      "site": "shicareers",
-      "discovered": true,
-      "nj": true,
-      "latestPostingSec": 1796657824.698
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 13,
-      "detailsFetched": 13
-    }
-  },
-  {
-    "companyId": "tapestry",
-    "name": "Tapestry",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "tapestry",
-      "wd": "wd108",
-      "site": "Tapestry_Careers",
-      "discovered": true,
-      "latestPostingSec": 1796657826.442
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 6,
-      "detailsFetched": 6
-    }
-  },
-  {
-    "companyId": "the-aerospace-corporation",
-    "name": "The Aerospace Corporation",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "aero",
-      "wd": "wd5",
-      "site": "external",
-      "discovered": true,
-      "latestPostingSec": 1796657826.441
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 20,
-      "detailsFetched": 7
-    }
-  },
-  {
-    "companyId": "torch-technologies",
-    "name": "Torch Technologies",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "starfish",
-      "wd": "wd501",
-      "site": "Careers",
-      "discovered": true,
-      "latestPostingSec": 1796407653.858
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 20,
-      "detailsFetched": 15
-    }
-  },
-  {
-    "companyId": "treehouse-foods",
-    "name": "TreeHouse Foods",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "treehouse",
-      "wd": "wd1",
-      "site": "TreeHouseCareers",
-      "discovered": true,
-      "latestPostingSec": 1796657824.698
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 2,
-      "detailsFetched": 2
     }
   },
   {
@@ -16004,6 +15544,29 @@
     "coverageStats": {}
   },
   {
+    "companyId": "rtx-raytheon",
+    "name": "RTX (Raytheon)",
+    "industry": "Aerospace/Defense",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": false,
+    "source": {
+      "adapter": "workday",
+      "tenant": "globalhr",
+      "wd": "wd5",
+      "site": "REC_RTX_Ext_Gateway"
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 18,
+      "detailsFetched": 8
+    }
+  },
+  {
     "companyId": "7-eleven",
     "name": "7-Eleven",
     "industry": "Discovered",
@@ -16029,6 +15592,31 @@
     }
   },
   {
+    "companyId": "aerovironment",
+    "name": "AeroVironment",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "avav",
+      "wd": "wd1",
+      "site": "avav",
+      "discovered": true,
+      "latestPostingSec": 1796657826.442
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 29,
+      "detailsFetched": 22
+    }
+  },
+  {
     "companyId": "ameresco",
     "name": "Ameresco",
     "industry": "Discovered",
@@ -16050,7 +15638,82 @@
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
       "candidatesFound": 1,
-      "detailsFetched": 0
+      "detailsFetched": 1
+    }
+  },
+  {
+    "companyId": "arch-capital-group",
+    "name": "Arch Capital Group",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "archgroup",
+      "wd": "wd1",
+      "site": "careers",
+      "discovered": true,
+      "latestPostingSec": 1796494134.011
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 11,
+      "detailsFetched": 5
+    }
+  },
+  {
+    "companyId": "axcelis-technologies",
+    "name": "Axcelis Technologies",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "axcelis",
+      "wd": "wd1",
+      "site": "axcelis",
+      "discovered": true,
+      "latestPostingSec": 1796342400
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 7,
+      "detailsFetched": 4
+    }
+  },
+  {
+    "companyId": "cadence-design-systems",
+    "name": "Cadence Design Systems",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "cadence",
+      "wd": "wd1",
+      "site": "External_Careers",
+      "discovered": true,
+      "latestPostingSec": 1796657826.322
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 14,
+      "detailsFetched": 8
     }
   },
   {
@@ -16075,7 +15738,32 @@
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
       "candidatesFound": 9,
-      "detailsFetched": 2
+      "detailsFetched": 9
+    }
+  },
+  {
+    "companyId": "ciena",
+    "name": "Ciena",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "ciena",
+      "wd": "wd5",
+      "site": "Careers",
+      "discovered": true,
+      "latestPostingSec": 1796657826.322
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 17,
+      "detailsFetched": 12
     }
   },
   {
@@ -16100,7 +15788,33 @@
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
       "candidatesFound": 1,
-      "detailsFetched": 1
+      "detailsFetched": 0
+    }
+  },
+  {
+    "companyId": "corteva-ctp",
+    "name": "Corteva (ctp)",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "corteva",
+      "wd": "wd5",
+      "site": "ctp",
+      "discovered": true,
+      "nj": true,
+      "latestPostingSec": 1790035200
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {
+      "listCoverageComplete": true,
+      "detailCoverageComplete": true,
+      "candidatesFound": 0,
+      "detailsFetched": 0
     }
   },
   {
@@ -16125,7 +15839,32 @@
       "listCoverageComplete": true,
       "detailCoverageComplete": true,
       "candidatesFound": 5,
-      "detailsFetched": 5
+      "detailsFetched": 4
+    }
+  },
+  {
+    "companyId": "genworth-financial",
+    "name": "Genworth Financial",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "gnw",
+      "wd": "wd1",
+      "site": "GNW",
+      "discovered": true,
+      "latestPostingSec": 1796657826.441
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 0,
+      "detailsFetched": 0
     }
   },
   {
@@ -16201,7 +15940,7 @@
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
       "candidatesFound": 10,
-      "detailsFetched": 3
+      "detailsFetched": 4
     }
   },
   {
@@ -16226,7 +15965,7 @@
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
       "candidatesFound": 2,
-      "detailsFetched": 2
+      "detailsFetched": 0
     }
   },
   {
@@ -16276,7 +16015,7 @@
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
       "candidatesFound": 2,
-      "detailsFetched": 1
+      "detailsFetched": 2
     }
   },
   {
@@ -16305,6 +16044,31 @@
     }
   },
   {
+    "companyId": "kohn-pedersen-fox",
+    "name": "Kohn Pedersen Fox",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "kpf",
+      "wd": "wd5",
+      "site": "kpf_careers",
+      "discovered": true,
+      "latestPostingSec": 1796657826.441
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {
+      "listCoverageComplete": true,
+      "detailCoverageComplete": true,
+      "candidatesFound": 1,
+      "detailsFetched": 1
+    }
+  },
+  {
     "companyId": "lennar",
     "name": "Lennar",
     "industry": "Discovered",
@@ -16326,7 +16090,7 @@
       "listCoverageComplete": true,
       "detailCoverageComplete": true,
       "candidatesFound": 7,
-      "detailsFetched": 2
+      "detailsFetched": 4
     }
   },
   {
@@ -16355,19 +16119,20 @@
     }
   },
   {
-    "companyId": "ncr-atleos-ext-non-usalteos",
-    "name": "NCR Atleos (ext_non_usalteos)",
+    "companyId": "motorola",
+    "name": "Motorola",
     "industry": "Discovered",
     "status": "connected",
     "isTopCompany": false,
     "discovered": true,
     "source": {
       "adapter": "workday",
-      "tenant": "ncratleos",
-      "wd": "wd1",
-      "site": "ext_non_usalteos",
+      "tenant": "motorolasolutions",
+      "wd": "wd5",
+      "site": "Careers",
       "discovered": true,
-      "latestPostingSec": 1796657826.442
+      "nj": true,
+      "latestPostingSec": 1796657826.441
     },
     "careersUrl": null,
     "programName": null,
@@ -16375,8 +16140,83 @@
     "coverageStats": {
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
-      "candidatesFound": 6,
-      "detailsFetched": 5
+      "candidatesFound": 31,
+      "detailsFetched": 21
+    }
+  },
+  {
+    "companyId": "nike",
+    "name": "Nike",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "nike",
+      "wd": "wd1",
+      "site": "nke",
+      "discovered": true,
+      "latestPostingSec": 1796657824.697
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 2,
+      "detailsFetched": 1
+    }
+  },
+  {
+    "companyId": "omnicom-group",
+    "name": "Omnicom Group",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "interpublic",
+      "wd": "wd5",
+      "site": "omc",
+      "discovered": true,
+      "latestPostingSec": 1794268800
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 0,
+      "detailsFetched": 0
+    }
+  },
+  {
+    "companyId": "piedmont-airlines",
+    "name": "Piedmont Airlines",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "aaregional",
+      "wd": "wd503",
+      "site": "search",
+      "discovered": true,
+      "latestPostingSec": 1794528000
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 0,
+      "detailsFetched": 0
     }
   },
   {
@@ -19976,6 +19816,56 @@
     "coverageStats": {}
   },
   {
+    "companyId": "american-electric-power",
+    "name": "American Electric Power",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "aep",
+      "wd": "wd1",
+      "site": "AEPCareerSite",
+      "discovered": true,
+      "latestPostingSec": 1795830166
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 4,
+      "detailsFetched": 2
+    }
+  },
+  {
+    "companyId": "auto-owners-insurance",
+    "name": "Auto-Owners Insurance",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "aoins",
+      "wd": "wd5",
+      "site": "AutoOwners",
+      "discovered": true,
+      "latestPostingSec": 1796657826.442
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 13,
+      "detailsFetched": 6
+    }
+  },
+  {
     "companyId": "blackrock-blackrock-early-careers-program",
     "name": "BlackRock (BlackRock_Early_Careers_Program)",
     "industry": "Discovered",
@@ -19997,7 +19887,82 @@
       "listCoverageComplete": true,
       "detailCoverageComplete": true,
       "candidatesFound": 4,
-      "detailsFetched": 2
+      "detailsFetched": 4
+    }
+  },
+  {
+    "companyId": "cencora",
+    "name": "Cencora",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "myhrabc",
+      "wd": "wd5",
+      "site": "Global",
+      "discovered": true,
+      "latestPostingSec": 1796169600
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 0,
+      "detailsFetched": 0
+    }
+  },
+  {
+    "companyId": "chg-healthcare",
+    "name": "CHG Healthcare",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "chghealthcare",
+      "wd": "wd1",
+      "site": "external",
+      "discovered": true,
+      "latestPostingSec": 1796657824.77
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 3,
+      "detailsFetched": 3
+    }
+  },
+  {
+    "companyId": "commerce-bank",
+    "name": "Commerce Bank",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "commercebank",
+      "wd": "wd1",
+      "site": "CommerceJobs",
+      "discovered": true,
+      "latestPostingSec": 1796657826.441
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 3,
+      "detailsFetched": 1
     }
   },
   {
@@ -20026,25 +19991,25 @@
     }
   },
   {
-    "companyId": "costar-group-costar-campus",
-    "name": "CoStar Group (Costar_Campus)",
+    "companyId": "flex",
+    "name": "Flex",
     "industry": "Discovered",
     "status": "connected",
     "isTopCompany": false,
     "discovered": true,
     "source": {
       "adapter": "workday",
-      "tenant": "costar",
+      "tenant": "flextronics",
       "wd": "wd1",
-      "site": "Costar_Campus",
+      "site": "Careers",
       "discovered": true,
-      "latestPostingSec": 1796342400
+      "latestPostingSec": 1796657826.441
     },
     "careersUrl": null,
     "programName": null,
-    "coverageComplete": true,
+    "coverageComplete": false,
     "coverageStats": {
-      "listCoverageComplete": true,
+      "listCoverageComplete": false,
       "detailCoverageComplete": true,
       "candidatesFound": 4,
       "detailsFetched": 4
@@ -20072,7 +20037,33 @@
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
       "candidatesFound": 3,
-      "detailsFetched": 3
+      "detailsFetched": 2
+    }
+  },
+  {
+    "companyId": "gaf",
+    "name": "GAF",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "gafsgi",
+      "wd": "wd5",
+      "site": "GAF_Careers",
+      "discovered": true,
+      "nj": true,
+      "latestPostingSec": 1793664000
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 4,
+      "detailsFetched": 4
     }
   },
   {
@@ -20098,7 +20089,7 @@
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
       "candidatesFound": 2,
-      "detailsFetched": 2
+      "detailsFetched": 0
     }
   },
   {
@@ -20123,31 +20114,31 @@
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
       "candidatesFound": 4,
-      "detailsFetched": 0
+      "detailsFetched": 2
     }
   },
   {
-    "companyId": "johnson-controls",
-    "name": "Johnson Controls",
+    "companyId": "itron",
+    "name": "Itron",
     "industry": "Discovered",
     "status": "connected",
     "isTopCompany": false,
     "discovered": true,
     "source": {
       "adapter": "workday",
-      "tenant": "jci",
+      "tenant": "itron",
       "wd": "wd5",
-      "site": "JCI",
+      "site": "Early_Careers",
       "discovered": true,
-      "latestPostingSec": 1796657826.322
+      "latestPostingSec": 1796657826.442
     },
     "careersUrl": null,
     "programName": null,
-    "coverageComplete": false,
+    "coverageComplete": true,
     "coverageStats": {
-      "listCoverageComplete": false,
+      "listCoverageComplete": true,
       "detailCoverageComplete": true,
-      "candidatesFound": 5,
+      "candidatesFound": 1,
       "detailsFetched": 1
     }
   },
@@ -20171,6 +20162,32 @@
     "coverageComplete": false,
     "coverageStats": {
       "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 0,
+      "detailsFetched": 0
+    }
+  },
+  {
+    "companyId": "kyndryl",
+    "name": "Kyndryl",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "kyndryl",
+      "wd": "wd5",
+      "site": "KyndrylProfessionalCareers",
+      "discovered": true,
+      "nj": true,
+      "latestPostingSec": 1794266845
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {
+      "listCoverageComplete": true,
       "detailCoverageComplete": true,
       "candidatesFound": 0,
       "detailsFetched": 0
@@ -23964,6 +23981,31 @@
     "coverageStats": {}
   },
   {
+    "companyId": "ancestry",
+    "name": "Ancestry",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "ancestry",
+      "wd": "wd501",
+      "site": "Careers",
+      "discovered": true,
+      "latestPostingSec": 1796657826.322
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 3,
+      "detailsFetched": 0
+    }
+  },
+  {
     "companyId": "cengage-group",
     "name": "Cengage Group",
     "industry": "Discovered",
@@ -24066,6 +24108,156 @@
     }
   },
   {
+    "companyId": "federal-home-loan-bank-of-dallas",
+    "name": "Federal Home Loan Bank of Dallas",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "fhlb",
+      "wd": "wd1",
+      "site": "FHLB_Careers",
+      "discovered": true,
+      "latestPostingSec": 1795392000
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {
+      "listCoverageComplete": true,
+      "detailCoverageComplete": true,
+      "candidatesFound": 0,
+      "detailsFetched": 0
+    }
+  },
+  {
+    "companyId": "florida-atlantic-university",
+    "name": "Florida Atlantic University",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "fau",
+      "wd": "wd1",
+      "site": "FAU",
+      "discovered": true,
+      "latestPostingSec": 1796657826.441
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 0,
+      "detailsFetched": 0
+    }
+  },
+  {
+    "companyId": "fox",
+    "name": "FOX",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "fox",
+      "wd": "wd1",
+      "site": "Domestic",
+      "discovered": true,
+      "latestPostingSec": 1796657826.442
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 26,
+      "detailsFetched": 14
+    }
+  },
+  {
+    "companyId": "hntb",
+    "name": "HNTB",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "hntb",
+      "wd": "wd5",
+      "site": "hntb_careers",
+      "discovered": true,
+      "latestPostingSec": 1796657826.322
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 2,
+      "detailsFetched": 2
+    }
+  },
+  {
+    "companyId": "iheartmedia",
+    "name": "iHeartMedia",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "iheartmedia",
+      "wd": "wd5",
+      "site": "External_iHM",
+      "discovered": true,
+      "latestPostingSec": 1796342400
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 9,
+      "detailsFetched": 6
+    }
+  },
+  {
+    "companyId": "itron-itron",
+    "name": "Itron (Itron)",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "itron",
+      "wd": "wd5",
+      "site": "Itron",
+      "discovered": true,
+      "latestPostingSec": 1796657826.442
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 8,
+      "detailsFetched": 3
+    }
+  },
+  {
     "companyId": "marmon",
     "name": "Marmon",
     "industry": "Discovered",
@@ -24092,6 +24284,56 @@
     }
   },
   {
+    "companyId": "newrez",
+    "name": "Newrez",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "newrez",
+      "wd": "wd1",
+      "site": "NRZ",
+      "discovered": true,
+      "latestPostingSec": 1796657826.322
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 2,
+      "detailsFetched": 2
+    }
+  },
+  {
+    "companyId": "occidental-petroleum-corporation-oxy",
+    "name": "Occidental Petroleum Corporation (Oxy)",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "oxy",
+      "wd": "wd5",
+      "site": "universityrelations",
+      "discovered": true,
+      "latestPostingSec": 1796657824.697
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {
+      "listCoverageComplete": true,
+      "detailCoverageComplete": true,
+      "candidatesFound": 2,
+      "detailsFetched": 2
+    }
+  },
+  {
     "companyId": "piper-sandler",
     "name": "Piper Sandler",
     "industry": "Discovered",
@@ -24114,6 +24356,206 @@
       "detailCoverageComplete": true,
       "candidatesFound": 4,
       "detailsFetched": 4
+    }
+  },
+  {
+    "companyId": "rand-corporation",
+    "name": "RAND Corporation",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "rand",
+      "wd": "wd5",
+      "site": "external_career_site",
+      "discovered": true,
+      "latestPostingSec": 1796657824.697
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {
+      "listCoverageComplete": true,
+      "detailCoverageComplete": true,
+      "candidatesFound": 4,
+      "detailsFetched": 3
+    }
+  },
+  {
+    "companyId": "rocket-mortgage",
+    "name": "Rocket Mortgage",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "quickenloans",
+      "wd": "wd5",
+      "site": "rocket_careers",
+      "discovered": true,
+      "latestPostingSec": 1796657824.698
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 4,
+      "detailsFetched": 4
+    }
+  },
+  {
+    "companyId": "semtech-semtechjobs",
+    "name": "Semtech (SemtechJobs)",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "semtech",
+      "wd": "wd1",
+      "site": "SemtechJobs",
+      "discovered": true,
+      "latestPostingSec": 1796601600
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {
+      "listCoverageComplete": true,
+      "detailCoverageComplete": true,
+      "candidatesFound": 1,
+      "detailsFetched": 1
+    }
+  },
+  {
+    "companyId": "simmons-bank",
+    "name": "Simmons Bank",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "simmonsbank",
+      "wd": "wd5",
+      "site": "simmonscareers",
+      "discovered": true,
+      "latestPostingSec": 1796657824.77
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 2,
+      "detailsFetched": 2
+    }
+  },
+  {
+    "companyId": "smithfield-foods",
+    "name": "Smithfield Foods",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "smithfieldfoods",
+      "wd": "wd1",
+      "site": "Careers",
+      "discovered": true,
+      "latestPostingSec": 1796657824.77
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 3,
+      "detailsFetched": 3
+    }
+  },
+  {
+    "companyId": "t-d-williamson",
+    "name": "T.D. Williamson",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "tdwilliamson",
+      "wd": "wd1",
+      "site": "TDWCareers",
+      "discovered": true,
+      "latestPostingSec": 1794873600
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 0,
+      "detailsFetched": 0
+    }
+  },
+  {
+    "companyId": "the-boeing-company-intern",
+    "name": "The Boeing Company (INTERN)",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "boeing",
+      "wd": "wd1",
+      "site": "INTERN",
+      "discovered": true,
+      "latestPostingSec": 1796657824.697
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {
+      "listCoverageComplete": true,
+      "detailCoverageComplete": true,
+      "candidatesFound": 1,
+      "detailsFetched": 0
+    }
+  },
+  {
+    "companyId": "tjx-tjx-private-postings",
+    "name": "TJX (tjx_private_postings)",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "tjx",
+      "wd": "wd1",
+      "site": "tjx_private_postings",
+      "discovered": true,
+      "latestPostingSec": 1796657824.698
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 3,
+      "detailsFetched": 3
     }
   },
   {
@@ -27817,7 +28259,7 @@
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
       "candidatesFound": 14,
-      "detailsFetched": 12
+      "detailsFetched": 10
     }
   },
   {
@@ -27846,6 +28288,31 @@
     }
   },
   {
+    "companyId": "constellation-brands",
+    "name": "Constellation Brands",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "cbrands",
+      "wd": "wd5",
+      "site": "CBI_External_Careers",
+      "discovered": true,
+      "latestPostingSec": 1796657826.442
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 5,
+      "detailsFetched": 5
+    }
+  },
+  {
     "companyId": "crown-holdings",
     "name": "Crown Holdings",
     "industry": "Discovered",
@@ -27871,31 +28338,6 @@
     }
   },
   {
-    "companyId": "daimler-truck-dtna-external",
-    "name": "Daimler Truck (dtna_external)",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "dtna",
-      "wd": "wd5",
-      "site": "dtna_external",
-      "discovered": true,
-      "latestPostingSec": 1794528000
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 1,
-      "detailsFetched": 1
-    }
-  },
-  {
     "companyId": "ds-smith",
     "name": "DS Smith",
     "industry": "Discovered",
@@ -27917,7 +28359,7 @@
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
       "candidatesFound": 2,
-      "detailsFetched": 2
+      "detailsFetched": 1
     }
   },
   {
@@ -27946,6 +28388,56 @@
     }
   },
   {
+    "companyId": "jonas-software",
+    "name": "Jonas Software",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "talentmanagementsolution",
+      "wd": "wd3",
+      "site": "JonasSoftwareCanada",
+      "discovered": true,
+      "latestPostingSec": 1795996800
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 3,
+      "detailsFetched": 2
+    }
+  },
+  {
+    "companyId": "kensho",
+    "name": "Kensho",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "spgi",
+      "wd": "wd5",
+      "site": "kensho_careers",
+      "discovered": true,
+      "latestPostingSec": 1796657824.77
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {
+      "listCoverageComplete": true,
+      "detailCoverageComplete": true,
+      "candidatesFound": 3,
+      "detailsFetched": 3
+    }
+  },
+  {
     "companyId": "litera",
     "name": "Litera",
     "industry": "Discovered",
@@ -27966,8 +28458,8 @@
     "coverageStats": {
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
-      "candidatesFound": 4,
-      "detailsFetched": 4
+      "candidatesFound": 5,
+      "detailsFetched": 5
     }
   },
   {
@@ -28020,31 +28512,6 @@
       "detailCoverageComplete": true,
       "candidatesFound": 2,
       "detailsFetched": 2
-    }
-  },
-  {
-    "companyId": "rockwell-automation",
-    "name": "Rockwell Automation",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "rockwellautomation",
-      "wd": "wd1",
-      "site": "External_Rockwell_Automation",
-      "discovered": true,
-      "latestPostingSec": 1796657826.322
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 27,
-      "detailsFetched": 12
     }
   },
   {
@@ -31547,19 +32014,44 @@
     "coverageStats": {}
   },
   {
-    "companyId": "abbott",
-    "name": "Abbott",
+    "companyId": "american-family-insurance-group",
+    "name": "American Family Insurance Group",
     "industry": "Discovered",
     "status": "connected",
     "isTopCompany": false,
     "discovered": true,
     "source": {
       "adapter": "workday",
-      "tenant": "abbott",
-      "wd": "wd5",
-      "site": "abbottcareers",
+      "tenant": "amfam",
+      "wd": "wd1",
+      "site": "AmFamGroupInternCareers",
       "discovered": true,
-      "latestPostingSec": 1796657826.442
+      "latestPostingSec": 1796494133.777
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {
+      "listCoverageComplete": true,
+      "detailCoverageComplete": true,
+      "candidatesFound": 1,
+      "detailsFetched": 0
+    }
+  },
+  {
+    "companyId": "badger-meter",
+    "name": "Badger Meter",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "badgermeter",
+      "wd": "wd5",
+      "site": "US_CareerSite",
+      "discovered": true,
+      "latestPostingSec": 1796657826.322
     },
     "careersUrl": null,
     "programName": null,
@@ -31567,23 +32059,150 @@
     "coverageStats": {
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
-      "candidatesFound": 6,
-      "detailsFetched": 0
+      "candidatesFound": 3,
+      "detailsFetched": 3
     }
   },
   {
-    "companyId": "ariensco",
-    "name": "AriensCo",
+    "companyId": "baxter-international",
+    "name": "Baxter International",
     "industry": "Discovered",
     "status": "connected",
     "isTopCompany": false,
     "discovered": true,
     "source": {
       "adapter": "workday",
-      "tenant": "arienscompany",
-      "wd": "wd5",
-      "site": "external",
+      "tenant": "baxter",
+      "wd": "wd1",
+      "site": "baxter",
       "discovered": true,
+      "nj": true,
+      "latestPostingSec": 1796657826.441
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 1,
+      "detailsFetched": 0
+    }
+  },
+  {
+    "companyId": "bread-financial",
+    "name": "Bread Financial",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "alliancedata",
+      "wd": "wd5",
+      "site": "breadfinancial_us",
+      "discovered": true,
+      "latestPostingSec": 1794787200
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {
+      "listCoverageComplete": true,
+      "detailCoverageComplete": true,
+      "candidatesFound": 0,
+      "detailsFetched": 0
+    }
+  },
+  {
+    "companyId": "cadence-design-systems-university-talent",
+    "name": "Cadence Design Systems (University_Talent)",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "cadence",
+      "wd": "wd1",
+      "site": "University_Talent",
+      "discovered": true,
+      "latestPostingSec": 1796657826.322
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {
+      "listCoverageComplete": true,
+      "detailCoverageComplete": true,
+      "candidatesFound": 1,
+      "detailsFetched": 0
+    }
+  },
+  {
+    "companyId": "centerstone",
+    "name": "Centerstone",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "centerstone",
+      "wd": "wd5",
+      "site": "centerstonecareers",
+      "discovered": true,
+      "latestPostingSec": 1796083200
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 0,
+      "detailsFetched": 0
+    }
+  },
+  {
+    "companyId": "cox",
+    "name": "Cox",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "cox",
+      "wd": "wd1",
+      "site": "Cox_External_Career_Site_1",
+      "discovered": true,
+      "latestPostingSec": 1796657824.697
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 0,
+      "detailsFetched": 0
+    }
+  },
+  {
+    "companyId": "eisneramper",
+    "name": "EisnerAmper",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "eisneramper",
+      "wd": "wd1",
+      "site": "EisnerAmperEarlyCareers",
+      "discovered": true,
+      "nj": true,
       "latestPostingSec": 1795132800
     },
     "careersUrl": null,
@@ -31597,19 +32216,343 @@
     }
   },
   {
-    "companyId": "enact-mortgage-insurance",
-    "name": "Enact Mortgage Insurance",
+    "companyId": "expedia-group",
+    "name": "Expedia Group",
     "industry": "Discovered",
     "status": "connected",
     "isTopCompany": false,
     "discovered": true,
     "source": {
       "adapter": "workday",
-      "tenant": "gnw",
-      "wd": "wd1",
-      "site": "enact_mi",
+      "tenant": "expedia",
+      "wd": "wd108",
+      "site": "private",
       "discovered": true,
-      "latestPostingSec": 1796266519.911
+      "latestPostingSec": 1796657826.322
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 12,
+      "detailsFetched": 12
+    }
+  },
+  {
+    "companyId": "fedex-freight",
+    "name": "FedEx Freight",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "freight",
+      "wd": "wd108",
+      "site": "FXF_External_Career_Site",
+      "discovered": true,
+      "latestPostingSec": 1796256000
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 2,
+      "detailsFetched": 2
+    }
+  },
+  {
+    "companyId": "first-financial-bank",
+    "name": "First Financial Bank",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "bankatfirst",
+      "wd": "wd1",
+      "site": "ffb",
+      "discovered": true,
+      "latestPostingSec": 1796342400
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 0,
+      "detailsFetched": 0
+    }
+  },
+  {
+    "companyId": "j-crew-friendsfamilycareers",
+    "name": "J.Crew (FriendsFamilyCareers)",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "jcrew",
+      "wd": "wd1",
+      "site": "FriendsFamilyCareers",
+      "discovered": true,
+      "latestPostingSec": 1794787200
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 0,
+      "detailsFetched": 0
+    }
+  },
+  {
+    "companyId": "merck",
+    "name": "Merck",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "msd",
+      "wd": "wd5",
+      "site": "searchjobs",
+      "discovered": true,
+      "nj": true,
+      "latestPostingSec": 1796657826.441
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 5,
+      "detailsFetched": 5
+    }
+  },
+  {
+    "companyId": "nordson",
+    "name": "Nordson",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "nordsonhcm",
+      "wd": "wd501",
+      "site": "nordsoncareers",
+      "discovered": true,
+      "latestPostingSec": 1796657826.322
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 4,
+      "detailsFetched": 4
+    }
+  },
+  {
+    "companyId": "pacific-life",
+    "name": "Pacific Life",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "pacificlife",
+      "wd": "wd1",
+      "site": "PacificLifeCareers",
+      "discovered": true,
+      "latestPostingSec": 1796657826.442
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 5,
+      "detailsFetched": 5
+    }
+  },
+  {
+    "companyId": "google",
+    "name": "Google",
+    "industry": "Big Tech",
+    "status": "connected",
+    "isTopCompany": true,
+    "discovered": false,
+    "source": {
+      "adapter": "google",
+      "token": "google-careers"
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {}
+  },
+  {
+    "companyId": "jane-street",
+    "name": "Jane Street",
+    "industry": "Quant/Trading",
+    "status": "connected",
+    "isTopCompany": true,
+    "discovered": false,
+    "source": {
+      "adapter": "greenhouse",
+      "token": "janestreet"
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {}
+  },
+  {
+    "companyId": "affirm",
+    "name": "Affirm",
+    "industry": "Fintech",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": false,
+    "source": {
+      "adapter": "greenhouse",
+      "token": "affirm"
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {}
+  },
+  {
+    "companyId": "reddit",
+    "name": "Reddit",
+    "industry": "Consumer Tech",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": false,
+    "source": {
+      "adapter": "greenhouse",
+      "token": "reddit"
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {}
+  },
+  {
+    "companyId": "anthropic",
+    "name": "Anthropic",
+    "industry": "AI/ML",
+    "status": "connected",
+    "isTopCompany": true,
+    "discovered": false,
+    "source": {
+      "adapter": "greenhouse",
+      "token": "anthropic"
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {}
+  },
+  {
+    "companyId": "duolingo",
+    "name": "Duolingo",
+    "industry": "EdTech",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": false,
+    "source": {
+      "adapter": "greenhouse",
+      "token": "duolingo"
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {}
+  },
+  {
+    "companyId": "addepar",
+    "name": "Addepar",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "greenhouse",
+      "token": "addepar1",
+      "discovered": true,
+      "latestPostingSec": 1796657826.442
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {}
+  },
+  {
+    "companyId": "alphasense",
+    "name": "AlphaSense",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "greenhouse",
+      "token": "alphasense",
+      "discovered": true,
+      "latestPostingSec": 1794957886
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {}
+  },
+  {
+    "companyId": "applovin",
+    "name": "AppLovin",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "greenhouse",
+      "token": "applovin",
+      "discovered": true,
+      "latestPostingSec": 1796657824.77
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": true,
+    "coverageStats": {}
+  },
+  {
+    "companyId": "arista-networks",
+    "name": "Arista Networks",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "smartrecruiters",
+      "token": "AristaNetworks",
+      "discovered": true,
+      "latestPostingSec": 1796657826.442
     },
     "careersUrl": null,
     "programName": null,
@@ -35094,19 +36037,20 @@
     "coverageStats": {}
   },
   {
-    "companyId": "avanade",
-    "name": "Avanade",
+    "companyId": "aig-aig",
+    "name": "AIG (aig)",
     "industry": "Discovered",
     "status": "connected",
     "isTopCompany": false,
     "discovered": true,
     "source": {
       "adapter": "workday",
-      "tenant": "accenture",
-      "wd": "wd103",
-      "site": "AvanadeCareers",
+      "tenant": "aig",
+      "wd": "wd1",
+      "site": "aig",
       "discovered": true,
-      "latestPostingSec": 1794528000
+      "nj": true,
+      "latestPostingSec": 1792540800
     },
     "careersUrl": null,
     "programName": null,
@@ -35114,8 +36058,58 @@
     "coverageStats": {
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
-      "candidatesFound": 15,
-      "detailsFetched": 4
+      "candidatesFound": 2,
+      "detailsFetched": 1
+    }
+  },
+  {
+    "companyId": "aspentech",
+    "name": "AspenTech",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "aspentech",
+      "wd": "wd5",
+      "site": "aspentech",
+      "discovered": true,
+      "latestPostingSec": 1796657826.442
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 6,
+      "detailsFetched": 1
+    }
+  },
+  {
+    "companyId": "blackstone-bx-external-site",
+    "name": "Blackstone (bx_external_site)",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "blackstone",
+      "wd": "wd1",
+      "site": "bx_external_site",
+      "discovered": true,
+      "latestPostingSec": 1796657824.77
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 3,
+      "detailsFetched": 0
     }
   },
   {
@@ -35169,6 +36163,31 @@
     }
   },
   {
+    "companyId": "carrier-global",
+    "name": "Carrier Global",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "carrier",
+      "wd": "wd5",
+      "site": "jobs",
+      "discovered": true,
+      "latestPostingSec": 1796494134.011
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 6,
+      "detailsFetched": 4
+    }
+  },
+  {
     "companyId": "centier-bank",
     "name": "Centier Bank",
     "industry": "Discovered",
@@ -35188,31 +36207,6 @@
     "coverageComplete": false,
     "coverageStats": {
       "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 0,
-      "detailsFetched": 0
-    }
-  },
-  {
-    "companyId": "compassion-international-compassioncareersprivatelink",
-    "name": "Compassion International (CompassionCareersPrivateLink)",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "compassion",
-      "wd": "wd5",
-      "site": "CompassionCareersPrivateLink",
-      "discovered": true,
-      "latestPostingSec": 1796657826.322
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": true,
-    "coverageStats": {
-      "listCoverageComplete": true,
       "detailCoverageComplete": true,
       "candidatesFound": 0,
       "detailsFetched": 0
@@ -35257,32 +36251,6 @@
       "site": "Careers",
       "discovered": true,
       "latestPostingSec": 1796657826.441
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 2,
-      "detailsFetched": 2
-    }
-  },
-  {
-    "companyId": "danaher",
-    "name": "Danaher",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "danaher",
-      "wd": "wd1",
-      "site": "DanaherJobs",
-      "discovered": true,
-      "nj": true,
-      "latestPostingSec": 1796657826.442
     },
     "careersUrl": null,
     "programName": null,
@@ -35345,6 +36313,31 @@
     }
   },
   {
+    "companyId": "fermilab",
+    "name": "Fermilab",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "fermilab",
+      "wd": "wd5",
+      "site": "FermilabCareers",
+      "discovered": true,
+      "latestPostingSec": 1795478400
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 2,
+      "detailsFetched": 2
+    }
+  },
+  {
     "companyId": "first-premier-bank",
     "name": "First PREMIER Bank",
     "industry": "Discovered",
@@ -35395,6 +36388,31 @@
     }
   },
   {
+    "companyId": "freddie-mac",
+    "name": "Freddie Mac",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "freddiemac",
+      "wd": "wd5",
+      "site": "External",
+      "discovered": true,
+      "latestPostingSec": 1796657826.442
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 2,
+      "detailsFetched": 2
+    }
+  },
+  {
     "companyId": "globus-medical",
     "name": "Globus Medical",
     "industry": "Discovered",
@@ -35416,31 +36434,6 @@
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
       "candidatesFound": 13,
-      "detailsFetched": 9
-    }
-  },
-  {
-    "companyId": "hewlett-packard-enterprise",
-    "name": "Hewlett Packard Enterprise",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "hpe",
-      "wd": "wd5",
-      "site": "jobsathpe",
-      "discovered": true,
-      "latestPostingSec": 1796657826.442
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 35,
       "detailsFetched": 7
     }
   },
@@ -35492,6 +36485,57 @@
       "detailCoverageComplete": true,
       "candidatesFound": 0,
       "detailsFetched": 0
+    }
+  },
+  {
+    "companyId": "jones-lang-lasalle",
+    "name": "Jones Lang LaSalle",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "jll",
+      "wd": "wd1",
+      "site": "jllcareers",
+      "discovered": true,
+      "nj": true,
+      "latestPostingSec": 1796657826.441
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 1,
+      "detailsFetched": 0
+    }
+  },
+  {
+    "companyId": "magna",
+    "name": "Magna",
+    "industry": "Discovered",
+    "status": "connected",
+    "isTopCompany": false,
+    "discovered": true,
+    "source": {
+      "adapter": "workday",
+      "tenant": "magna",
+      "wd": "wd3",
+      "site": "magna",
+      "discovered": true,
+      "latestPostingSec": 1796657824.77
+    },
+    "careersUrl": null,
+    "programName": null,
+    "coverageComplete": false,
+    "coverageStats": {
+      "listCoverageComplete": false,
+      "detailCoverageComplete": true,
+      "candidatesFound": 18,
+      "detailsFetched": 6
     }
   },
   {
@@ -39125,19 +40169,19 @@
     }
   },
   {
-    "companyId": "dentsu",
-    "name": "Dentsu",
+    "companyId": "first-premier-bank-equest",
+    "name": "First PREMIER Bank (equest)",
     "industry": "Discovered",
     "status": "connected",
     "isTopCompany": false,
     "discovered": true,
     "source": {
       "adapter": "workday",
-      "tenant": "dentsuaegis",
-      "wd": "wd3",
-      "site": "DAN_GLOBAL",
+      "tenant": "firstpremier",
+      "wd": "wd503",
+      "site": "equest",
       "discovered": true,
-      "latestPostingSec": 1796657824.697
+      "latestPostingSec": 1796657826.322
     },
     "careersUrl": null,
     "programName": null,
@@ -39145,8 +40189,8 @@
     "coverageStats": {
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
-      "candidatesFound": 14,
-      "detailsFetched": 13
+      "candidatesFound": 2,
+      "detailsFetched": 2
     }
   },
   {
@@ -42692,70 +43736,20 @@
     }
   },
   {
-    "companyId": "corrohealth",
-    "name": "CorroHealth",
+    "companyId": "church-dwight",
+    "name": "Church & Dwight",
     "industry": "Discovered",
     "status": "connected",
     "isTopCompany": false,
     "discovered": true,
     "source": {
       "adapter": "workday",
-      "tenant": "corrohealth",
+      "tenant": "churchdwight",
       "wd": "wd1",
-      "site": "corro",
-      "discovered": true,
-      "latestPostingSec": 1796657824.77
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 0,
-      "detailsFetched": 0
-    }
-  },
-  {
-    "companyId": "entegris",
-    "name": "Entegris",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "entegris",
-      "wd": "wd1",
-      "site": "entegriscareers",
-      "discovered": true,
-      "latestPostingSec": 1796657826.442
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 5,
-      "detailsFetched": 0
-    }
-  },
-  {
-    "companyId": "everest",
-    "name": "Everest",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "everestre",
-      "wd": "wd5",
-      "site": "careers",
+      "site": "chdcareers",
       "discovered": true,
       "nj": true,
-      "latestPostingSec": 1794528000
+      "latestPostingSec": 1796657826.322
     },
     "careersUrl": null,
     "programName": null,
@@ -42763,8 +43757,8 @@
     "coverageStats": {
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
-      "candidatesFound": 12,
-      "detailsFetched": 8
+      "candidatesFound": 6,
+      "detailsFetched": 6
     }
   },
   {
@@ -42793,19 +43787,19 @@
     }
   },
   {
-    "companyId": "marvell",
-    "name": "Marvell",
+    "companyId": "northmark-strategies",
+    "name": "NorthMark Strategies",
     "industry": "Discovered",
     "status": "connected",
     "isTopCompany": false,
     "discovered": true,
     "source": {
       "adapter": "workday",
-      "tenant": "marvell",
-      "wd": "wd1",
-      "site": "MarvellCareers",
+      "tenant": "northmark",
+      "wd": "wd108",
+      "site": "nms",
       "discovered": true,
-      "latestPostingSec": 1796657826.442
+      "latestPostingSec": 1796266519.644
     },
     "careersUrl": null,
     "programName": null,
@@ -42813,8 +43807,8 @@
     "coverageStats": {
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
-      "candidatesFound": 2,
-      "detailsFetched": 2
+      "candidatesFound": 6,
+      "detailsFetched": 6
     }
   },
   {
@@ -46391,20 +47385,20 @@
     }
   },
   {
-    "companyId": "avis-budget-group",
-    "name": "Avis Budget Group",
+    "companyId": "bloom-energy",
+    "name": "Bloom Energy",
     "industry": "Discovered",
     "status": "connected",
     "isTopCompany": false,
     "discovered": true,
     "source": {
       "adapter": "workday",
-      "tenant": "avisbudget",
+      "tenant": "bloomenergy",
       "wd": "wd1",
-      "site": "abg_careers",
+      "site": "bloomenergycareers",
       "discovered": true,
       "nj": true,
-      "latestPostingSec": 1796657826.441
+      "latestPostingSec": 1796657826.442
     },
     "careersUrl": null,
     "programName": null,
@@ -46412,8 +47406,8 @@
     "coverageStats": {
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
-      "candidatesFound": 1,
-      "detailsFetched": 1
+      "candidatesFound": 11,
+      "detailsFetched": 2
     }
   },
   {
@@ -46438,109 +47432,7 @@
       "listCoverageComplete": false,
       "detailCoverageComplete": true,
       "candidatesFound": 16,
-      "detailsFetched": 16
-    }
-  },
-  {
-    "companyId": "caci",
-    "name": "CACI",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "caci",
-      "wd": "wd1",
-      "site": "external",
-      "discovered": true,
-      "nj": true,
-      "latestPostingSec": 1796657826.442
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 17,
-      "detailsFetched": 3
-    }
-  },
-  {
-    "companyId": "cambridge-associates-cambridge-associates",
-    "name": "Cambridge Associates (Cambridge_Associates)",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "cambridgeassociates",
-      "wd": "wd5",
-      "site": "Cambridge_Associates",
-      "discovered": true,
-      "latestPostingSec": 1796657826.441
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 2,
-      "detailsFetched": 1
-    }
-  },
-  {
-    "companyId": "cibc",
-    "name": "CIBC",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "cibc",
-      "wd": "wd3",
-      "site": "search",
-      "discovered": true,
-      "latestPostingSec": 1796657826.322
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 10,
-      "detailsFetched": 8
-    }
-  },
-  {
-    "companyId": "general-dynamics-information-technology",
-    "name": "General Dynamics Information Technology",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "gdit",
-      "wd": "wd5",
-      "site": "gdit_earlytalent",
-      "discovered": true,
-      "nj": true,
-      "latestPostingSec": 1796657826.442
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": true,
-    "coverageStats": {
-      "listCoverageComplete": true,
-      "detailCoverageComplete": true,
-      "candidatesFound": 6,
-      "detailsFetched": 6
+      "detailsFetched": 15
     }
   },
   {
@@ -46569,31 +47461,6 @@
     }
   },
   {
-    "companyId": "interdigital",
-    "name": "Interdigital",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "interdigital",
-      "wd": "wd5",
-      "site": "InterDigital_Intern",
-      "discovered": true,
-      "latestPostingSec": 1796657826.441
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 5,
-      "detailsFetched": 0
-    }
-  },
-  {
     "companyId": "live-nation-entertainment",
     "name": "Live Nation Entertainment",
     "industry": "Discovered",
@@ -46616,31 +47483,6 @@
       "detailCoverageComplete": true,
       "candidatesFound": 1,
       "detailsFetched": 1
-    }
-  },
-  {
-    "companyId": "oregon-state-university",
-    "name": "Oregon State University",
-    "industry": "Discovered",
-    "status": "connected",
-    "isTopCompany": false,
-    "discovered": true,
-    "source": {
-      "adapter": "workday",
-      "tenant": "oregonstate",
-      "wd": "wd501",
-      "site": "OSU_Careers_Site",
-      "discovered": true,
-      "latestPostingSec": 1796256000
-    },
-    "careersUrl": null,
-    "programName": null,
-    "coverageComplete": false,
-    "coverageStats": {
-      "listCoverageComplete": false,
-      "detailCoverageComplete": true,
-      "candidatesFound": 0,
-      "detailsFetched": 0
     }
   },
   {
@@ -46668,6 +47510,18 @@
     "failureCategory": "not_found"
   },
   {
+    "companyId": "citigroup",
+    "name": "Citigroup",
+    "industry": "Finance",
+    "status": "source_failing",
+    "isTopCompany": true,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:citi -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
     "companyId": "northrop-grumman",
     "name": "Northrop Grumman",
     "industry": "Aerospace/Defense",
@@ -46677,18 +47531,6 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:ngc -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "aaa-club-alliance",
-    "name": "AAA Club Alliance",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:ace -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -46752,51 +47594,15 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "broadridge",
-    "name": "Broadridge",
+    "companyId": "camping-world",
+    "name": "Camping World",
     "industry": "Discovered",
     "status": "source_failing",
     "isTopCompany": false,
     "source": null,
     "careersUrl": null,
     "programName": null,
-    "error": "workday:broadridge -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "cadence-design-systems-openeye-careers",
-    "name": "Cadence Design Systems (OpenEye_Careers)",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:cadence -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "chep",
-    "name": "CHEP",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:brambles -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "cincinnati-children-s-hospital-and-medical-center",
-    "name": "Cincinnati Children’s Hospital and Medical Center",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:cincinnatichildrens -> HTTP 429",
+    "error": "workday:campingworld -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -46809,30 +47615,6 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:cmegroup -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "costar-group",
-    "name": "CoStar Group",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:costar -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "deckers-brands",
-    "name": "Deckers Brands",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:deckers -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -46857,78 +47639,6 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:epicorsoftware -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "excellus-bcbs",
-    "name": "Excellus BCBS",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:lthc -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "fort-bend-county",
-    "name": "Fort Bend County",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:fortbendcountytx -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "ge-healthcare",
-    "name": "GE Healthcare",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:gehc -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "hcsc",
-    "name": "HCSC",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:hcsc -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "hitachi",
-    "name": "Hitachi",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:hitachi -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "humana",
-    "name": "Humana",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:humana -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -46980,18 +47690,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "louisiana-blue",
-    "name": "Louisiana Blue",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:bcbsla -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "m-t-bank",
     "name": "M&T Bank",
     "industry": "Discovered",
@@ -47013,6 +47711,126 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:manulife -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "ncr-voyix",
+    "name": "NCR Voyix",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:ncr -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "nissan-global",
+    "name": "Nissan Global",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:alliance -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "pierre-fabre",
+    "name": "Pierre Fabre",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:pierrefabre -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "pricewaterhousecoopers-pwc-us-entry-level-careers",
+    "name": "PricewaterhouseCoopers (PwC) (US_Entry_Level_Careers)",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:pwc -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "pwc",
+    "name": "PwC",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:pwc -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "revelyst",
+    "name": "Revelyst",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:revelyst -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "roche",
+    "name": "Roche",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:roche -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "royal-bank-of-canada-rbcglobal1",
+    "name": "Royal Bank of Canada (rbcglobal1)",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:rbc -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "sba-communications-corporation",
+    "name": "SBA Communications Corporation",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:sbasite -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "slr-consulting",
+    "name": "SLR Consulting",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:slrconsulting -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -47040,6 +47858,30 @@
     "failureCategory": "rate_limited"
   },
   {
+    "companyId": "allegion-earlytalent-careers",
+    "name": "Allegion (earlytalent_careers)",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:allegion -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "ares-management",
+    "name": "Ares Management",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:aresmgmt -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
     "companyId": "bracco",
     "name": "Bracco",
     "industry": "Discovered",
@@ -47049,6 +47891,18 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:bracco -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "brown-brown-insurance",
+    "name": "Brown & Brown Insurance",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:bbinsurance -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -47064,18 +47918,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "chewy",
-    "name": "Chewy",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:chewy -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "comcast",
     "name": "Comcast",
     "industry": "Discovered",
@@ -47084,8 +47926,20 @@
     "source": null,
     "careersUrl": null,
     "programName": null,
-    "error": "workday:comcast -> Workday comcast/Comcast_Careers: HTTP 422 {\"errorCode\":\"HTTP_422\",\"errorCaseId\":\"F8AF49MXDME2BE\",\"httpStatus\":422,\"locale\":\"*\",\"message\":\"\",\"messageParams\":{}}",
+    "error": "workday:comcast -> Workday comcast/Comcast_Careers: HTTP 422 {\"errorCode\":\"HTTP_422\",\"errorCaseId\":\"220622MXDNH3E8\",\"httpStatus\":422,\"locale\":\"*\",\"message\":\"\",\"messageParams\":{}}",
     "failureCategory": "unknown"
+  },
+  {
+    "companyId": "drivetime",
+    "name": "DriveTime",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:drivetime -> HTTP 429",
+    "failureCategory": "rate_limited"
   },
   {
     "companyId": "hitachi-careers",
@@ -47096,31 +47950,115 @@
     "source": null,
     "careersUrl": null,
     "programName": null,
-    "error": "workday:gtsgbu -> Workday gtsgbu/Careers: HTTP 403 {\"errorCode\":\"S22\",\"errorCaseId\":\"93E2F7MXDMGCW8\",\"httpStatus\":403,\"locale\":\"*\",\"message\":\"permission denied\",\"messageParams\":{}}",
-    "failureCategory": "unknown"
-  },
-  {
-    "companyId": "leonardo",
-    "name": "Leonardo",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:leonardocompany -> HTTP 429",
+    "error": "workday:gtsgbu -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "msig-usa",
-    "name": "MSIG USA",
+    "companyId": "hospital-for-special-surgery-hss",
+    "name": "Hospital for Special Surgery (HSS)",
     "industry": "Discovered",
     "status": "source_failing",
     "isTopCompany": false,
     "source": null,
     "careersUrl": null,
     "programName": null,
-    "error": "workday:msigna -> HTTP 429",
+    "error": "workday:hss -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "johnson-johnson",
+    "name": "Johnson & Johnson",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:jj -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "ksb",
+    "name": "KSB",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:ksb -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "lpl-financial-holdings",
+    "name": "LPL Financial Holdings",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:lplfinancial -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "markel-group",
+    "name": "Markel Group",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:markelcorp -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "michaels-stores",
+    "name": "Michaels Stores",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:michaels -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "nasdaq",
+    "name": "Nasdaq",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:nasdaq -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "ncr-voyix-ext-non-us",
+    "name": "NCR Voyix (ext_non_us)",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:ncr -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "new-york-mets",
+    "name": "New York Mets",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:sterlingmets -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -47133,6 +48071,30 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:novartis -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "onemain-financial",
+    "name": "OneMain Financial",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:myhrhome -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "pennsylvania-state-university-psu-academic",
+    "name": "Pennsylvania State University (PSU_Academic)",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:psu -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -47160,111 +48122,27 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "td-bank",
-    "name": "TD Bank",
+    "companyId": "rochester-regional-health",
+    "name": "Rochester Regional Health",
     "industry": "Discovered",
     "status": "source_failing",
     "isTopCompany": false,
     "source": null,
     "careersUrl": null,
     "programName": null,
-    "error": "workday:td -> HTTP 429",
+    "error": "workday:rrhs -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "trimble",
-    "name": "Trimble",
+    "companyId": "silicon-laboratories",
+    "name": "Silicon Laboratories",
     "industry": "Discovered",
     "status": "source_failing",
     "isTopCompany": false,
     "source": null,
     "careersUrl": null,
     "programName": null,
-    "error": "workday:trimble -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "unisys",
-    "name": "Unisys",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:unisys -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "university-of-virginia",
-    "name": "University of Virginia",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:uva -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "vantiva",
-    "name": "Vantiva",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:vantiva -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "verily",
-    "name": "Verily",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:verily -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "voya-financial",
-    "name": "Voya Financial",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:godirect -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "zoll-medical-corporation",
-    "name": "ZOLL Medical Corporation",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:zoll -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "aderant",
-    "name": "Aderant",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:aderant -> HTTP 429",
+    "error": "workday:silabs -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -47290,6 +48168,18 @@
     "programName": null,
     "error": "greenhouse:harmonic -> Greenhouse harmonic: HTTP 404",
     "failureCategory": "not_found"
+  },
+  {
+    "companyId": "visa",
+    "name": "Visa",
+    "industry": "Finance",
+    "status": "source_failing",
+    "isTopCompany": true,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:visa -> HTTP 429",
+    "failureCategory": "rate_limited"
   },
   {
     "companyId": "general-motors",
@@ -47328,6 +48218,18 @@
     "failureCategory": "rate_limited"
   },
   {
+    "companyId": "atrium-hospitality",
+    "name": "Atrium Hospitality",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:atriumhospitality -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
     "companyId": "bank-of-montreal",
     "name": "Bank of Montreal",
     "industry": "Discovered",
@@ -47352,6 +48254,18 @@
     "failureCategory": "rate_limited"
   },
   {
+    "companyId": "boston-dynamics",
+    "name": "Boston Dynamics",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:bostondynamics -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
     "companyId": "bristol-myers-squibb",
     "name": "Bristol Myers Squibb",
     "industry": "Discovered",
@@ -47361,6 +48275,18 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:bristolmyerssquibb -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "carebridge",
+    "name": "CareBridge",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:elevancehealth -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -47400,6 +48326,18 @@
     "failureCategory": "rate_limited"
   },
   {
+    "companyId": "comscore",
+    "name": "Comscore",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:comscore -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
     "companyId": "corteva",
     "name": "Corteva",
     "industry": "Discovered",
@@ -47412,18 +48350,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "curtiss-wright-corporation",
-    "name": "Curtiss-Wright Corporation",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:curtisswright -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "fiskars-group",
     "name": "Fiskars Group",
     "industry": "Discovered",
@@ -47433,6 +48359,18 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:fiskars -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "frost",
+    "name": "Frost",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:frostbank -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -47457,6 +48395,90 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:gdit -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "genuine-parts-company",
+    "name": "Genuine Parts Company",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:genpt -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "gordon-food-service",
+    "name": "Gordon Food Service",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:gfs -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "greystar-worldwide-international-career-site",
+    "name": "Greystar Worldwide (International_Career_Site)",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:greystar -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "horizon-media",
+    "name": "Horizon media",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:horizonmedia -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "icf-international",
+    "name": "ICF International",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:icf -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "ingredion",
+    "name": "Ingredion",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:ingredion -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "interdigital-interdigital-career",
+    "name": "Interdigital (InterDigital_Career)",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:interdigital -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -47496,6 +48518,18 @@
     "failureCategory": "rate_limited"
   },
   {
+    "companyId": "lattice-semiconductor",
+    "name": "Lattice Semiconductor",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:latticesemi -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
     "companyId": "loblaw-companies",
     "name": "Loblaw Companies",
     "industry": "Discovered",
@@ -47517,6 +48551,54 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:lyreco -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "manhattan-associates",
+    "name": "Manhattan Associates",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:manh -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "mass-general-brigham",
+    "name": "Mass General Brigham",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:massgeneralbrigham -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "mks-instruments",
+    "name": "MKS Instruments",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:mksinst -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "mosaic",
+    "name": "Mosaic",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:mosaic -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -47556,6 +48638,18 @@
     "failureCategory": "rate_limited"
   },
   {
+    "companyId": "orion-steel",
+    "name": "Orion Steel",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:orionsteel -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
     "companyId": "pricewaterhousecoopers-pwc-crm-experienced-careers-site",
     "name": "PricewaterhouseCoopers (PwC) (crm_experienced_careers_site)",
     "industry": "Discovered",
@@ -47568,51 +48662,15 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "royal-bank-of-canada",
-    "name": "Royal Bank of Canada",
+    "companyId": "ptc",
+    "name": "PTC",
     "industry": "Discovered",
     "status": "source_failing",
     "isTopCompany": false,
     "source": null,
     "careersUrl": null,
     "programName": null,
-    "error": "workday:rbc -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "sun-life-campus",
-    "name": "Sun Life (Campus)",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:sunlife -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "the-home-depot-careerdepotcanada",
-    "name": "The Home Depot (CareerDepotCanada)",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:homedepot -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "thrivent",
-    "name": "Thrivent",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:thrivent -> HTTP 429",
+    "error": "workday:ptc -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -47640,30 +48698,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "rtx-raytheon",
-    "name": "RTX (Raytheon)",
-    "industry": "Aerospace/Defense",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:globalhr -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "aerovironment",
-    "name": "AeroVironment",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:avav -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "analog-devices",
     "name": "Analog Devices",
     "industry": "Discovered",
@@ -47673,30 +48707,6 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:analogdevices -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "arch-capital-group",
-    "name": "Arch Capital Group",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:archgroup -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "axcelis-technologies",
-    "name": "Axcelis Technologies",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:axcelis -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -47748,18 +48758,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "cadence-design-systems",
-    "name": "Cadence Design Systems",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:cadence -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "caresource",
     "name": "CareSource",
     "industry": "Discovered",
@@ -47781,30 +48779,6 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:lthc -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "ciena",
-    "name": "Ciena",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:ciena -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "corteva-ctp",
-    "name": "Corteva (ctp)",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:corteva -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -47868,18 +48842,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "genworth-financial",
-    "name": "Genworth Financial",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:gnw -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "hastings-direct",
     "name": "Hastings Direct",
     "industry": "Discovered",
@@ -47916,18 +48878,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "kohn-pedersen-fox",
-    "name": "Kohn Pedersen Fox",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:kpf -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "m-g",
     "name": "M&G",
     "industry": "Discovered",
@@ -47952,39 +48902,15 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "motorola",
-    "name": "Motorola",
+    "companyId": "ncr-atleos-ext-non-usalteos",
+    "name": "NCR Atleos (ext_non_usalteos)",
     "industry": "Discovered",
     "status": "source_failing",
     "isTopCompany": false,
     "source": null,
     "careersUrl": null,
     "programName": null,
-    "error": "workday:motorolasolutions -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "nike",
-    "name": "Nike",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:nike -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "omnicom-group",
-    "name": "Omnicom Group",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:interpublic -> HTTP 429",
+    "error": "workday:ncratleos -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -48000,18 +48926,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "piedmont-airlines",
-    "name": "Piedmont Airlines",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:aaregional -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "pricewaterhousecoopers-pwc-global-experienced-careers",
     "name": "PricewaterhouseCoopers (PwC) (Global_Experienced_Careers)",
     "industry": "Discovered",
@@ -48021,6 +48935,42 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:pwc -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "red-hat",
+    "name": "Red Hat",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:redhat -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "revantage-corporate-services",
+    "name": "Revantage Corporate Services",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:revantage -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "royal-bank-of-canada-rbcearlytalent1",
+    "name": "Royal Bank of Canada (RBCEARLYTALENT1)",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:rbc -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -48072,18 +49022,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "american-electric-power",
-    "name": "American Electric Power",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:aep -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "apache-industrial",
     "name": "Apache Industrial",
     "industry": "Discovered",
@@ -48093,18 +49031,6 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:apacheip -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "auto-owners-insurance",
-    "name": "Auto-Owners Insurance",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:aoins -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -48180,39 +49106,15 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "cencora",
-    "name": "Cencora",
+    "companyId": "costar-group-costar-campus",
+    "name": "CoStar Group (Costar_Campus)",
     "industry": "Discovered",
     "status": "source_failing",
     "isTopCompany": false,
     "source": null,
     "careersUrl": null,
     "programName": null,
-    "error": "workday:myhrabc -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "chg-healthcare",
-    "name": "CHG Healthcare",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:chghealthcare -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "commerce-bank",
-    "name": "Commerce Bank",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:commercebank -> HTTP 429",
+    "error": "workday:costar -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -48264,30 +49166,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "flex",
-    "name": "Flex",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:flextronics -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "gaf",
-    "name": "GAF",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:gafsgi -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "ge-vernova-only-confidential-executive-recruiting",
     "name": "GE Vernova (only_confidential_executive_recruiting)",
     "industry": "Discovered",
@@ -48320,8 +49198,8 @@
     "source": null,
     "careersUrl": null,
     "programName": null,
-    "error": "workday:gcu -> HTTP 500",
-    "failureCategory": "temporarily_unavailable"
+    "error": "workday:gcu -> HTTP 429",
+    "failureCategory": "rate_limited"
   },
   {
     "companyId": "hottinger-br-el-kjaer-hbk",
@@ -48336,27 +49214,15 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "itron",
-    "name": "Itron",
+    "companyId": "johnson-controls",
+    "name": "Johnson Controls",
     "industry": "Discovered",
     "status": "source_failing",
     "isTopCompany": false,
     "source": null,
     "careersUrl": null,
     "programName": null,
-    "error": "workday:itron -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "kyndryl",
-    "name": "Kyndryl",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:kyndryl -> HTTP 429",
+    "error": "workday:jci -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -48516,18 +49382,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "ancestry",
-    "name": "Ancestry",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:ancestry -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "argonne-national-laboratory",
     "name": "Argonne National Laboratory",
     "industry": "Discovered",
@@ -48608,8 +49462,8 @@
     "source": null,
     "careersUrl": null,
     "programName": null,
-    "error": "workday:cmu -> HTTP 429",
-    "failureCategory": "rate_limited"
+    "error": "workday:cmu -> Workday cmu/cmu: HTTP 422 {\"errorCode\":\"HTTP_422\",\"errorCaseId\":\"38D32EMXDNFTPQ\",\"httpStatus\":422,\"locale\":\"*\",\"message\":\"\",\"messageParams\":{}}",
+    "failureCategory": "unknown"
   },
   {
     "companyId": "daimler-truck",
@@ -48633,42 +49487,6 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:erm -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "federal-home-loan-bank-of-dallas",
-    "name": "Federal Home Loan Bank of Dallas",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:fhlb -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "florida-atlantic-university",
-    "name": "Florida Atlantic University",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:fau -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "fox",
-    "name": "FOX",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:fox -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -48708,18 +49526,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "hntb",
-    "name": "HNTB",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:hntb -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "houlihan-lokey",
     "name": "Houlihan Lokey",
     "industry": "Discovered",
@@ -48744,18 +49550,6 @@
     "failureCategory": "temporarily_unavailable"
   },
   {
-    "companyId": "iheartmedia",
-    "name": "iHeartMedia",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:iheartmedia -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "insulet",
     "name": "Insulet",
     "industry": "Discovered",
@@ -48765,18 +49559,6 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:insulet -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "itron-itron",
-    "name": "Itron (Itron)",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:itron -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -48876,42 +49658,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "newrez",
-    "name": "Newrez",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:newrez -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "occidental-petroleum-corporation-oxy",
-    "name": "Occidental Petroleum Corporation (Oxy)",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:oxy -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "rand-corporation",
-    "name": "RAND Corporation",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:rand -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "renishaw",
     "name": "Renishaw",
     "industry": "Discovered",
@@ -48924,18 +49670,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "rocket-mortgage",
-    "name": "Rocket Mortgage",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:quickenloans -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "samsung",
     "name": "Samsung",
     "industry": "Discovered",
@@ -48945,42 +49679,6 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:sec -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "semtech-semtechjobs",
-    "name": "Semtech (SemtechJobs)",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:semtech -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "simmons-bank",
-    "name": "Simmons Bank",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:simmonsbank -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "smithfield-foods",
-    "name": "Smithfield Foods",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:smithfieldfoods -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -49005,6 +49703,42 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:stryker -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "swbc",
+    "name": "SWBC",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:swbc -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "teledyne",
+    "name": "Teledyne",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:flir -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "the-toro-company",
+    "name": "The Toro Company",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:ttc -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -49212,15 +49946,15 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "constellation-brands",
-    "name": "Constellation Brands",
+    "companyId": "daimler-truck-dtna-external",
+    "name": "Daimler Truck (dtna_external)",
     "industry": "Discovered",
     "status": "source_failing",
     "isTopCompany": false,
     "source": null,
     "careersUrl": null,
     "programName": null,
-    "error": "workday:cbrands -> HTTP 429",
+    "error": "workday:dtna -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -49341,30 +50075,6 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:jcrew -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "jonas-software",
-    "name": "Jonas Software",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:talentmanagementsolution -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "kensho",
-    "name": "Kensho",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:spgi -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -49500,27 +50210,15 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "schweitzer-engineering-laboratories",
-    "name": "Schweitzer Engineering Laboratories",
+    "companyId": "rockwell-automation",
+    "name": "Rockwell Automation",
     "industry": "Discovered",
     "status": "source_failing",
     "isTopCompany": false,
     "source": null,
     "careersUrl": null,
     "programName": null,
-    "error": "workday:selinc -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "simons-foundation",
-    "name": "Simons Foundation",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:simonsfoundation -> HTTP 429",
+    "error": "workday:rockwellautomation -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -49596,6 +50294,18 @@
     "failureCategory": "rate_limited"
   },
   {
+    "companyId": "abbott",
+    "name": "Abbott",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:abbott -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
     "companyId": "aig",
     "name": "AIG",
     "industry": "Discovered",
@@ -49608,18 +50318,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "american-family-insurance-group",
-    "name": "American Family Insurance Group",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:amfam -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "applied-materials",
     "name": "Applied Materials",
     "industry": "Discovered",
@@ -49629,6 +50327,18 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:amat -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "ariensco",
+    "name": "AriensCo",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:arienscompany -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -49656,30 +50366,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "badger-meter",
-    "name": "Badger Meter",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:badgermeter -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "baxter-international",
-    "name": "Baxter International",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:baxter -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "blackstone-blackstone-campus-careers",
     "name": "Blackstone (Blackstone_Campus_Careers)",
     "industry": "Discovered",
@@ -49689,30 +50375,6 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:blackstone -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "bread-financial",
-    "name": "Bread Financial",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:alliancedata -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "cadence-design-systems-university-talent",
-    "name": "Cadence Design Systems (University_Talent)",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:cadence -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -49740,18 +50402,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "centerstone",
-    "name": "Centerstone",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:centerstone -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "choice-hotels",
     "name": "Choice Hotels",
     "industry": "Discovered",
@@ -49776,18 +50426,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "cox",
-    "name": "Cox",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:cox -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "dairyland-power-cooperative",
     "name": "Dairyland Power Cooperative",
     "industry": "Discovered",
@@ -49800,27 +50438,51 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "eisneramper",
-    "name": "EisnerAmper",
+    "companyId": "enact-mortgage-insurance",
+    "name": "Enact Mortgage Insurance",
     "industry": "Discovered",
     "status": "source_failing",
     "isTopCompany": false,
     "source": null,
     "careersUrl": null,
     "programName": null,
-    "error": "workday:eisneramper -> HTTP 429",
+    "error": "workday:gnw -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "first-financial-bank",
-    "name": "First Financial Bank",
+    "companyId": "globalfoundries",
+    "name": "GlobalFoundries",
     "industry": "Discovered",
     "status": "source_failing",
     "isTopCompany": false,
     "source": null,
     "careersUrl": null,
     "programName": null,
-    "error": "workday:bankatfirst -> HTTP 429",
+    "error": "workday:globalfoundries -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "hp-inc",
+    "name": "HP Inc.",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:hp -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "integra-lifesciences",
+    "name": "Integra LifeSciences",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:integralife -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -49836,18 +50498,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "j-crew-friendsfamilycareers",
-    "name": "J.Crew (FriendsFamilyCareers)",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:jcrew -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "jonas-software-jonassoftwareusa",
     "name": "Jonas Software (JonasSoftwareUSA)",
     "industry": "Discovered",
@@ -49857,6 +50507,18 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:talentmanagementsolution -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "kla-annarbor",
+    "name": "KLA (annarbor)",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:kla -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -49905,18 +50567,6 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:mbda -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "merck",
-    "name": "Merck",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:msd -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -50016,18 +50666,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "aig-aig",
-    "name": "AIG (aig)",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:aig -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "american-family-insurance-group-careers",
     "name": "American Family Insurance Group (Careers)",
     "industry": "Discovered",
@@ -50052,15 +50690,15 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "aspentech",
-    "name": "AspenTech",
+    "companyId": "avanade",
+    "name": "Avanade",
     "industry": "Discovered",
     "status": "source_failing",
     "isTopCompany": false,
     "source": null,
     "careersUrl": null,
     "programName": null,
-    "error": "workday:aspentech -> HTTP 429",
+    "error": "workday:accenture -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -50073,18 +50711,6 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:bcbst -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "blackstone-bx-external-site",
-    "name": "Blackstone (bx_external_site)",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:blackstone -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -50112,18 +50738,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "carrier-global",
-    "name": "Carrier Global",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:carrier -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "clarios",
     "name": "Clarios",
     "industry": "Discovered",
@@ -50133,6 +50747,18 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:clarios -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "compassion-international-compassioncareersprivatelink",
+    "name": "Compassion International (CompassionCareersPrivateLink)",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:compassion -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -50148,6 +50774,18 @@
     "failureCategory": "rate_limited"
   },
   {
+    "companyId": "danaher",
+    "name": "Danaher",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:danaher -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
     "companyId": "ducharme-mcmillen-associates",
     "name": "DuCharme, McMillen & Associates",
     "industry": "Discovered",
@@ -50160,30 +50798,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "fermilab",
-    "name": "Fermilab",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:fermilab -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "freddie-mac",
-    "name": "Freddie Mac",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:freddiemac -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "great-american-insurance-company",
     "name": "Great American Insurance Company",
     "industry": "Discovered",
@@ -50193,6 +50807,18 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:gaig -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "hewlett-packard-enterprise",
+    "name": "Hewlett Packard Enterprise",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:hpe -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -50232,18 +50858,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "jones-lang-lasalle",
-    "name": "Jones Lang LaSalle",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:jll -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "kla-search",
     "name": "KLA (Search)",
     "industry": "Discovered",
@@ -50280,18 +50894,6 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "magna",
-    "name": "Magna",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:magna -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
     "companyId": "marsh-mclennan",
     "name": "Marsh McLennan",
     "industry": "Discovered",
@@ -50301,42 +50903,6 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:mmc -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "moog",
-    "name": "Moog",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:moog -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "mufg-mufg-earlycareers",
-    "name": "MUFG (mufg-earlycareers)",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:mufgub -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "neogen",
-    "name": "Neogen",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:neogen -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -50496,6 +51062,18 @@
     "failureCategory": "rate_limited"
   },
   {
+    "companyId": "dentsu",
+    "name": "Dentsu",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:dentsuaegis -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
     "companyId": "elanco",
     "name": "Elanco",
     "industry": "Discovered",
@@ -50517,18 +51095,6 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:europeantour -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "first-premier-bank-equest",
-    "name": "First PREMIER Bank (equest)",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:firstpremier -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -50868,6 +51434,42 @@
     "failureCategory": "rate_limited"
   },
   {
+    "companyId": "tokyo-electron",
+    "name": "Tokyo Electron",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:tel -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "transunion",
+    "name": "TransUnion",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:transunion -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "vertex-pharmaceuticals",
+    "name": "Vertex Pharmaceuticals",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:vrtx -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
     "companyId": "hashicorp",
     "name": "HashiCorp",
     "industry": "Enterprise Tech",
@@ -51080,8 +51682,8 @@
     "source": null,
     "careersUrl": null,
     "programName": null,
-    "error": "workday:osv-cci -> Workday osv-cci/CCICareers: HTTP 422 {\"errorCode\":\"HTTP_422\",\"errorCaseId\":\"722DADMXDMIF73\",\"httpStatus\":422,\"locale\":\"*\",\"message\":\"\",\"messageParams\":{}}",
-    "failureCategory": "unknown"
+    "error": "workday:osv-cci -> HTTP 429",
+    "failureCategory": "rate_limited"
   },
   {
     "companyId": "cerence",
@@ -51093,18 +51695,6 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:cerence -> HTTP 429",
-    "failureCategory": "rate_limited"
-  },
-  {
-    "companyId": "church-dwight",
-    "name": "Church & Dwight",
-    "industry": "Discovered",
-    "status": "source_failing",
-    "isTopCompany": false,
-    "source": null,
-    "careersUrl": null,
-    "programName": null,
-    "error": "workday:churchdwight -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -51129,6 +51719,18 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:cgm -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "corrohealth",
+    "name": "CorroHealth",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:corrohealth -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -51177,6 +51779,30 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:elevancehealth -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "entegris",
+    "name": "Entegris",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:entegris -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "everest",
+    "name": "Everest",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:everestre -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -51236,8 +51862,8 @@
     "source": null,
     "careersUrl": null,
     "programName": null,
-    "error": "workday:greenheckgroup -> Workday greenheckgroup/external: HTTP 422 {\"errorCode\":\"HTTP_422\",\"errorCaseId\":\"FF15EAMXDMU9HD\",\"httpStatus\":422,\"locale\":\"*\",\"message\":\"\",\"messageParams\":{}}",
-    "failureCategory": "unknown"
+    "error": "workday:greenheckgroup -> HTTP 429",
+    "failureCategory": "rate_limited"
   },
   {
     "companyId": "harris-computer",
@@ -51336,6 +51962,18 @@
     "failureCategory": "rate_limited"
   },
   {
+    "companyId": "marvell",
+    "name": "Marvell",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:marvell -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
     "companyId": "mckesson-sourcer-on-req",
     "name": "McKesson (sourcer_on_req)",
     "industry": "Discovered",
@@ -51357,6 +51995,42 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:morningstar -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "old-republic-title",
+    "name": "Old Republic Title",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:oldrepublic -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "panduit",
+    "name": "Panduit",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:panduit -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "philips",
+    "name": "Philips",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:philips -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -51408,6 +52082,18 @@
     "failureCategory": "rate_limited"
   },
   {
+    "companyId": "avis-budget-group",
+    "name": "Avis Budget Group",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:avisbudget -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
     "companyId": "becton-dickinson-us-early-talent-site",
     "name": "Becton Dickinson (US_EARLY_TALENT_SITE)",
     "industry": "Discovered",
@@ -51420,15 +52106,27 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "bloom-energy",
-    "name": "Bloom Energy",
+    "companyId": "caci",
+    "name": "CACI",
     "industry": "Discovered",
     "status": "source_failing",
     "isTopCompany": false,
     "source": null,
     "careersUrl": null,
     "programName": null,
-    "error": "workday:bloomenergy -> HTTP 429",
+    "error": "workday:caci -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "cambridge-associates-cambridge-associates",
+    "name": "Cambridge Associates (Cambridge_Associates)",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:cambridgeassociates -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -51465,6 +52163,18 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:chamberlain -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "cibc",
+    "name": "CIBC",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:cibc -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -51588,6 +52298,18 @@
     "failureCategory": "rate_limited"
   },
   {
+    "companyId": "general-dynamics-information-technology",
+    "name": "General Dynamics Information Technology",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:gdit -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
     "companyId": "greystar-worldwide",
     "name": "Greystar Worldwide",
     "industry": "Discovered",
@@ -51609,6 +52331,18 @@
     "careersUrl": null,
     "programName": null,
     "error": "workday:ing -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "interdigital",
+    "name": "Interdigital",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:interdigital -> HTTP 429",
     "failureCategory": "rate_limited"
   },
   {
@@ -51732,13 +52466,61 @@
     "failureCategory": "rate_limited"
   },
   {
-    "companyId": "pwc",
-    "name": "PwC",
-    "industry": "Consulting",
+    "companyId": "oregon-state-university",
+    "name": "Oregon State University",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:oregonstate -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "panera-bread",
+    "name": "Panera Bread",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:panerabread -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "plante-moran",
+    "name": "Plante Moran",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:plantemoran -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "pricewaterhousecoopers-pwc",
+    "name": "PricewaterhouseCoopers (PwC)",
+    "industry": "Discovered",
+    "status": "source_failing",
+    "isTopCompany": false,
+    "source": null,
+    "careersUrl": null,
+    "programName": null,
+    "error": "workday:pwc -> HTTP 429",
+    "failureCategory": "rate_limited"
+  },
+  {
+    "companyId": "t-mobile",
+    "name": "T-Mobile",
+    "industry": "Telecom",
     "status": "manual_verification_needed",
     "isTopCompany": false,
-    "careersUrl": "https://www.pwc.com/us/en/careers.html",
-    "programName": "Technology Associate Program",
+    "careersUrl": "https://www.t-mobile.com/careers",
+    "programName": "Technology Rotational Program",
     "source": null,
     "error": null
   },

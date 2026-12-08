@@ -163,7 +163,8 @@ jobs:
           REPO: ${{ github.repository }}
           RUN_ID: ${{ github.run_id }}
         run: |
-          started=$(gh api "repos/$REPO/actions/runs/$RUN_ID" --jq .run_started_at)
+          # A queued run's run_started_at is when it was queued, so time from its first job instead.
+          started=$(gh api "repos/$REPO/actions/runs/$RUN_ID/jobs?per_page=50" --jq '[.jobs[].started_at | select(. != null)] | min')
           wait=$(( $(date -d "$started" +%s) + 3600 - $(date +%s) ))
           if [ "$wait" -gt 0 ]; then echo "Waiting ${wait}s"; sleep "$wait"; fi
           others=0

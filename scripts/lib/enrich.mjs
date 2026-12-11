@@ -144,7 +144,10 @@ async function resolve(url) {
 const early = (j) => (['explicit_new_grad', 'entry_level', 'rotational_tdp'].includes(j.eligibility) ? 0 : 1)
 const kind = (u) => (SUPPORTED.test(u ?? '') ? 0 : SHORT.test(u ?? '') ? 1 : 2)
 
-export async function enrichPostings(jobs, saved, { limit = 1500, concurrency = 12, misses = {} } = {}) {
+export async function enrichPostings(jobs, saved, { limit = 1500, concurrency = 12, misses = {}, deadlineMs = 11 * 60 * 1000 } = {}) {
+  // Stop starting new links before collect.mjs's 12 minute cap, so the run still reports what it got.
+  const deadline = Date.now() + deadlineMs
+  let skipped = 0
   const cutoff = new Date(Date.now() - 3 * 86400000).toISOString()
   const host = (u) => { try { return new URL(u).hostname.replace(/^[^.]+\.(?=wd\d+\.myworkdayjobs)/, '*.') } catch { return 'bad-url' } }
   const todo = jobs
@@ -158,6 +161,7 @@ export async function enrichPostings(jobs, saved, { limit = 1500, concurrency = 
   const bump = (k) => { stats[k] = (stats[k] ?? 0) + 1 }
   const samples = []
   await mapWithConcurrency(todo, concurrency, async (j) => {
+    if (Date.now() > deadline) { skipped++; return }
     const now = new Date().toISOString()
     try {
       const { url, html } = await resolve(j.applyUrl)
@@ -167,5 +171,5 @@ export async function enrichPostings(jobs, saved, { limit = 1500, concurrency = 
       else { bump(`empty ${host(url)}`); misses[j.id] = now; if (samples.length < 6) samples.push(`empty ${url}`) }
     } catch (e) { bump(`error ${host(j.applyUrl)}`); misses[j.id] = now; if (samples.length < 6) samples.push(`error ${e.message} ${j.applyUrl}`) }
   })
-  return { tried: todo.length, got, stats, samples }
+  return { tried: todo.length - skipped, got, skipped, stats, samples }
 }

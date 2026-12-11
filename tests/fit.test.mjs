@@ -21,9 +21,10 @@ test('a list of alternatives is satisfied by one language he has', () => {
   assert.equal(f.blockers.length, 0)
 })
 
-test('active clearance caps the score', () => {
+test('active clearance is noted but never lowers the score', () => {
   const f = scoreFit({ title: 'Software Engineer', text: pad('Requirements:\nPython, Java\nActive TS/SCI security clearance required') })
-  assert.ok(f.score <= 55)
+  assert.ok(f.blockers.includes('active clearance required'))
+  assert.ok(f.score > 55, `got ${f.score}`)
 })
 
 test('missing preferred skills cost less than missing required ones', () => {

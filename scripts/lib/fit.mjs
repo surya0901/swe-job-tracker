@@ -5,7 +5,8 @@
 //   2. Find the skills each part names, from a dictionary of about 150 terms with synonyms.
 //   3. Credit each skill by how well the profile backs it: 1 for project backed, 0.7 for listed only, 0 for missing.
 //   4. Add role type fit (is this the kind of work he targets) and level fit (new grad or entry level).
-//   5. Cap the score for hard blockers: an active clearance, a required language he does not have, or a degree he does not hold.
+//   5. Cap the score for hard blockers: a required language he does not have, or a degree he does not hold. An active
+//      clearance is only noted, since he can get one.
 // Postings that name almost no skills get a lower confidence and are scored mostly on role type.
 
 import { readFileSync } from 'node:fs'
@@ -126,7 +127,7 @@ export function scoreFit({ title = '', text = '' }) {
   const blockers = []
   const missingHard = missingUnits.filter((g) => g.length === 1 && HARD_LANGS.has(g[0])).map((g) => g[0])
   if (missingHard.length) { score = Math.min(score, 62); blockers.push(`requires ${missingHard.join(', ')}`) }
-  if (/(active|current)\s+(?:ts\/sci|top secret|secret|security)\s+clearance|clearance (?:is )?required|must (?:have|hold|possess) an? (?:active )?(?:ts|secret|security clearance)/i.test(text)) { score = Math.min(score, 55); blockers.push('active clearance required') }
+  if (/(active|current)\s+(?:ts\/sci|top secret|secret|security)\s+clearance|clearance (?:is )?required|must (?:have|hold|possess) an? (?:active )?(?:ts|secret|security clearance)/i.test(text)) { blockers.push('active clearance required') } // His rule (Dec 9): he can get one, so clearance never lowers or drops a role.
   if (/\bph\.?d\.?\b (?:is )?required|must have a ph\.?d|ph\.?d\.? in .{0,40} required/i.test(text)) { score = Math.min(score, 50); blockers.push('PhD required') }
   if (/(us|u\.s\.) citizenship (?:is )?required|must be a (?:us|u\.s\.) citizen/i.test(text)) { /* he is a citizen: fine */ }
 

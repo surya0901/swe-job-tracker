@@ -1,0 +1,43 @@
+name: Backfill posting text
+
+# Fetches posting text for roles that still have none, with a 50 minute budget (the hourly collect run
+# only gets 12 minutes). Writes public/data/postings-extra.json.gz, which collect.mjs folds in.
+on:
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: Minutes to spend fetching
+        default: '50'
+  schedule:
+    - cron: '20 3,9,15,21 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: backfill-postings
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm ci
+      - name: Fetch missing posting text
+        run: node scripts/backfillPostings.mjs "${{ github.event.inputs.minutes || '50' }}" 6000
+      - name: Commit the new text
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add public/data/postings-extra.json.gz
+          git diff --staged --quiet && exit 0
+          git commit -m "chore: backfill posting text"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs origin main && git push && break
+            sleep $((i * 5))
+          done

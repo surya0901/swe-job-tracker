@@ -117,6 +117,11 @@ async function main() {
   // classified on the whole posting (requirements often sit past the first 1,500 characters).
   let savedPostings = {}
   try { savedPostings = JSON.parse(gunzipSync(await readFile(path.join(DATA_DIR, 'postings.json.gz'))).toString('utf8')) } catch { /* first run */ }
+  // Text the backfill workflow fetched (scripts/backfillPostings.mjs) fills in roles that have none yet.
+  try {
+    const extra = JSON.parse(gunzipSync(await readFile(path.join(DATA_DIR, 'postings-extra.json.gz'))).toString('utf8'))
+    for (const [id, t] of Object.entries(extra)) if (typeof t === 'string' && t.length > (savedPostings[id]?.length ?? 0)) savedPostings[id] = t
+  } catch { /* no backfill yet */ }
   const previousById = new Map(previousJobs.map((j) => [j.id, savedPostings[j.id] && savedPostings[j.id].length > (j.description?.length ?? 0) ? { ...j, description: savedPostings[j.id] } : j]))
 
   // Time budget: 3,900 boards behind Workday's rate limit took over an hour, and

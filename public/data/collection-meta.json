@@ -1,31 +1,31 @@
 {
-  "lastRunAt": "2026-12-12T16:54:14.094Z",
-  "lastSuccessAt": "2026-12-12T16:54:14.094Z",
+  "lastRunAt": "2026-12-12T17:55:01.262Z",
+  "lastSuccessAt": "2026-12-12T17:55:01.262Z",
   "lastRunPublished": true,
   "counts": {
     "totalCompanies": 4127,
     "connectedCompanies": 2749,
-    "fullyCheckedCompanies": 2272,
-    "partiallyCheckedCompanies": 477,
+    "fullyCheckedCompanies": 2270,
+    "partiallyCheckedCompanies": 479,
     "manualCompanies": 44,
     "failingCompanies": 1334,
-    "openJobs": 30567,
-    "closedJobs": 8013,
-    "supportedEarlyCareerJobs": 5546,
-    "uncertainJobs": 17397,
+    "openJobs": 30558,
+    "closedJobs": 8034,
+    "supportedEarlyCareerJobs": 5549,
+    "uncertainJobs": 17430,
     "softwareRotationalJobs": 259
   },
   "history": [
     {
-      "startedAt": "2026-12-12T16:53:53.885Z",
-      "finishedAt": "2026-12-12T16:54:14.094Z",
+      "startedAt": "2026-12-12T17:54:40.844Z",
+      "finishedAt": "2026-12-12T17:55:01.262Z",
       "published": true,
       "skippedReason": null,
       "companiesAttempted": 4083,
       "companiesConnected": 2749,
       "companiesFailing": 1334,
       "manualCompanies": 44,
-      "openJobsThisRun": 30567,
+      "openJobsThisRun": 30558,
       "sources": [
         {
           "companyId": "community-new-grad-lists",
@@ -2142,7 +2142,7 @@
         {
           "companyId": "cadence-design-systems",
           "name": "Cadence Design Systems",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -2151,16 +2151,15 @@
               "site": "External_Careers",
               "discovered": true,
               "latestPostingSec": 1797042933.614,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:cadence -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "cdphp",
           "name": "CDPHP",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -2169,11 +2168,10 @@
               "site": "CDPHPCareers",
               "discovered": true,
               "latestPostingSec": 1797042933.465,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:lthc -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "chickasaw-nation-industries",
@@ -2321,7 +2319,7 @@
         {
           "companyId": "graco",
           "name": "Graco",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -2330,10 +2328,11 @@
               "site": "Graco_Careers",
               "discovered": true,
               "latestPostingSec": 1797042933.62,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:graco -> HTTP 429"
         },
         {
           "companyId": "haleon",
@@ -2500,7 +2499,7 @@
         {
           "companyId": "niagara-bottling",
           "name": "Niagara Bottling",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -2509,11 +2508,10 @@
               "site": "niagara",
               "discovered": true,
               "latestPostingSec": 1797042933.465,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:niagarawater -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "onto-innovation",
@@ -2699,7 +2697,7 @@
         {
           "companyId": "valeo",
           "name": "Valeo",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -2708,11 +2706,10 @@
               "site": "valeo_jobs",
               "discovered": true,
               "latestPostingSec": 1797042933.614,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:valeo -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "verizon-communications",
@@ -2735,7 +2732,7 @@
         {
           "companyId": "vishay-intertechnology",
           "name": "Vishay Intertechnology",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -2744,16 +2741,15 @@
               "site": "VishayCareers",
               "discovered": true,
               "latestPostingSec": 1795827825,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:vishay -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "wex",
           "name": "Wex",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -2762,11 +2758,10 @@
               "site": "WEXInc",
               "discovered": true,
               "latestPostingSec": 1796861546.972,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:wexinc -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "panera-bread",
@@ -2859,7 +2854,7 @@
         {
           "companyId": "sidley-austin",
           "name": "Sidley Austin",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -2868,11 +2863,10 @@
               "site": "US",
               "discovered": true,
               "latestPostingSec": 1790812800,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:sidley -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "southstate-bank",
@@ -2940,10 +2934,10 @@
               "discovered": true,
               "latestPostingSec": 1778537271,
               "ok": false,
-              "error": "HTTP 429"
+              "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
             }
           ],
-          "error": "workday:kansashealthsystem -> HTTP 429"
+          "error": "workday:kansashealthsystem -> Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
         },
         {
           "companyId": "u-s-venture",
@@ -3074,7 +3068,7 @@
         {
           "companyId": "aristocrat-leisure",
           "name": "Aristocrat Leisure",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -3083,11 +3077,10 @@
               "site": "aristocratexternalcareerssite",
               "discovered": true,
               "latestPostingSec": 1786665600,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:aristocrat -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "asda",
@@ -3254,7 +3247,7 @@
         {
           "companyId": "columbia-sportswear-company",
           "name": "Columbia Sportswear Company",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -3263,10 +3256,11 @@
               "site": "CSC_Careers",
               "discovered": true,
               "latestPostingSec": 1784505600,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:columbiasportswearcompany -> HTTP 429"
         },
         {
           "companyId": "country-financial-countrycorporateinternships",
@@ -3433,7 +3427,7 @@
         {
           "companyId": "flutter-flutterint-external",
           "name": "Flutter (FlutterInt_External)",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -3442,11 +3436,10 @@
               "site": "FlutterInt_External",
               "discovered": true,
               "latestPostingSec": 1785801600,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:flutterbe -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "hargreaves-lansdown",
@@ -3666,7 +3659,7 @@
         {
           "companyId": "nextpower",
           "name": "Nextpower",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -3675,10 +3668,11 @@
               "site": "nextpower_careers",
               "discovered": true,
               "latestPostingSec": 1784851200,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:nextracker -> HTTP 429"
         },
         {
           "companyId": "nordstrom",
@@ -6010,7 +6004,7 @@
         {
           "companyId": "crowdstrike",
           "name": "CrowdStrike",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -6019,10 +6013,11 @@
               "site": "crowdstrikecareers",
               "discovered": true,
               "latestPostingSec": 1797042933.465,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:crowdstrike -> HTTP 429"
         },
         {
           "companyId": "dexcom",
@@ -6099,7 +6094,7 @@
         {
           "companyId": "hp-inc",
           "name": "HP Inc.",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -6108,15 +6103,16 @@
               "site": "EXTEU-AC-CareerSite",
               "discovered": true,
               "latestPostingSec": 1797042933.62,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:hp -> HTTP 429"
         },
         {
           "companyId": "insulet",
           "name": "Insulet",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -6125,10 +6121,11 @@
               "site": "insuletcareers",
               "discovered": true,
               "latestPostingSec": 1797042933.614,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:insulet -> HTTP 429"
         },
         {
           "companyId": "iowa-state-university",
@@ -6205,7 +6202,7 @@
         {
           "companyId": "leidos",
           "name": "Leidos",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -6215,15 +6212,16 @@
               "discovered": true,
               "nj": true,
               "latestPostingSec": 1797042933.62,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:leidos -> HTTP 429"
         },
         {
           "companyId": "markel-group",
           "name": "Markel Group",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -6232,10 +6230,11 @@
               "site": "GlobalCareers",
               "discovered": true,
               "latestPostingSec": 1796494134.011,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:markelcorp -> HTTP 429"
         },
         {
           "companyId": "mcgough-construction",
@@ -6275,7 +6274,7 @@
         {
           "companyId": "pgim",
           "name": "PGIM",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -6285,10 +6284,11 @@
               "discovered": true,
               "nj": true,
               "latestPostingSec": 1788134400,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:pru -> HTTP 429"
         },
         {
           "companyId": "rady-children-s-health",
@@ -6346,7 +6346,7 @@
         {
           "companyId": "rocket-mortgage",
           "name": "Rocket Mortgage",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -6355,10 +6355,11 @@
               "site": "rocket_careers",
               "discovered": true,
               "latestPostingSec": 1797042933.465,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:quickenloans -> HTTP 429"
         },
         {
           "companyId": "saab",
@@ -6487,7 +6488,7 @@
         {
           "companyId": "treehouse-foods",
           "name": "TreeHouse Foods",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -6496,15 +6497,16 @@
               "site": "TreeHouseCareers",
               "discovered": true,
               "latestPostingSec": 1797042933.465,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:treehouse -> HTTP 429"
         },
         {
           "companyId": "tyson-foods-tyit",
           "name": "Tyson Foods (TYIT)",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -6513,15 +6515,16 @@
               "site": "TYIT",
               "discovered": true,
               "latestPostingSec": 1797042933.465,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:tysonfoods -> HTTP 429"
         },
         {
           "companyId": "university-of-nevada-reno",
           "name": "University of Nevada, Reno",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -6530,15 +6533,16 @@
               "site": "UNR-external",
               "discovered": true,
               "latestPostingSec": 1797042933.464,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:nshe -> HTTP 429"
         },
         {
           "companyId": "wgu",
           "name": "WGU",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -6547,16 +6551,15 @@
               "site": "External",
               "discovered": true,
               "latestPostingSec": 1797042933.465,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:wgu -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "ou-health",
           "name": "OU Health",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -6565,10 +6568,11 @@
               "site": "OUHealthCareers",
               "discovered": true,
               "latestPostingSec": 1792368000,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:oumedicine -> HTTP 429"
         },
         {
           "companyId": "papa-john-s",
@@ -6645,7 +6649,7 @@
         {
           "companyId": "sarepta",
           "name": "Sarepta",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -6654,11 +6658,10 @@
               "site": "sarepta_external",
               "discovered": true,
               "latestPostingSec": 1779890853,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:sarepta -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "servicetitan",
@@ -6735,7 +6738,7 @@
         {
           "companyId": "transperfect",
           "name": "TransPerfect",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -6744,10 +6747,11 @@
               "site": "transperfect",
               "discovered": true,
               "latestPostingSec": 1783168644,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:transperfect -> HTTP 429"
         },
         {
           "companyId": "us-acute-care-solutions",
@@ -6788,7 +6792,7 @@
         {
           "companyId": "zillow",
           "name": "Zillow",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -6797,10 +6801,11 @@
               "site": "Zillow_Group_External",
               "discovered": true,
               "latestPostingSec": 1792972800,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:zillow -> HTTP 429"
         },
         {
           "companyId": "alston-bird-law-firm",
@@ -7143,7 +7148,7 @@
         {
           "companyId": "firstday-foundation",
           "name": "FirstDay Foundation",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -7152,10 +7157,11 @@
               "site": "FDFCareers",
               "discovered": true,
               "latestPostingSec": 1776953045,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:nphosting -> HTTP 429"
         },
         {
           "companyId": "harman-international",
@@ -7196,7 +7202,7 @@
         {
           "companyId": "inspire-brands",
           "name": "Inspire Brands",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -7205,15 +7211,16 @@
               "site": "InspireCareers",
               "discovered": true,
               "latestPostingSec": 1793059200,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:inspirebrands -> HTTP 429"
         },
         {
           "companyId": "international-monetary-fund",
           "name": "International Monetary Fund",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -7222,15 +7229,16 @@
               "site": "IMF",
               "discovered": true,
               "latestPostingSec": 1783166637,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:imf -> HTTP 429"
         },
         {
           "companyId": "jefferson-health",
           "name": "Jefferson Health",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -7239,10 +7247,11 @@
               "site": "ThomasJeffersonExternal",
               "discovered": true,
               "latestPostingSec": 1790640000,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:jeffersonhealth -> HTTP 429"
         },
         {
           "companyId": "kenco-management-services",
@@ -7264,7 +7273,7 @@
         {
           "companyId": "lumeris",
           "name": "Lumeris",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -7273,15 +7282,16 @@
               "site": "LC",
               "discovered": true,
               "latestPostingSec": 1778105196,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:lumeris -> HTTP 429"
         },
         {
           "companyId": "memorial-healthcare-system",
           "name": "Memorial Healthcare System",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -7290,16 +7300,15 @@
               "site": "mhs_careers",
               "discovered": true,
               "latestPostingSec": 1777039540,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:memorialhealthcare -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "miami-university",
           "name": "Miami University",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -7308,11 +7317,10 @@
               "site": "miamioh-staff",
               "discovered": true,
               "latestPostingSec": 1787097600,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:miamioh -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "mitel-networks",
@@ -7335,7 +7343,7 @@
         {
           "companyId": "msi-express",
           "name": "MSI Express",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -7344,11 +7352,10 @@
               "site": "MSI_Express_External_Careers",
               "discovered": true,
               "latestPostingSec": 1789689600,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:msiexpress -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "ibm",
@@ -9328,7 +9335,7 @@
         {
           "companyId": "brunswick",
           "name": "Brunswick",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -9337,16 +9344,15 @@
               "site": "search",
               "discovered": true,
               "latestPostingSec": 1797042933.614,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:brunswick -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "cambridge-associates",
           "name": "Cambridge Associates",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -9355,11 +9361,10 @@
               "site": "Handshake",
               "discovered": true,
               "latestPostingSec": 1797042933.62,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:cambridgeassociates -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "carnegie-mellon-university-sei",
@@ -9684,7 +9689,7 @@
         {
           "companyId": "msig-usa",
           "name": "MSIG USA",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -9694,10 +9699,11 @@
               "discovered": true,
               "nj": true,
               "latestPostingSec": 1781733981,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:msigna -> HTTP 429"
         },
         {
           "companyId": "old-republic-title",
@@ -9812,7 +9818,7 @@
         {
           "companyId": "sonos",
           "name": "Sonos",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -9821,11 +9827,10 @@
               "site": "Sonos",
               "discovered": true,
               "latestPostingSec": 1797042933.465,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:sonos -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "state-of-wisconsin-investment-board",
@@ -9847,7 +9852,7 @@
         {
           "companyId": "suddath",
           "name": "Suddath",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -9856,11 +9861,10 @@
               "site": "suddath",
               "discovered": true,
               "latestPostingSec": 1796494133.778,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:suddath -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "tencent-lightspeed",
@@ -9936,7 +9940,7 @@
         {
           "companyId": "uniphore",
           "name": "Uniphore",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -9945,11 +9949,10 @@
               "site": "uniphore",
               "discovered": true,
               "latestPostingSec": 1797042933.464,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:uniphore -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "university-of-wisconsin-system",
@@ -9990,7 +9993,7 @@
         {
           "companyId": "watts-water-external",
           "name": "Watts Water (external)",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -9999,11 +10002,10 @@
               "site": "external",
               "discovered": true,
               "latestPostingSec": 1797042933.62,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:wattswater -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "wonder",
@@ -10080,7 +10082,7 @@
         {
           "companyId": "pine-rest",
           "name": "Pine Rest",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -10089,11 +10091,10 @@
               "site": "PineRest",
               "discovered": true,
               "latestPostingSec": 1783519929,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:pinerest -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "prysmian-cables-systems",
@@ -10223,7 +10224,7 @@
         {
           "companyId": "synchrony-financial",
           "name": "Synchrony Financial",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -10232,11 +10233,10 @@
               "site": "careers",
               "discovered": true,
               "latestPostingSec": 1791936000,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:synchronyfinancial -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "the-coca-cola-company",
@@ -10259,7 +10259,7 @@
         {
           "companyId": "tricorbraun",
           "name": "TricorBraun",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -10268,10 +10268,11 @@
               "site": "careers",
               "discovered": true,
               "latestPostingSec": 1793059200,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:tricorbraun -> HTTP 429"
         },
         {
           "companyId": "ultra-intelligence-and-communications",
@@ -10471,7 +10472,7 @@
         {
           "companyId": "apm-terminals",
           "name": "APM Terminals",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -10480,11 +10481,10 @@
               "site": "APMT_Careers",
               "discovered": true,
               "latestPostingSec": 1778882815,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:maersk -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "automotivemastermind",
@@ -10686,7 +10686,7 @@
         {
           "companyId": "edft",
           "name": "EDFT",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -10695,16 +10695,15 @@
               "site": "EDFTrading",
               "discovered": true,
               "latestPostingSec": 1791988805,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:edftrading -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "embry-riddle-aeronautical-university",
           "name": "Embry-Riddle Aeronautical University",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -10713,11 +10712,10 @@
               "site": "External",
               "discovered": true,
               "latestPostingSec": 1784073600,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:embryriddle -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "equifax",
@@ -10971,7 +10969,7 @@
         {
           "companyId": "marigold",
           "name": "Marigold",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -10980,11 +10978,10 @@
               "site": "marigold",
               "discovered": true,
               "latestPostingSec": 1791763200,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:campaignmonitor -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "mobility-global",
@@ -13116,7 +13113,7 @@
         {
           "companyId": "crane-co",
           "name": "Crane Co.",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -13126,10 +13123,11 @@
               "discovered": true,
               "nj": true,
               "latestPostingSec": 1797042933.62,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:cranecompany -> HTTP 429"
         },
         {
           "companyId": "dow-jones",
@@ -13332,7 +13330,7 @@
         {
           "companyId": "maersk-maersk-manual",
           "name": "Maersk (Maersk_Manual)",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -13342,10 +13340,11 @@
               "discovered": true,
               "nj": true,
               "latestPostingSec": 1796601600,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:maersk -> HTTP 429"
         },
         {
           "companyId": "marvell-marvellcareers",
@@ -13639,7 +13638,7 @@
         {
           "companyId": "ttm-technologies",
           "name": "TTM Technologies",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -13648,16 +13647,15 @@
               "site": "jobs",
               "discovered": true,
               "latestPostingSec": 1797042933.614,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:ttmtech -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "unisys",
           "name": "Unisys",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -13666,11 +13664,10 @@
               "site": "External",
               "discovered": true,
               "latestPostingSec": 1797042933.464,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:unisys -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "university-of-wisconsin-madison",
@@ -13693,7 +13690,7 @@
         {
           "companyId": "wood-mackenzie",
           "name": "Wood Mackenzie",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -13702,11 +13699,10 @@
               "site": "woodmaccareers",
               "discovered": true,
               "latestPostingSec": 1794960000,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:woodmac -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "pra-group",
@@ -13773,10 +13769,10 @@
               "discovered": true,
               "latestPostingSec": 1788134400,
               "ok": false,
-              "error": "HTTP 429"
+              "error": "HTTP 500"
             }
           ],
-          "error": "workday:regions -> HTTP 429"
+          "error": "workday:regions -> HTTP 500"
         },
         {
           "companyId": "resolve-tech-solutions",
@@ -13924,7 +13920,7 @@
         {
           "companyId": "the-composites-solution-partner-csp",
           "name": "The Composites Solution Partner (CSP)",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -13933,11 +13929,10 @@
               "site": "CSP",
               "discovered": true,
               "latestPostingSec": 1778796106,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:thecsp -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "trimedx",
@@ -14257,10 +14252,10 @@
               "discovered": true,
               "latestPostingSec": 1779700160,
               "ok": false,
-              "error": "Workday condenast/CondeCareers: HTTP 422 {\"errorCode\":\"HTTP_422\",\"errorCaseId\":\"AFD347MXKNCAFI\",\"httpStatus\":422,\"locale\":\"*\",\"message\":\"\",\"messageParams\":{}}"
+              "error": "HTTP 429"
             }
           ],
-          "error": "workday:condenast -> Workday condenast/CondeCareers: HTTP 422 {\"errorCode\":\"HTTP_422\",\"errorCaseId\":\"AFD347MXKNCAFI\",\"httpStatus\":422,\"locale\":\"*\",\"message\":\"\",\"messageParams\":{}}"
+          "error": "workday:condenast -> HTTP 429"
         },
         {
           "companyId": "corewell-health",
@@ -14337,7 +14332,7 @@
         {
           "companyId": "delta-faucet",
           "name": "Delta Faucet",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -14346,11 +14341,10 @@
               "site": "deltafaucet",
               "discovered": true,
               "latestPostingSec": 1788998400,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:masco -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "edwards-lifesciences",
@@ -14742,15 +14736,15 @@
               "discovered": true,
               "latestPostingSec": 1793167909,
               "ok": false,
-              "error": "Workday nio/NIO_Careers: HTTP 422 {\"errorCode\":\"HTTP_422\",\"errorCaseId\":\"0386BEMXKNJCAA\",\"httpStatus\":422,\"locale\":\"*\",\"message\":\"\",\"messageParams\":{}}"
+              "error": "HTTP 429"
             }
           ],
-          "error": "workday:nio -> Workday nio/NIO_Careers: HTTP 422 {\"errorCode\":\"HTTP_422\",\"errorCaseId\":\"0386BEMXKNJCAA\",\"httpStatus\":422,\"locale\":\"*\",\"message\":\"\",\"messageParams\":{}}"
+          "error": "workday:nio -> HTTP 429"
         },
         {
           "companyId": "ontario-teachers-pension-plan",
           "name": "Ontario Teachers' Pension Plan",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -14759,11 +14753,10 @@
               "site": "OntarioTeachers_Careers",
               "discovered": true,
               "latestPostingSec": 1787529600,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:otppb -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "walmart",
@@ -16789,7 +16782,7 @@
         {
           "companyId": "anglian-water-aw",
           "name": "Anglian Water (AW)",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -16798,10 +16791,11 @@
               "site": "AW",
               "discovered": true,
               "latestPostingSec": 1795651200,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:awg -> HTTP 429"
         },
         {
           "companyId": "assurant",
@@ -16931,7 +16925,7 @@
         {
           "companyId": "cohesity",
           "name": "Cohesity",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -16940,11 +16934,10 @@
               "site": "Cohesity_Careers",
               "discovered": true,
               "latestPostingSec": 1797042933.614,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:cohesity -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "conning",
@@ -17037,7 +17030,7 @@
         {
           "companyId": "fiserv",
           "name": "Fiserv",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -17047,11 +17040,10 @@
               "discovered": true,
               "nj": true,
               "latestPostingSec": 1795996800,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:fiserv -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "genesys",
@@ -17111,7 +17103,7 @@
         {
           "companyId": "jabil",
           "name": "Jabil",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -17120,11 +17112,10 @@
               "site": "Jabil_Careers",
               "discovered": true,
               "latestPostingSec": 1797042933.614,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:jabil -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "kensho",
@@ -17308,7 +17299,7 @@
         {
           "companyId": "red-hat",
           "name": "Red Hat",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -17317,10 +17308,11 @@
               "site": "jobs",
               "discovered": true,
               "latestPostingSec": 1797042933.614,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:redhat -> HTTP 429"
         },
         {
           "companyId": "rtx",
@@ -17335,10 +17327,10 @@
               "discovered": true,
               "latestPostingSec": 1794787200,
               "ok": false,
-              "error": "Workday globalhr/Private_Posting_No_TMP: HTTP 403 {\"errorCode\":\"S22\",\"errorCaseId\":\"095CD0MXKN1TXB\",\"httpStatus\":403,\"locale\":\"*\",\"message\":\"permission denied\",\"messageParams\":{}}"
+              "error": "HTTP 429"
             }
           ],
-          "error": "workday:globalhr -> Workday globalhr/Private_Posting_No_TMP: HTTP 403 {\"errorCode\":\"S22\",\"errorCaseId\":\"095CD0MXKN1TXB\",\"httpStatus\":403,\"locale\":\"*\",\"message\":\"permission denied\",\"messageParams\":{}}"
+          "error": "workday:globalhr -> HTTP 429"
         },
         {
           "companyId": "silicon-laboratories",
@@ -17398,7 +17390,7 @@
         {
           "companyId": "sun-life-campus",
           "name": "Sun Life (Campus)",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -17407,11 +17399,10 @@
               "site": "Campus",
               "discovered": true,
               "latestPostingSec": 1797042933.614,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:sunlife -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "t-rowe-price",
@@ -17470,7 +17461,7 @@
         {
           "companyId": "united-parcel-service",
           "name": "United Parcel Service",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -17480,11 +17471,10 @@
               "discovered": true,
               "nj": true,
               "latestPostingSec": 1795478400,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:hcmportal -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "woods-hole-oceanographic-institution",
@@ -17526,7 +17516,7 @@
         {
           "companyId": "phinia",
           "name": "PHINIA",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -17535,11 +17525,10 @@
               "site": "PHINIA_Careers",
               "discovered": true,
               "latestPostingSec": 1778710031,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:phinia -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "pitney-bowes",
@@ -17562,7 +17551,7 @@
         {
           "companyId": "polar-semiconductor",
           "name": "Polar Semiconductor",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -17571,16 +17560,15 @@
               "site": "Polar",
               "discovered": true,
               "latestPostingSec": 1788998400,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:polarsemi -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "psp-investments",
           "name": "PSP Investments",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -17589,11 +17577,10 @@
               "site": "psp_careers",
               "discovered": true,
               "latestPostingSec": 1791417600,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:investpsp -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "rehlko",
@@ -17920,7 +17907,7 @@
         {
           "companyId": "axis-capital",
           "name": "Axis Capital",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -17929,11 +17916,10 @@
               "site": "axiscareers",
               "discovered": true,
               "latestPostingSec": 1785196800,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:axiscapital -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "betmgm",
@@ -20469,7 +20455,7 @@
         {
           "companyId": "argonne-national-laboratory",
           "name": "Argonne National Laboratory",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -20478,10 +20464,11 @@
               "site": "EDU_PUB",
               "discovered": true,
               "latestPostingSec": 1797042933.614,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:argonne -> HTTP 429"
         },
         {
           "companyId": "assurant-assurant-careers",
@@ -20558,7 +20545,7 @@
         {
           "companyId": "carter-s",
           "name": "Carter’s",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -20567,16 +20554,15 @@
               "site": "carterscareers",
               "discovered": true,
               "latestPostingSec": 1797042933.464,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:carters -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "college-board",
           "name": "College Board",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -20585,16 +20571,15 @@
               "site": "cbcareers",
               "discovered": true,
               "latestPostingSec": 1797042933.47,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:collegeboard -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "creative-artists-agency",
           "name": "Creative Artists Agency",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -20603,11 +20588,10 @@
               "site": "Careers",
               "discovered": true,
               "latestPostingSec": 1797042933.62,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:caa -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "daimler-truck",
@@ -20682,7 +20666,7 @@
         {
           "companyId": "exelixis",
           "name": "Exelixis",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -20691,11 +20675,10 @@
               "site": "exel",
               "discovered": true,
               "latestPostingSec": 1797042933.47,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:exelixis -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "fermilab",
@@ -20736,7 +20719,7 @@
         {
           "companyId": "freddie-mac",
           "name": "Freddie Mac",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -20745,16 +20728,15 @@
               "site": "External",
               "discovered": true,
               "latestPostingSec": 1796861547.409,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:freddiemac -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "gdit",
           "name": "GDIT",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -20763,16 +20745,15 @@
               "site": "gdit_empl_ref",
               "discovered": true,
               "latestPostingSec": 1797042933.614,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:gdit -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "genesys-2-genesys-jobs",
           "name": "Genesys (2_genesys_jobs)",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -20782,10 +20763,11 @@
               "discovered": true,
               "nj": true,
               "latestPostingSec": 1793923200,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:genesys -> HTTP 429"
         },
         {
           "companyId": "gsk",
@@ -20807,7 +20789,7 @@
         {
           "companyId": "huron",
           "name": "Huron",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -20816,15 +20798,16 @@
               "site": "huroncareers",
               "discovered": true,
               "latestPostingSec": 1797042933.62,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:huron -> HTTP 429"
         },
         {
           "companyId": "ing",
           "name": "ING",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -20833,10 +20816,11 @@
               "site": "icsgblcor",
               "discovered": true,
               "latestPostingSec": 1796684377.655,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:ing -> HTTP 429"
         },
         {
           "companyId": "invenergy",
@@ -20858,7 +20842,7 @@
         {
           "companyId": "jade-global",
           "name": "Jade Global",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -20867,16 +20851,15 @@
               "site": "jade_careers",
               "discovered": true,
               "latestPostingSec": 1797042933.465,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:jadeglobal -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "kohn-pedersen-fox",
           "name": "Kohn Pedersen Fox",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -20885,11 +20868,10 @@
               "site": "kpf_careers",
               "discovered": true,
               "latestPostingSec": 1797042933.62,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:kpf -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "learfield",
@@ -20912,7 +20894,7 @@
         {
           "companyId": "light-wonder",
           "name": "Light & Wonder",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -20921,11 +20903,10 @@
               "site": "lightwonderexternalcareers",
               "discovered": true,
               "latestPostingSec": 1797042933.464,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:lnw -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "lpl-financial-holdings-external",
@@ -20966,7 +20947,7 @@
         {
           "companyId": "mufg",
           "name": "MUFG",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -20976,10 +20957,11 @@
               "discovered": true,
               "nj": true,
               "latestPostingSec": 1797042933.47,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:mufgub -> HTTP 429"
         },
         {
           "companyId": "northern-trust",
@@ -21053,7 +21035,7 @@
         {
           "companyId": "schnucks",
           "name": "Schnucks",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -21062,15 +21044,16 @@
               "site": "SchnucksCareers",
               "discovered": true,
               "latestPostingSec": 1795046400,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:schnucks -> HTTP 429"
         },
         {
           "companyId": "smithfield-foods",
           "name": "Smithfield Foods",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -21079,16 +21062,15 @@
               "site": "Careers",
               "discovered": true,
               "latestPostingSec": 1797042933.47,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:smithfieldfoods -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "stevens-institute-of-technology",
           "name": "Stevens Institute of Technology",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -21098,10 +21080,11 @@
               "discovered": true,
               "nj": true,
               "latestPostingSec": 1783987200,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:stevens -> HTTP 429"
         },
         {
           "companyId": "sun-life-experienced",
@@ -21141,7 +21124,7 @@
         {
           "companyId": "the-boeing-company-intern",
           "name": "The Boeing Company (INTERN)",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -21150,11 +21133,10 @@
               "site": "INTERN",
               "discovered": true,
               "latestPostingSec": 1797042933.464,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:boeing -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "thornton-tomasetti",
@@ -21211,7 +21193,7 @@
         {
           "companyId": "veolia-vescareers",
           "name": "Veolia (VESCareers)",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -21221,11 +21203,10 @@
               "discovered": true,
               "nj": true,
               "latestPostingSec": 1796861547.315,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:veoliauki -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "woodward-governor",
@@ -21281,7 +21262,7 @@
         {
           "companyId": "progyny",
           "name": "Progyny",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -21290,10 +21271,11 @@
               "site": "progyny",
               "discovered": true,
               "latestPostingSec": 1778940558,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:progyny -> HTTP 429"
         },
         {
           "companyId": "pultegroup",
@@ -21506,7 +21488,7 @@
         {
           "companyId": "williams",
           "name": "Williams",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -21515,15 +21497,16 @@
               "site": "External",
               "discovered": true,
               "latestPostingSec": 1792627200,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:williams -> HTTP 429"
         },
         {
           "companyId": "zendesk",
           "name": "Zendesk",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -21532,16 +21515,15 @@
               "site": "zendesk",
               "discovered": true,
               "latestPostingSec": 1775686255,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:zendesk -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "abc-fitness",
           "name": "ABC Fitness",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -21550,10 +21532,11 @@
               "site": "abcfinancialservices",
               "discovered": true,
               "latestPostingSec": 1776549939,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:abcfinancial -> HTTP 429"
         },
         {
           "companyId": "agilon-health",
@@ -21611,7 +21594,7 @@
         {
           "companyId": "atrium-hospitality",
           "name": "Atrium Hospitality",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -21620,10 +21603,11 @@
               "site": "atriumhospitality",
               "discovered": true,
               "latestPostingSec": 1794182400,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:atriumhospitality -> HTTP 429"
         },
         {
           "companyId": "avaap",
@@ -21741,10 +21725,10 @@
               "discovered": true,
               "latestPostingSec": 1780564537,
               "ok": false,
-              "error": "Workday osv-chegg/Chegg: HTTP 422 {\"errorCode\":\"HTTP_422\",\"errorCaseId\":\"C6D029MXKNAR3Q\",\"httpStatus\":422,\"locale\":\"*\",\"message\":\"\",\"messageParams\":{}}"
+              "error": "Workday osv-chegg/Chegg: HTTP 422 {\"errorCode\":\"HTTP_422\",\"errorCaseId\":\"307671MXKPHA4L\",\"httpStatus\":422,\"locale\":\"*\",\"message\":\"\",\"messageParams\":{}}"
             }
           ],
-          "error": "workday:osv-chegg -> Workday osv-chegg/Chegg: HTTP 422 {\"errorCode\":\"HTTP_422\",\"errorCaseId\":\"C6D029MXKNAR3Q\",\"httpStatus\":422,\"locale\":\"*\",\"message\":\"\",\"messageParams\":{}}"
+          "error": "workday:osv-chegg -> Workday osv-chegg/Chegg: HTTP 422 {\"errorCode\":\"HTTP_422\",\"errorCaseId\":\"307671MXKPHA4L\",\"httpStatus\":422,\"locale\":\"*\",\"message\":\"\",\"messageParams\":{}}"
         },
         {
           "companyId": "clarivate",
@@ -21890,7 +21874,7 @@
         {
           "companyId": "ferguson",
           "name": "Ferguson",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -21899,11 +21883,10 @@
               "site": "Ferguson_Experienced",
               "discovered": true,
               "latestPostingSec": 1781950135,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:ferguson -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "hamilton-lane",
@@ -21995,7 +21978,7 @@
         {
           "companyId": "methodist-le-bonheur",
           "name": "Methodist Le Bonheur",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -22004,10 +21987,11 @@
               "site": "MLH",
               "discovered": true,
               "latestPostingSec": 1779613779,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:methodisthealth -> HTTP 429"
         },
         {
           "companyId": "miq",
@@ -24235,7 +24219,7 @@
         {
           "companyId": "bank-of-montreal-privileged",
           "name": "Bank of Montreal (Privileged)",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -24245,10 +24229,11 @@
               "discovered": true,
               "nj": true,
               "latestPostingSec": 1796861547.046,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:bmo -> HTTP 429"
         },
         {
           "companyId": "blizzard-entertainment",
@@ -24271,7 +24256,7 @@
         {
           "companyId": "c-h-robinson",
           "name": "C.H. Robinson",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -24280,10 +24265,11 @@
               "site": "CHRobinson",
               "discovered": true,
               "latestPostingSec": 1797042933.614,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:chrobinson -> HTTP 429"
         },
         {
           "companyId": "camping-world",
@@ -24323,7 +24309,7 @@
         {
           "companyId": "constellation-brands",
           "name": "Constellation Brands",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -24332,11 +24318,10 @@
               "site": "CBI_External_Careers",
               "discovered": true,
               "latestPostingSec": 1797042933.62,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:cbrands -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "daimler-truck-dtna-external",
@@ -24558,7 +24543,7 @@
         {
           "companyId": "lseg",
           "name": "LSEG",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -24567,11 +24552,10 @@
               "site": "Careers",
               "discovered": true,
               "latestPostingSec": 1795651200,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:lseg -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "massmutual-ascend-mmascendcareers",
@@ -24642,10 +24626,10 @@
               "discovered": true,
               "latestPostingSec": 1797042933.464,
               "ok": false,
-              "error": "Workday ncino/nCinoCareers: HTTP 403 {\"errorCode\":\"S22\",\"errorCaseId\":\"885531MXKN2URI\",\"httpStatus\":403,\"locale\":\"*\",\"message\":\"permission denied\",\"messageParams\":{}}"
+              "error": "Workday ncino/nCinoCareers: HTTP 403 {\"errorCode\":\"S22\",\"errorCaseId\":\"A59E83MXKPAJ87\",\"httpStatus\":403,\"locale\":\"*\",\"message\":\"permission denied\",\"messageParams\":{}}"
             }
           ],
-          "error": "workday:ncino -> Workday ncino/nCinoCareers: HTTP 403 {\"errorCode\":\"S22\",\"errorCaseId\":\"885531MXKN2URI\",\"httpStatus\":403,\"locale\":\"*\",\"message\":\"permission denied\",\"messageParams\":{}}"
+          "error": "workday:ncino -> Workday ncino/nCinoCareers: HTTP 403 {\"errorCode\":\"S22\",\"errorCaseId\":\"A59E83MXKPAJ87\",\"httpStatus\":403,\"locale\":\"*\",\"message\":\"permission denied\",\"messageParams\":{}}"
         },
         {
           "companyId": "newrez",
@@ -24713,10 +24697,10 @@
               "discovered": true,
               "latestPostingSec": 1797042933.614,
               "ok": false,
-              "error": "Workday paloaltonetworks/hidden-private-pawn-temp-gateway-147258369: HTTP 404 {\"errorCode\":\"S21\",\"errorCaseId\":\"5043CBMXKN52BB\",\"httpStatus\":404,\"locale\":\"*\",\"message\":\"not found: Job_Posting_Site_ID\\u003dhidden-private-pawn-temp-gateway-147258369\",\"messageParams\":{}}"
+              "error": "HTTP 429"
             }
           ],
-          "error": "workday:paloaltonetworks -> Workday paloaltonetworks/hidden-private-pawn-temp-gateway-147258369: HTTP 404 {\"errorCode\":\"S21\",\"errorCaseId\":\"5043CBMXKN52BB\",\"httpStatus\":404,\"locale\":\"*\",\"message\":\"not found: Job_Posting_Site_ID\\u003dhidden-private-pawn-temp-gateway-147258369\",\"messageParams\":{}}"
+          "error": "workday:paloaltonetworks -> HTTP 429"
         },
         {
           "companyId": "pennsylvania-state-university-psu-academic",
@@ -24970,7 +24954,7 @@
         {
           "companyId": "prairie-view-a-m-university",
           "name": "Prairie View A&M University",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -24979,11 +24963,10 @@
               "site": "pvamu_external",
               "discovered": true,
               "latestPostingSec": 1790640000,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:tamus -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "restaurant-technologies",
@@ -25042,7 +25025,7 @@
         {
           "companyId": "ryan-specialty",
           "name": "Ryan Specialty",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -25051,16 +25034,15 @@
               "site": "Ryan_Specialty_Career_Site",
               "discovered": true,
               "latestPostingSec": 1783641600,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:ryansg -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "sanford-health",
           "name": "Sanford Health",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -25069,11 +25051,10 @@
               "site": "sanfordhealth",
               "discovered": true,
               "latestPostingSec": 1775772596,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:sanford -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "sentry-insurance",
@@ -25275,7 +25256,7 @@
         {
           "companyId": "abc-supply",
           "name": "ABC Supply",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -25284,11 +25265,10 @@
               "site": "abcsupplycareers",
               "discovered": true,
               "latestPostingSec": 1786924800,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:abcsupply -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "acuity-international",
@@ -25329,7 +25309,7 @@
         {
           "companyId": "apple-bank",
           "name": "Apple Bank",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -25338,10 +25318,11 @@
               "site": "applebankcareers",
               "discovered": true,
               "latestPostingSec": 1791331200,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:applebank -> HTTP 429"
         },
         {
           "companyId": "astreya",
@@ -25418,7 +25399,7 @@
         {
           "companyId": "city-of-aurora",
           "name": "City of Aurora",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -25427,10 +25408,11 @@
               "site": "careers",
               "discovered": true,
               "latestPostingSec": 1783900800,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:auroragov -> HTTP 429"
         },
         {
           "companyId": "conocophillips",
@@ -25453,7 +25435,7 @@
         {
           "companyId": "crosscountry-mortgage",
           "name": "CrossCountry Mortgage",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -25462,15 +25444,16 @@
               "site": "CCMCareers",
               "discovered": true,
               "latestPostingSec": 1776527903,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:crosscountrymortgage -> HTTP 429"
         },
         {
           "companyId": "datasite",
           "name": "Datasite",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -25479,10 +25462,11 @@
               "site": "datasite",
               "discovered": true,
               "latestPostingSec": 1793232000,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:datasite -> HTTP 429"
         },
         {
           "companyId": "dow-chemical-company",
@@ -25559,7 +25543,7 @@
         {
           "companyId": "first-eagle-investments",
           "name": "First Eagle Investments",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -25568,15 +25552,16 @@
               "site": "External",
               "discovered": true,
               "latestPostingSec": 1777414007,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:fei -> HTTP 429"
         },
         {
           "companyId": "flsmidth",
           "name": "FLSmidth",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -25585,16 +25570,15 @@
               "site": "FLS_Global",
               "discovered": true,
               "latestPostingSec": 1788134400,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:flsmidth -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "fortna",
           "name": "FORTNA",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -25603,10 +25587,11 @@
               "site": "careers",
               "discovered": true,
               "latestPostingSec": 1778537179,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:mhs -> HTTP 429"
         },
         {
           "companyId": "grand-canyon-university",
@@ -25629,7 +25614,7 @@
         {
           "companyId": "group-1001",
           "name": "Group 1001",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -25638,15 +25623,16 @@
               "site": "careers",
               "discovered": true,
               "latestPostingSec": 1784764800,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:group1001wd -> HTTP 429"
         },
         {
           "companyId": "hilb-group",
           "name": "Hilb Group",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -25655,11 +25641,10 @@
               "site": "HG-Careers",
               "discovered": true,
               "latestPostingSec": 1792108800,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:hilbgroup -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "icon-broadbean-external",
@@ -25700,7 +25685,7 @@
         {
           "companyId": "kraft-heinz",
           "name": "Kraft Heinz",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -25709,15 +25694,16 @@
               "site": "KraftHeinz_Careers_BC",
               "discovered": true,
               "latestPostingSec": 1791936000,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:heinz -> HTTP 429"
         },
         {
           "companyId": "laticrete",
           "name": "Laticrete",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -25726,10 +25712,11 @@
               "site": "laticreteinternational",
               "discovered": true,
               "latestPostingSec": 1776118005,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:laticrete -> HTTP 429"
         },
         {
           "companyId": "marriott-vacations-worldwide",
@@ -27945,7 +27932,7 @@
         {
           "companyId": "american-family-insurance-group",
           "name": "American Family Insurance Group",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -27954,11 +27941,10 @@
               "site": "AmFamGroupInternCareers",
               "discovered": true,
               "latestPostingSec": 1796494133.777,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:amfam -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "ariensco",
@@ -28083,10 +28069,10 @@
               "discovered": true,
               "latestPostingSec": 1794528000,
               "ok": false,
-              "error": "Workday osv-cci/CCICareers: HTTP 422 {\"errorCode\":\"HTTP_422\",\"errorCaseId\":\"3E99F0MXKMYKMR\",\"httpStatus\":422,\"locale\":\"*\",\"message\":\"\",\"messageParams\":{}}"
+              "error": "HTTP 429"
             }
           ],
-          "error": "workday:osv-cci -> Workday osv-cci/CCICareers: HTTP 422 {\"errorCode\":\"HTTP_422\",\"errorCaseId\":\"3E99F0MXKMYKMR\",\"httpStatus\":422,\"locale\":\"*\",\"message\":\"\",\"messageParams\":{}}"
+          "error": "workday:osv-cci -> HTTP 429"
         },
         {
           "companyId": "chep",
@@ -28216,7 +28202,7 @@
         {
           "companyId": "fhlbank-chicago",
           "name": "FHLBank Chicago",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -28225,10 +28211,11 @@
               "site": "search",
               "discovered": true,
               "latestPostingSec": 1797042933.62,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:fhlbc -> HTTP 429"
         },
         {
           "companyId": "fresenius-medical-care",
@@ -28286,7 +28273,7 @@
         {
           "companyId": "guidehouse",
           "name": "Guidehouse",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -28295,15 +28282,16 @@
               "site": "external",
               "discovered": true,
               "latestPostingSec": 1797042933.47,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:guidehouse -> HTTP 429"
         },
         {
           "companyId": "hewlett-packard-enterprise-acjobsite",
           "name": "Hewlett Packard Enterprise (acjobsite)",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -28312,10 +28300,11 @@
               "site": "acjobsite",
               "discovered": true,
               "latestPostingSec": 1797042933.62,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:hpe -> HTTP 429"
         },
         {
           "companyId": "hospital-for-special-surgery-hss",
@@ -28660,7 +28649,7 @@
         {
           "companyId": "university-corporation-for-atmospheric-research",
           "name": "University Corporation for Atmospheric Research",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -28669,10 +28658,11 @@
               "site": "UCAR_Careers",
               "discovered": true,
               "latestPostingSec": 1796342400,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:ucar -> HTTP 429"
         },
         {
           "companyId": "verily",
@@ -28749,7 +28739,7 @@
         {
           "companyId": "pjm",
           "name": "PJM",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -28758,15 +28748,16 @@
               "site": "pjmcareers",
               "discovered": true,
               "latestPostingSec": 1782560200,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:pjm -> HTTP 429"
         },
         {
           "companyId": "pure-insurance",
           "name": "PURE Insurance",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -28775,10 +28766,11 @@
               "site": "pure",
               "discovered": true,
               "latestPostingSec": 1786579200,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:pureinsurance -> HTTP 429"
         },
         {
           "companyId": "rio-tinto",
@@ -28945,7 +28937,7 @@
         {
           "companyId": "workday-workday-early-career",
           "name": "Workday (Workday_Early_Career)",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -28954,10 +28946,11 @@
               "site": "Workday_Early_Career",
               "discovered": true,
               "latestPostingSec": 1793145600,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:workday -> HTTP 429"
         },
         {
           "companyId": "alfa-financial-software",
@@ -29059,10 +29052,10 @@
               "discovered": true,
               "latestPostingSec": 1786406400,
               "ok": false,
-              "error": "Workday brinks/brinkscareersus: HTTP 404 {\"errorCode\":\"S21\",\"errorCaseId\":\"76218DMXKNDBVU\",\"httpStatus\":404,\"locale\":\"*\",\"message\":\"not found: Job_Posting_Site_ID\\u003dbrinkscareersus\",\"messageParams\":{}}"
+              "error": "Workday brinks/brinkscareersus: HTTP 404 {\"errorCode\":\"S21\",\"errorCaseId\":\"178140MXKPHH8B\",\"httpStatus\":404,\"locale\":\"*\",\"message\":\"not found: Job_Posting_Site_ID\\u003dbrinkscareersus\",\"messageParams\":{}}"
             }
           ],
-          "error": "workday:brinks -> Workday brinks/brinkscareersus: HTTP 404 {\"errorCode\":\"S21\",\"errorCaseId\":\"76218DMXKNDBVU\",\"httpStatus\":404,\"locale\":\"*\",\"message\":\"not found: Job_Posting_Site_ID\\u003dbrinkscareersus\",\"messageParams\":{}}"
+          "error": "workday:brinks -> Workday brinks/brinkscareersus: HTTP 404 {\"errorCode\":\"S21\",\"errorCaseId\":\"178140MXKPHH8B\",\"httpStatus\":404,\"locale\":\"*\",\"message\":\"not found: Job_Posting_Site_ID\\u003dbrinkscareersus\",\"messageParams\":{}}"
         },
         {
           "companyId": "canvas-inc",
@@ -29119,7 +29112,7 @@
         {
           "companyId": "city-of-austin",
           "name": "City of Austin",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -29128,10 +29121,11 @@
               "site": "COA_Careers",
               "discovered": true,
               "latestPostingSec": 1785456000,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:austintexas -> HTTP 429"
         },
         {
           "companyId": "customers-bank",
@@ -29172,7 +29166,7 @@
         {
           "companyId": "ensemble-health-partners",
           "name": "Ensemble Health Partners",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -29181,10 +29175,11 @@
               "site": "ensemblehealthpartnerscareers",
               "discovered": true,
               "latestPostingSec": 1786060800,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:ensemblehp -> HTTP 429"
         },
         {
           "companyId": "erickson-senior-living",
@@ -29234,15 +29229,15 @@
               "discovered": true,
               "latestPostingSec": 1779314807,
               "ok": false,
-              "error": "HTTP 500"
+              "error": "HTTP 429"
             }
           ],
-          "error": "workday:ffin -> HTTP 500"
+          "error": "workday:ffin -> HTTP 429"
         },
         {
           "companyId": "fortrea",
           "name": "Fortrea",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -29251,10 +29246,11 @@
               "site": "Fortrea",
               "discovered": true,
               "latestPostingSec": 1794182400,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:fortrea -> HTTP 429"
         },
         {
           "companyId": "geha",
@@ -31375,17 +31371,18 @@
         {
           "companyId": "general-motors",
           "name": "General Motors",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
               "tenant": "generalmotors",
               "wd": "wd5",
               "site": "Careers_GM",
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:generalmotors -> HTTP 429"
         },
         {
           "companyId": "abb",
@@ -31408,7 +31405,7 @@
         {
           "companyId": "allegion-earlytalent-careers",
           "name": "Allegion (earlytalent_careers)",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -31418,10 +31415,11 @@
               "discovered": true,
               "nj": true,
               "latestPostingSec": 1797042933.614,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:allegion -> HTTP 429"
         },
         {
           "companyId": "american-family-insurance-group-careers",
@@ -31444,7 +31442,7 @@
         {
           "companyId": "avis-budget-group",
           "name": "Avis Budget Group",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -31454,15 +31452,16 @@
               "discovered": true,
               "nj": true,
               "latestPostingSec": 1797042933.62,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:avisbudget -> HTTP 429"
         },
         {
           "companyId": "barr",
           "name": "Barr",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -31471,10 +31470,11 @@
               "site": "barrcareers",
               "discovered": true,
               "latestPostingSec": 1796947200,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:barr -> HTTP 429"
         },
         {
           "companyId": "bloom-nutrition",
@@ -31496,7 +31496,7 @@
         {
           "companyId": "caci",
           "name": "CACI",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -31506,15 +31506,16 @@
               "discovered": true,
               "nj": true,
               "latestPostingSec": 1797042933.62,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:caci -> HTTP 429"
         },
         {
           "companyId": "canadian-tire",
           "name": "Canadian Tire",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -31523,11 +31524,10 @@
               "site": "Enterprise_External_Careers_Site",
               "discovered": true,
               "latestPostingSec": 1796256000,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:canadiantirecorporation -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "cboe",
@@ -31550,7 +31550,7 @@
         {
           "companyId": "chewy",
           "name": "Chewy",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -31559,15 +31559,16 @@
               "site": "external",
               "discovered": true,
               "latestPostingSec": 1797042933.465,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:chewy -> HTTP 429"
         },
         {
           "companyId": "clarios",
           "name": "Clarios",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -31576,10 +31577,11 @@
               "site": "clarioscareers",
               "discovered": true,
               "latestPostingSec": 1797042933.62,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:clarios -> HTTP 429"
         },
         {
           "companyId": "colorado-mesa-university",
@@ -31601,7 +31603,7 @@
         {
           "companyId": "cooper-standard",
           "name": "Cooper Standard",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -31610,10 +31612,11 @@
               "site": "CooperStandard",
               "discovered": true,
               "latestPostingSec": 1796601600,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:cooperstandard -> HTTP 429"
         },
         {
           "companyId": "danaher",
@@ -31691,7 +31694,7 @@
         {
           "companyId": "fidelity-national-information-services",
           "name": "Fidelity National Information Services",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -31700,10 +31703,11 @@
               "site": "searchjobs",
               "discovered": true,
               "latestPostingSec": 1797042933.465,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:fis -> HTTP 429"
         },
         {
           "companyId": "frontier-economics",
@@ -31745,7 +31749,7 @@
         {
           "companyId": "gordon-food-service",
           "name": "Gordon Food Service",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -31754,15 +31758,16 @@
               "site": "usjobs-gen-gfs",
               "discovered": true,
               "latestPostingSec": 1796773302,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:gfs -> HTTP 429"
         },
         {
           "companyId": "guidewire",
           "name": "Guidewire",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -31771,15 +31776,16 @@
               "site": "external",
               "discovered": true,
               "latestPostingSec": 1797042933.465,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:guidewire -> HTTP 429"
         },
         {
           "companyId": "hewlett-packard-enterprise-wfmathpe",
           "name": "Hewlett Packard Enterprise (wfmathpe)",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -31788,15 +31794,16 @@
               "site": "wfmathpe",
               "discovered": true,
               "latestPostingSec": 1797042933.62,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:hpe -> HTTP 429"
         },
         {
           "companyId": "hottinger-br-el-kjaer-hbk",
           "name": "Hottinger Brüel & Kjaer (HBK)",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -31805,10 +31812,11 @@
               "site": "HBK_Careers",
               "discovered": true,
               "latestPostingSec": 1796256000,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:spectris -> HTTP 429"
         },
         {
           "companyId": "ia-financial-group",
@@ -31831,7 +31839,7 @@
         {
           "companyId": "invesco-ivzearlycareers",
           "name": "Invesco (IVZearlycareers)",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -31840,15 +31848,16 @@
               "site": "IVZearlycareers",
               "discovered": true,
               "latestPostingSec": 1797042933.47,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:invesco -> HTTP 429"
         },
         {
           "companyId": "johnson-johnson",
           "name": "Johnson & Johnson",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -31858,10 +31867,11 @@
               "discovered": true,
               "nj": true,
               "latestPostingSec": 1796342400,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:jj -> HTTP 429"
         },
         {
           "companyId": "keybank-invite-only-career-site",
@@ -31902,7 +31912,7 @@
         {
           "companyId": "manhattan-associates",
           "name": "Manhattan Associates",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -31911,10 +31921,11 @@
               "site": "campus",
               "discovered": true,
               "latestPostingSec": 1796266519.568,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:manh -> HTTP 429"
         },
         {
           "companyId": "modernizing-medicine",
@@ -32215,10 +32226,10 @@
               "discovered": true,
               "latestPostingSec": 1778277983,
               "ok": false,
-              "error": "Workday otis/rec_ext_gateway: HTTP 422 {\"errorCode\":\"HTTP_422\",\"errorCaseId\":\"B71B7DMXKN6JKG\",\"httpStatus\":422,\"locale\":\"*\",\"message\":\"\",\"messageParams\":{}}"
+              "error": "HTTP 429"
             }
           ],
-          "error": "workday:otis -> Workday otis/rec_ext_gateway: HTTP 422 {\"errorCode\":\"HTTP_422\",\"errorCaseId\":\"B71B7DMXKN6JKG\",\"httpStatus\":422,\"locale\":\"*\",\"message\":\"\",\"messageParams\":{}}"
+          "error": "workday:otis -> HTTP 429"
         },
         {
           "companyId": "perkinelmer",
@@ -35066,7 +35077,7 @@
         {
           "companyId": "abbott",
           "name": "Abbott",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -35075,10 +35086,11 @@
               "site": "abbottcareers",
               "discovered": true,
               "latestPostingSec": 1796947200,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:abbott -> HTTP 429"
         },
         {
           "companyId": "american-university",
@@ -35333,7 +35345,7 @@
         {
           "companyId": "frost",
           "name": "Frost",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -35342,10 +35354,11 @@
               "site": "External",
               "discovered": true,
               "latestPostingSec": 1796861546.972,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:frostbank -> HTTP 429"
         },
         {
           "companyId": "ge-vernova",
@@ -35847,7 +35860,7 @@
         {
           "companyId": "scotts-miracle-gro",
           "name": "Scotts Miracle-Gro",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -35856,11 +35869,10 @@
               "site": "smgexternal",
               "discovered": true,
               "latestPostingSec": 1784764800,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:scottsmiraclegro -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "simpson-strong-tie",
@@ -35911,10 +35923,10 @@
               "discovered": true,
               "latestPostingSec": 1782914928,
               "ok": false,
-              "error": "HTTP 429"
+              "error": "HTTP 500"
             }
           ],
-          "error": "workday:oxford -> HTTP 429"
+          "error": "workday:oxford -> HTTP 500"
         },
         {
           "companyId": "televisaunivision",
@@ -36043,7 +36055,7 @@
         {
           "companyId": "acxiom",
           "name": "Acxiom",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -36052,10 +36064,11 @@
               "site": "AcxiomUSA",
               "discovered": true,
               "latestPostingSec": 1792540800,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:acxiomllc -> HTTP 429"
         },
         {
           "companyId": "air-products",
@@ -36095,7 +36108,7 @@
         {
           "companyId": "anderson-merchandisers",
           "name": "Anderson Merchandisers",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -36104,11 +36117,10 @@
               "site": "amerchcareers",
               "discovered": true,
               "latestPostingSec": 1793750400,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:amerch -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "asurion",
@@ -36166,7 +36178,7 @@
         {
           "companyId": "blue-yonder",
           "name": "Blue Yonder",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -36175,10 +36187,11 @@
               "site": "JDA_Careers",
               "discovered": true,
               "latestPostingSec": 1781791759,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:jda -> HTTP 429"
         },
         {
           "companyId": "bp-bpcareers",
@@ -36255,7 +36268,7 @@
         {
           "companyId": "chevron-corporation",
           "name": "Chevron Corporation",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -36264,10 +36277,11 @@
               "site": "University",
               "discovered": true,
               "latestPostingSec": 1784505600,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:chevron -> HTTP 429"
         },
         {
           "companyId": "city-of-charlotte",
@@ -36450,7 +36464,7 @@
         {
           "companyId": "first-quality",
           "name": "First Quality",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -36459,11 +36473,10 @@
               "site": "firstquality",
               "discovered": true,
               "latestPostingSec": 1778941364,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:firstquality -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "flutter",
@@ -36593,7 +36606,7 @@
         {
           "companyId": "kbr",
           "name": "KBR",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -36602,11 +36615,10 @@
               "site": "KBR_Careers",
               "discovered": true,
               "latestPostingSec": 1789516800,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:kbr -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "liberty-global",
@@ -36664,7 +36676,7 @@
         {
           "companyId": "mgic",
           "name": "MGIC",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -36673,10 +36685,11 @@
               "site": "mgic",
               "discovered": true,
               "latestPostingSec": 1776156987,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:mgic -> HTTP 429"
         },
         {
           "companyId": "mri-software",
@@ -36716,7 +36729,7 @@
         {
           "companyId": "odl",
           "name": "ODL",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -36725,10 +36738,11 @@
               "site": "odl",
               "discovered": true,
               "latestPostingSec": 1793577600,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:odl -> HTTP 429"
         },
         {
           "companyId": "dtcc",
@@ -39804,7 +39818,7 @@
         {
           "companyId": "the-walt-disney-company",
           "name": "The Walt Disney Company",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -39813,16 +39827,15 @@
               "site": "disneycareer",
               "discovered": true,
               "latestPostingSec": 1793059200,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:disney -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "university-of-arkansas",
           "name": "University of Arkansas",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -39831,11 +39844,10 @@
               "site": "uasys",
               "discovered": true,
               "latestPostingSec": 1792800000,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:uasys -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "veterans-united",
@@ -39876,7 +39888,7 @@
         {
           "companyId": "western-union",
           "name": "Western Union",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -39885,11 +39897,10 @@
               "site": "WesternUnionJobs",
               "discovered": true,
               "latestPostingSec": 1782770932,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:westernunion -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "worldpay",
@@ -39912,7 +39923,7 @@
         {
           "companyId": "yahoo",
           "name": "Yahoo",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -39921,11 +39932,10 @@
               "site": "careers",
               "discovered": true,
               "latestPostingSec": 1778941975,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:ouryahoo -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "aes",
@@ -39966,7 +39976,7 @@
         {
           "companyId": "allegro-microsystems",
           "name": "Allegro MicroSystems",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -39975,11 +39985,10 @@
               "site": "allegrocareers",
               "discovered": true,
               "latestPostingSec": 1791504000,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:allegromicro -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "anheuser-busch",
@@ -40110,7 +40119,7 @@
         {
           "companyId": "dealer-tire",
           "name": "Dealer Tire",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -40119,11 +40128,10 @@
               "site": "DealerTireLLC-Careers",
               "discovered": true,
               "latestPostingSec": 1785715200,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:dealertire -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "desjardins-group",
@@ -40357,7 +40365,7 @@
         {
           "companyId": "national-indemnity-company",
           "name": "National Indemnity Company",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -40366,16 +40374,15 @@
               "site": "NICO",
               "discovered": true,
               "latestPostingSec": 1792972800,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:nationalindemnity -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "northab",
           "name": "NorthAB",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -40384,11 +40391,10 @@
               "site": "nab",
               "discovered": true,
               "latestPostingSec": 1784073600,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:nabancard -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "drw",
@@ -42835,10 +42841,10 @@
               "discovered": true,
               "latestPostingSec": 1797042933.62,
               "ok": false,
-              "error": "Workday gtsgbu/Careers: HTTP 403 {\"errorCode\":\"S22\",\"errorCaseId\":\"580ED6MXKMY0CV\",\"httpStatus\":403,\"locale\":\"*\",\"message\":\"permission denied\",\"messageParams\":{}}"
+              "error": "HTTP 429"
             }
           ],
-          "error": "workday:gtsgbu -> Workday gtsgbu/Careers: HTTP 403 {\"errorCode\":\"S22\",\"errorCaseId\":\"580ED6MXKMY0CV\",\"httpStatus\":403,\"locale\":\"*\",\"message\":\"permission denied\",\"messageParams\":{}}"
+          "error": "workday:gtsgbu -> HTTP 429"
         },
         {
           "companyId": "iqvia",
@@ -42951,7 +42957,7 @@
         {
           "companyId": "mckesson-sourcer-on-req",
           "name": "McKesson (sourcer_on_req)",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -42960,10 +42966,11 @@
               "site": "sourcer_on_req",
               "discovered": true,
               "latestPostingSec": 1796601600,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:mckesson -> HTTP 429"
         },
         {
           "companyId": "moog",
@@ -43059,7 +43066,7 @@
         {
           "companyId": "regeneron-pharmaceuticals",
           "name": "Regeneron Pharmaceuticals",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -43069,15 +43076,16 @@
               "discovered": true,
               "nj": true,
               "latestPostingSec": 1794787200,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:regeneron -> HTTP 429"
         },
         {
           "companyId": "revantage-corporate-services",
           "name": "Revantage Corporate Services",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -43086,10 +43094,11 @@
               "site": "Revantage",
               "discovered": true,
               "latestPostingSec": 1797042933.62,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:revantage -> HTTP 429"
         },
         {
           "companyId": "rockwell-automation-external-rockwell-automation-early-careers",
@@ -43148,7 +43157,7 @@
         {
           "companyId": "the-home-depot-careerdepotcanada",
           "name": "The Home Depot (CareerDepotCanada)",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -43158,15 +43167,16 @@
               "discovered": true,
               "nj": true,
               "latestPostingSec": 1797042933.614,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:homedepot -> HTTP 429"
         },
         {
           "companyId": "tokio-marine-north-america-services",
           "name": "Tokio Marine North America Services",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -43175,10 +43185,11 @@
               "site": "externalcareerstmnas",
               "discovered": true,
               "latestPostingSec": 1796083200,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:tmnas -> HTTP 429"
         },
         {
           "companyId": "uhaul",
@@ -43236,7 +43247,7 @@
         {
           "companyId": "zoetis-services",
           "name": "Zoetis Services",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -43246,10 +43257,11 @@
               "discovered": true,
               "nj": true,
               "latestPostingSec": 1797042933.62,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:zoetis -> HTTP 429"
         },
         {
           "companyId": "perseus-group",
@@ -43324,7 +43336,7 @@
         {
           "companyId": "saint-leo-university",
           "name": "Saint Leo University",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -43333,15 +43345,16 @@
               "site": "SLU",
               "discovered": true,
               "latestPostingSec": 1786924800,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:saintleo -> HTTP 429"
         },
         {
           "companyId": "sei",
           "name": "SEI",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -43350,10 +43363,11 @@
               "site": "SEI_Global_Services",
               "discovered": true,
               "latestPostingSec": 1781014531,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:seic -> HTTP 429"
         },
         {
           "companyId": "situsamc",
@@ -43448,7 +43462,7 @@
         {
           "companyId": "topcon-positioning",
           "name": "Topcon Positioning",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -43457,10 +43471,11 @@
               "site": "TopconPositioningCareers",
               "discovered": true,
               "latestPostingSec": 1786320000,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:topcon -> HTTP 429"
         },
         {
           "companyId": "university-of-arkansas-uaf-external-career-site",
@@ -43493,10 +43508,10 @@
               "discovered": true,
               "latestPostingSec": 1787702400,
               "ok": false,
-              "error": "HTTP 429"
+              "error": "Workday usicinc/USICCareers: HTTP 422 {\"errorCode\":\"HTTP_422\",\"errorCaseId\":\"F066BEMXKPBKXX\",\"httpStatus\":422,\"locale\":\"*\",\"message\":\"\",\"messageParams\":{}}"
             }
           ],
-          "error": "workday:usicinc -> HTTP 429"
+          "error": "workday:usicinc -> Workday usicinc/USICCareers: HTTP 422 {\"errorCode\":\"HTTP_422\",\"errorCaseId\":\"F066BEMXKPBKXX\",\"httpStatus\":422,\"locale\":\"*\",\"message\":\"\",\"messageParams\":{}}"
         },
         {
           "companyId": "vialto-partners",
@@ -43518,7 +43533,7 @@
         {
           "companyId": "yale-university",
           "name": "Yale University",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -43527,10 +43542,11 @@
               "site": "terminated_layoff_external_career_site",
               "discovered": true,
               "latestPostingSec": 1784764800,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:yale -> HTTP 429"
         },
         {
           "companyId": "accuray",
@@ -43553,7 +43569,7 @@
         {
           "companyId": "alliancebernstein",
           "name": "AllianceBernstein",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -43562,10 +43578,11 @@
               "site": "alliancebernsteincareers",
               "discovered": true,
               "latestPostingSec": 1789430400,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:abglobal -> HTTP 429"
         },
         {
           "companyId": "american-bankers-association",
@@ -43642,7 +43659,7 @@
         {
           "companyId": "austal-usa",
           "name": "Austal USA",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -43651,15 +43668,16 @@
               "site": "austal",
               "discovered": true,
               "latestPostingSec": 1777943207,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:austalusa -> HTTP 429"
         },
         {
           "companyId": "aviva-investors",
           "name": "Aviva Investors",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -43668,10 +43686,11 @@
               "site": "Aviva_Investors_External",
               "discovered": true,
               "latestPostingSec": 1780438085,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:aviva -> HTTP 429"
         },
         {
           "companyId": "cdw-corporation",
@@ -43747,7 +43766,7 @@
         {
           "companyId": "daikin-applied",
           "name": "Daikin Applied",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -43756,15 +43775,16 @@
               "site": "Daikin-Careers",
               "discovered": true,
               "latestPostingSec": 1787529600,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:daikinapplied -> HTTP 429"
         },
         {
           "companyId": "dubois-chemicals",
           "name": "DuBois Chemicals",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -43773,15 +43793,16 @@
               "site": "external",
               "discovered": true,
               "latestPostingSec": 1787011200,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:duboischemicals -> HTTP 429"
         },
         {
           "companyId": "eos-energy-storage",
           "name": "Eos Energy Storage",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -43790,10 +43811,11 @@
               "site": "eos",
               "discovered": true,
               "latestPostingSec": 1781360045,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:eosenergystorage -> HTTP 429"
         },
         {
           "companyId": "fnbo",
@@ -43832,7 +43854,7 @@
         {
           "companyId": "goodrx",
           "name": "GoodRx",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -43841,10 +43863,11 @@
               "site": "Careers",
               "discovered": true,
               "latestPostingSec": 1778537345,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:goodrx -> HTTP 429"
         },
         {
           "companyId": "greatamerica-financial-services",
@@ -44010,7 +44033,7 @@
         {
           "companyId": "northeastern-illinois-university",
           "name": "Northeastern Illinois University",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -44019,11 +44042,10 @@
               "site": "neiu",
               "discovered": true,
               "latestPostingSec": 1793923200,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:neiu -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "amazon",
@@ -46129,7 +46151,7 @@
         {
           "companyId": "cadence-design-systems-university-talent-intern",
           "name": "Cadence Design Systems (University_Talent_Intern)",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -46138,11 +46160,10 @@
               "site": "University_Talent_Intern",
               "discovered": true,
               "latestPostingSec": 1797042933.614,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:cadence -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "cengage-group",
@@ -46275,7 +46296,7 @@
         {
           "companyId": "integra-lifesciences",
           "name": "Integra LifeSciences",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -46285,11 +46306,10 @@
               "discovered": true,
               "nj": true,
               "latestPostingSec": 1776981947,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:integralife -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "irhythm-technologies",
@@ -46365,7 +46385,7 @@
         {
           "companyId": "marmon-holdings-marmon-internships",
           "name": "Marmon Holdings (marmon_internships)",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -46375,11 +46395,10 @@
               "discovered": true,
               "nj": true,
               "latestPostingSec": 1797042933.62,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:marmon -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "mfs",
@@ -46402,7 +46421,7 @@
         {
           "companyId": "morningstar",
           "name": "Morningstar",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -46411,11 +46430,10 @@
               "site": "Morningstar",
               "discovered": true,
               "latestPostingSec": 1797042933.47,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:morningstar -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "nasdaq",
@@ -46509,7 +46527,7 @@
         {
           "companyId": "rand-corporation",
           "name": "RAND Corporation",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -46518,10 +46536,11 @@
               "site": "external_career_site",
               "discovered": true,
               "latestPostingSec": 1796684377.381,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:rand -> HTTP 429"
         },
         {
           "companyId": "revelyst",
@@ -46651,7 +46670,7 @@
         {
           "companyId": "trimble",
           "name": "Trimble",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -46661,16 +46680,15 @@
               "discovered": true,
               "nj": true,
               "latestPostingSec": 1797042933.62,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:trimble -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "university-of-pennsylvania",
           "name": "University of Pennsylvania",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -46679,11 +46697,10 @@
               "site": "careers-at-penn",
               "discovered": true,
               "latestPostingSec": 1795478400,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:upenn -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "vantiva",
@@ -46796,7 +46813,7 @@
         {
           "companyId": "protech-automotive-solutions",
           "name": "Protech Automotive Solutions",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -46805,11 +46822,10 @@
               "site": "protech",
               "discovered": true,
               "latestPostingSec": 1788220800,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:calibercollision -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "recor-medical",
@@ -46824,10 +46840,10 @@
               "discovered": true,
               "latestPostingSec": 1776463643,
               "ok": false,
-              "error": "HTTP 429"
+              "error": "Workday vhr-otsuka/RecorExternal: HTTP 422 {\"errorCode\":\"HTTP_422\",\"errorCaseId\":\"0D03EBMXKPCFE7\",\"httpStatus\":422,\"locale\":\"*\",\"message\":\"\",\"messageParams\":{}}"
             }
           ],
-          "error": "workday:vhr-otsuka -> HTTP 429"
+          "error": "workday:vhr-otsuka -> Workday vhr-otsuka/RecorExternal: HTTP 422 {\"errorCode\":\"HTTP_422\",\"errorCaseId\":\"0D03EBMXKPCFE7\",\"httpStatus\":422,\"locale\":\"*\",\"message\":\"\",\"messageParams\":{}}"
         },
         {
           "companyId": "saint-luke-s",
@@ -47008,7 +47024,7 @@
         {
           "companyId": "viatris",
           "name": "Viatris",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -47017,11 +47033,10 @@
               "site": "External",
               "discovered": true,
               "latestPostingSec": 1790640000,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:viatris -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "voya-financial",
@@ -47097,7 +47112,7 @@
         {
           "companyId": "altagas",
           "name": "AltaGas",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -47106,16 +47121,15 @@
               "site": "altagas",
               "discovered": true,
               "latestPostingSec": 1791244800,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:wgl -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "american-century-investments",
           "name": "American Century Investments",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -47124,11 +47138,10 @@
               "site": "AmericanCenturyInvestments",
               "discovered": true,
               "latestPostingSec": 1794355200,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:americancentury -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "ann-robert-h-lurie-children-s-hospital-of-chicago",
@@ -47403,7 +47416,7 @@
         {
           "companyId": "detroit-tigers",
           "name": "Detroit Tigers",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -47412,11 +47425,10 @@
               "site": "detroit-tigers",
               "discovered": true,
               "latestPostingSec": 1790812800,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:ilitch -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "energy-northwest",
@@ -47457,7 +47469,7 @@
         {
           "companyId": "extra-space-storage",
           "name": "Extra Space Storage",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -47466,11 +47478,10 @@
               "site": "ESS_External",
               "discovered": true,
               "latestPostingSec": 1793750400,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:extraspace -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "financial-conduct-authority",
@@ -47546,7 +47557,7 @@
         {
           "companyId": "harris-williams",
           "name": "Harris Williams",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -47555,16 +47566,15 @@
               "site": "HarrisWilliams",
               "discovered": true,
               "latestPostingSec": 1780438215,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:pnc -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "hendrick-motorsports",
           "name": "Hendrick Motorsports",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -47573,11 +47583,10 @@
               "site": "HMSCareers",
               "discovered": true,
               "latestPostingSec": 1787011200,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:hendrick -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "howard-county-public-school-system",
@@ -47618,7 +47627,7 @@
         {
           "companyId": "ketjen",
           "name": "Ketjen",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -47627,11 +47636,10 @@
               "site": "ketjenexternal",
               "discovered": true,
               "latestPostingSec": 1788998400,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:albemarle -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "lloyds-bank",
@@ -47654,7 +47662,7 @@
         {
           "companyId": "materion",
           "name": "Materion",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -47663,11 +47671,10 @@
               "site": "Materion",
               "discovered": true,
               "latestPostingSec": 1787702400,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:materion -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "mccoy-s",
@@ -47682,10 +47689,10 @@
               "discovered": true,
               "latestPostingSec": 1779976984,
               "ok": false,
-              "error": "HTTP 429"
+              "error": "HTTP 500"
             }
           ],
-          "error": "workday:mccoys -> HTTP 429"
+          "error": "workday:mccoys -> HTTP 500"
         },
         {
           "companyId": "nationwide-children-s-hospital",
@@ -47708,7 +47715,7 @@
         {
           "companyId": "ohio-state-university",
           "name": "Ohio State University",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -47717,11 +47724,10 @@
               "site": "OSUCareers",
               "discovered": true,
               "latestPostingSec": 1788278854,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:osu -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "apple",
@@ -50066,7 +50072,7 @@
         {
           "companyId": "leonardo",
           "name": "Leonardo",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -50075,10 +50081,11 @@
               "site": "LeonardoCareerSite",
               "discovered": true,
               "latestPostingSec": 1795996800,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:leonardocompany -> HTTP 429"
         },
         {
           "companyId": "littelfuse",
@@ -50263,7 +50270,7 @@
         {
           "companyId": "relativity",
           "name": "Relativity",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -50272,11 +50279,10 @@
               "site": "External_Career_Site",
               "discovered": true,
               "latestPostingSec": 1797042933.47,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:kcura -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "revvity",
@@ -50390,7 +50396,7 @@
         {
           "companyId": "td-synnex",
           "name": "TD Synnex",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -50399,11 +50405,10 @@
               "site": "tdsynnexcareers",
               "discovered": true,
               "latestPostingSec": 1797042933.614,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:synnex -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "thales",
@@ -50479,7 +50484,7 @@
         {
           "companyId": "university-of-pennsylvania-psom",
           "name": "University of Pennsylvania (PSOM)",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -50488,11 +50493,10 @@
               "site": "PSOM",
               "discovered": true,
               "latestPostingSec": 1795478400,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:upenn -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "vantive",
@@ -50532,7 +50536,7 @@
         {
           "companyId": "qualifacts",
           "name": "Qualifacts",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -50541,10 +50545,11 @@
               "site": "Qualifacts_External_Careers",
               "discovered": true,
               "latestPostingSec": 1785196800,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:qualifacts -> HTTP 429"
         },
         {
           "companyId": "red-bull-advanced-technologies",
@@ -50655,7 +50660,7 @@
         {
           "companyId": "trend-micro",
           "name": "Trend Micro",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -50664,11 +50669,10 @@
               "site": "External",
               "discovered": true,
               "latestPostingSec": 1793232000,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:trendmicro -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "uhy",
@@ -50744,7 +50748,7 @@
         {
           "companyId": "waystar",
           "name": "Waystar",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -50753,11 +50757,10 @@
               "site": "Waystar",
               "discovered": true,
               "latestPostingSec": 1785715200,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:waystar -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "whataburger",
@@ -50798,7 +50801,7 @@
         {
           "companyId": "alation",
           "name": "Alation",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -50807,16 +50810,15 @@
               "site": "ExternalSite",
               "discovered": true,
               "latestPostingSec": 1788134400,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:alation -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "alliant-energy",
           "name": "Alliant Energy",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -50825,16 +50827,15 @@
               "site": "alliant",
               "discovered": true,
               "latestPostingSec": 1778537337,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:alliantenergy -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "arkansas-children-s",
           "name": "Arkansas Children's",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -50843,11 +50844,10 @@
               "site": "external_career_site",
               "discovered": true,
               "latestPostingSec": 1786665600,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:archildrens -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "assetmark",
@@ -50906,7 +50906,7 @@
         {
           "companyId": "brown-university",
           "name": "Brown University",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -50915,11 +50915,10 @@
               "site": "staff-careers-brown",
               "discovered": true,
               "latestPostingSec": 1787616000,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:brown -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "calix",
@@ -50960,7 +50959,7 @@
         {
           "companyId": "city-of-vancouver",
           "name": "City of Vancouver",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -50969,11 +50968,10 @@
               "site": "COV",
               "discovered": true,
               "latestPostingSec": 1788134400,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:cityofvancouver -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "cleveland-clinic",
@@ -51050,7 +51048,7 @@
         {
           "companyId": "echo-global-logistics",
           "name": "Echo Global Logistics",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -51059,11 +51057,10 @@
               "site": "Echo_Logistics",
               "discovered": true,
               "latestPostingSec": 1794268800,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:echo -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "financial-ombudsman-service",
@@ -51086,7 +51083,7 @@
         {
           "companyId": "goodwin",
           "name": "Goodwin",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -51095,16 +51092,15 @@
               "site": "External_Careers",
               "discovered": true,
               "latestPostingSec": 1776895537,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:goodwinprocter -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "greene-tweed",
           "name": "Greene Tweed",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -51113,16 +51109,15 @@
               "site": "Careers",
               "discovered": true,
               "latestPostingSec": 1779528226,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:gtweed -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "gundersen-health-system",
           "name": "Gundersen Health System",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -51131,16 +51126,15 @@
               "site": "Gundersen",
               "discovered": true,
               "latestPostingSec": 1783376206,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:gundersenhealth -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "henry-schein",
           "name": "Henry Schein",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -51149,16 +51143,15 @@
               "site": "External_Careers",
               "discovered": true,
               "latestPostingSec": 1780134523,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:henryschein -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "howard-university",
           "name": "Howard University",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -51167,16 +51160,15 @@
               "site": "HU",
               "discovered": true,
               "latestPostingSec": 1782252190,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:howard -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "hyster-yale-materials-handling",
           "name": "Hyster-Yale Materials Handling",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -51185,11 +51177,10 @@
               "site": "hyster-yalecareers",
               "discovered": true,
               "latestPostingSec": 1793318400,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:hysteryale -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "ijm",
@@ -51212,7 +51203,7 @@
         {
           "companyId": "jimmy-choo",
           "name": "Jimmy Choo",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -51221,16 +51212,15 @@
               "site": "jimmychoocareers",
               "discovered": true,
               "latestPostingSec": 1784764800,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:capri -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "kobo",
           "name": "Kobo",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -51239,11 +51229,10 @@
               "site": "Kobo",
               "discovered": true,
               "latestPostingSec": 1784073600,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:rakuten -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "la-z-boy",
@@ -51301,7 +51290,7 @@
         {
           "companyId": "miele",
           "name": "Miele",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -51310,16 +51299,15 @@
               "site": "miele-jobs",
               "discovered": true,
               "latestPostingSec": 1786373102,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:miele -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "mizuho-securities-usa",
           "name": "Mizuho Securities USA",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -51328,11 +51316,10 @@
               "site": "mizuhoamericas",
               "discovered": true,
               "latestPostingSec": 1785888000,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:mizuho -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "multimatic",
@@ -51354,7 +51341,7 @@
         {
           "companyId": "natwest-group",
           "name": "NatWest Group",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -51363,16 +51350,15 @@
               "site": "rbs",
               "discovered": true,
               "latestPostingSec": 1793227469,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:rbs -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "ohiohealth",
           "name": "Ohiohealth",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -51381,16 +51367,15 @@
               "site": "ohiohealthjobs",
               "discovered": true,
               "latestPostingSec": 1787097600,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:ohiohealth -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "oneok",
           "name": "ONEOK",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -51399,11 +51384,10 @@
               "site": "ONEOK",
               "discovered": true,
               "latestPostingSec": 1786665600,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:oneok -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "google",
@@ -53310,7 +53294,7 @@
         {
           "companyId": "blackberry-student",
           "name": "Blackberry (Student)",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -53319,15 +53303,16 @@
               "site": "Student",
               "discovered": true,
               "latestPostingSec": 1796774400,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:bb -> HTTP 429"
         },
         {
           "companyId": "boeing",
           "name": "Boeing",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -53336,10 +53321,11 @@
               "site": "external_recall",
               "discovered": true,
               "latestPostingSec": 1796407653.869,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:boeing -> HTTP 429"
         },
         {
           "companyId": "broadridge",
@@ -53435,7 +53421,7 @@
         {
           "companyId": "cna-insurance",
           "name": "CNA Insurance",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -53444,10 +53430,11 @@
               "site": "CNA_Careers",
               "discovered": true,
               "latestPostingSec": 1796494134,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:cna -> HTTP 429"
         },
         {
           "companyId": "compugroup-medical-se-co-kgaa",
@@ -53470,7 +53457,7 @@
         {
           "companyId": "costar-group-confidential",
           "name": "CoStar Group (confidential)",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -53479,15 +53466,16 @@
               "site": "confidential",
               "discovered": true,
               "latestPostingSec": 1796601600,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:costar -> HTTP 429"
         },
         {
           "companyId": "csaa-insurance-group",
           "name": "CSAA Insurance Group",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -53496,10 +53484,11 @@
               "site": "CSAACareers2",
               "discovered": true,
               "latestPostingSec": 1795132800,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:aaaie -> HTTP 429"
         },
         {
           "companyId": "datarobot",
@@ -53629,7 +53618,7 @@
         {
           "companyId": "hntb-hntb-university-careers",
           "name": "HNTB (hntb_university_careers)",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -53638,10 +53627,11 @@
               "site": "hntb_university_careers",
               "discovered": true,
               "latestPostingSec": 1797042933.614,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:hntb -> HTTP 429"
         },
         {
           "companyId": "intelogix",
@@ -53699,7 +53689,7 @@
         {
           "companyId": "lanteris-space",
           "name": "Lanteris Space",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -53708,15 +53698,16 @@
               "site": "lanterisspace",
               "discovered": true,
               "latestPostingSec": 1797042933.614,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:intuitivemachines -> HTTP 429"
         },
         {
           "companyId": "littelfuse-littelfuse-university-relations",
           "name": "Littelfuse (Littelfuse-University-Relations)",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -53725,10 +53716,11 @@
               "site": "Littelfuse-University-Relations",
               "discovered": true,
               "latestPostingSec": 1796342400,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:littelfuse -> HTTP 429"
         },
         {
           "companyId": "m-t-bank-campus",
@@ -53751,7 +53743,7 @@
         {
           "companyId": "marsh-mclennan",
           "name": "Marsh McLennan",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -53760,15 +53752,16 @@
               "site": "careers",
               "discovered": true,
               "latestPostingSec": 1797042933.62,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:mmc -> HTTP 429"
         },
         {
           "companyId": "micron-technology",
           "name": "Micron Technology",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -53777,15 +53770,16 @@
               "site": "External",
               "discovered": true,
               "latestPostingSec": 1797042933.62,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:micron -> HTTP 429"
         },
         {
           "companyId": "morningstar-morningstardbrs",
           "name": "Morningstar (MorningstarDBRS)",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -53794,10 +53788,11 @@
               "site": "MorningstarDBRS",
               "discovered": true,
               "latestPostingSec": 1797042933.47,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:morningstar -> HTTP 429"
         },
         {
           "companyId": "neogen",
@@ -54412,7 +54407,7 @@
         {
           "companyId": "white-cap-supply-holdings",
           "name": "White Cap Supply Holdings",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -54421,10 +54416,11 @@
               "site": "careers",
               "discovered": true,
               "latestPostingSec": 1794441600,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:whitecap -> HTTP 429"
         },
         {
           "companyId": "ymca-of-metropolitan-atlanta",
@@ -54554,7 +54550,7 @@
         {
           "companyId": "baker-tilly",
           "name": "Baker Tilly",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -54563,10 +54559,11 @@
               "site": "BTCareers",
               "discovered": true,
               "latestPostingSec": 1785369600,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:bakertilly -> HTTP 429"
         },
         {
           "companyId": "biogen",
@@ -54599,10 +54596,10 @@
               "discovered": true,
               "latestPostingSec": 1776895766,
               "ok": false,
-              "error": "HTTP 429"
+              "error": "Workday boarshead/BHC: HTTP 403 {\"errorCode\":\"S22\",\"errorCaseId\":\"38BA6EMXKPKVW6\",\"httpStatus\":403,\"locale\":\"*\",\"message\":\"permission denied\",\"messageParams\":{}}"
             }
           ],
-          "error": "workday:boarshead -> HTTP 429"
+          "error": "workday:boarshead -> Workday boarshead/BHC: HTTP 403 {\"errorCode\":\"S22\",\"errorCaseId\":\"38BA6EMXKPKVW6\",\"httpStatus\":403,\"locale\":\"*\",\"message\":\"permission denied\",\"messageParams\":{}}"
         },
         {
           "companyId": "brown-university-health",
@@ -54875,7 +54872,7 @@
         {
           "companyId": "integer-holdings-corporation",
           "name": "Integer Holdings Corporation",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -54884,15 +54881,16 @@
               "site": "External",
               "discovered": true,
               "latestPostingSec": 1781647742,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:integer -> HTTP 429"
         },
         {
           "companyId": "ivy-tech-community-college",
           "name": "Ivy Tech Community College",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -54901,10 +54899,11 @@
               "site": "ivy_tech_careers",
               "discovered": true,
               "latestPostingSec": 1790208000,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:ivytech -> HTTP 429"
         },
         {
           "companyId": "jingdong",
@@ -54980,7 +54979,7 @@
         {
           "companyId": "mecca",
           "name": "MECCA",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -54989,15 +54988,16 @@
               "site": "careers",
               "discovered": true,
               "latestPostingSec": 1776076948,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:mecca -> HTTP 429"
         },
         {
           "companyId": "millennium-physician-group",
           "name": "Millennium Physician Group",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -55006,10 +55006,11 @@
               "site": "MPG",
               "discovered": true,
               "latestPostingSec": 1788220800,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:verawholehealth -> HTTP 429"
         },
         {
           "companyId": "mizuho-securities-usa-mizuho-confidential",
@@ -57560,7 +57561,7 @@
         {
           "companyId": "little-caesars-enterprises",
           "name": "Little Caesars Enterprises",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -57569,11 +57570,10 @@
               "site": "lc",
               "discovered": true,
               "latestPostingSec": 1797042933.47,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:ilitch -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "medical-college-of-wisconsin",
@@ -57595,7 +57595,7 @@
         {
           "companyId": "midland-states-bank",
           "name": "Midland States Bank",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -57604,10 +57604,11 @@
               "site": "msbcareers",
               "discovered": true,
               "latestPostingSec": 1797042933.614,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:midlandsb -> HTTP 429"
         },
         {
           "companyId": "mosaic",
@@ -57827,7 +57828,7 @@
         {
           "companyId": "university-of-texas-at-austin-utstudent",
           "name": "University of Texas at Austin (utstudent)",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -57836,11 +57837,10 @@
               "site": "utstudent",
               "discovered": true,
               "latestPostingSec": 1795392000,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:utaustin -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "overlake-hospital-medical-center",
@@ -58123,10 +58123,10 @@
               "discovered": true,
               "latestPostingSec": 1787788800,
               "ok": false,
-              "error": "HTTP 429"
+              "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
             }
           ],
-          "error": "workday:umd -> HTTP 429"
+          "error": "workday:umd -> Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
         },
         {
           "companyId": "wisk",
@@ -58650,7 +58650,7 @@
         {
           "companyId": "matrixcare",
           "name": "MatrixCare",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -58659,11 +58659,10 @@
               "site": "MatrixCare_External_Careers",
               "discovered": true,
               "latestPostingSec": 1776723488,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:resmed -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "millerknoll",
@@ -58686,7 +58685,7 @@
         {
           "companyId": "mks-instruments",
           "name": "MKS Instruments",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -58695,10 +58694,11 @@
               "site": "mkscareersamericas",
               "discovered": true,
               "latestPostingSec": 1794355200,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:mksinst -> HTTP 429"
         },
         {
           "companyId": "multnomah-county",
@@ -58721,7 +58721,7 @@
         {
           "companyId": "new-york-post-holdings",
           "name": "New York Post Holdings",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -58730,11 +58730,10 @@
               "site": "New_York_Post_Careers",
               "discovered": true,
               "latestPostingSec": 1785456000,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:dowjones -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "o-reilly-auto-parts",
@@ -60854,7 +60853,7 @@
         {
           "companyId": "central-hudson",
           "name": "Central Hudson",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -60863,11 +60862,10 @@
               "site": "cenhud",
               "discovered": true,
               "latestPostingSec": 1797042933.62,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:cenhud -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "ciena",
@@ -60945,7 +60943,7 @@
         {
           "companyId": "easterseals-southern-california",
           "name": "Easterseals Southern California",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -60954,11 +60952,10 @@
               "site": "essc_careers",
               "discovered": true,
               "latestPostingSec": 1797042933.465,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:essc -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "empower",
@@ -61016,7 +61013,7 @@
         {
           "companyId": "general-dynamics-information-technology",
           "name": "General Dynamics Information Technology",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -61026,10 +61023,11 @@
               "discovered": true,
               "nj": true,
               "latestPostingSec": 1797042933.62,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:gdit -> HTTP 429"
         },
         {
           "companyId": "greenheck-group",
@@ -61044,10 +61042,10 @@
               "discovered": true,
               "latestPostingSec": 1797042933.62,
               "ok": false,
-              "error": "Workday greenheckgroup/external: HTTP 422 {\"errorCode\":\"HTTP_422\",\"errorCaseId\":\"AFD347MXKN0W4O\",\"httpStatus\":422,\"locale\":\"*\",\"message\":\"\",\"messageParams\":{}}"
+              "error": "Workday greenheckgroup/external: HTTP 422 {\"errorCode\":\"HTTP_422\",\"errorCaseId\":\"CBAFB1MXKP6CLT\",\"httpStatus\":422,\"locale\":\"*\",\"message\":\"\",\"messageParams\":{}}"
             }
           ],
-          "error": "workday:greenheckgroup -> Workday greenheckgroup/external: HTTP 422 {\"errorCode\":\"HTTP_422\",\"errorCaseId\":\"AFD347MXKN0W4O\",\"httpStatus\":422,\"locale\":\"*\",\"message\":\"\",\"messageParams\":{}}"
+          "error": "workday:greenheckgroup -> Workday greenheckgroup/external: HTTP 422 {\"errorCode\":\"HTTP_422\",\"errorCaseId\":\"CBAFB1MXKP6CLT\",\"httpStatus\":422,\"locale\":\"*\",\"message\":\"\",\"messageParams\":{}}"
         },
         {
           "companyId": "health-research",
@@ -61324,7 +61322,7 @@
         {
           "companyId": "piper-sandler",
           "name": "Piper Sandler",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -61333,10 +61331,11 @@
               "site": "Piper_Sandler_Careers",
               "discovered": true,
               "latestPostingSec": 1796765223.397,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:pipersandler -> HTTP 429"
         },
         {
           "companyId": "pricewaterhousecoopers-pwc",
@@ -61592,7 +61591,7 @@
         {
           "companyId": "varian",
           "name": "Varian",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -61602,10 +61601,11 @@
               "discovered": true,
               "nj": true,
               "latestPostingSec": 1796407654.088,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:onehealthineers -> HTTP 429"
         },
         {
           "companyId": "withum",
@@ -61752,7 +61752,7 @@
         {
           "companyId": "teranet",
           "name": "Teranet",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -61761,10 +61761,11 @@
               "site": "TERANET",
               "discovered": true,
               "latestPostingSec": 1778796274,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:tera -> HTTP 429"
         },
         {
           "companyId": "tp-link-systems",
@@ -61804,7 +61805,7 @@
         {
           "companyId": "university-of-mississippi-medical-center",
           "name": "University of Mississippi Medical Center",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -61813,11 +61814,10 @@
               "site": "UMCCareers",
               "discovered": true,
               "latestPostingSec": 1783029925,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:ummc -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "valeris",
@@ -61982,7 +61982,7 @@
         {
           "companyId": "association-of-american-medical-colleges",
           "name": "Association of American Medical Colleges",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -61991,11 +61991,10 @@
               "site": "aamc",
               "discovered": true,
               "latestPostingSec": 1777932452,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:aamc -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "autodesk",
@@ -62346,10 +62345,10 @@
               "discovered": true,
               "latestPostingSec": 1779228306,
               "ok": false,
-              "error": "Workday kohls/kohlscareers: HTTP 422 {\"errorCode\":\"HTTP_422\",\"errorCaseId\":\"BD9917MXKNII4S\",\"httpStatus\":422,\"locale\":\"*\",\"message\":\"\",\"messageParams\":{}}"
+              "error": "Workday kohls/kohlscareers: HTTP 422 {\"errorCode\":\"HTTP_422\",\"errorCaseId\":\"99A14AMXKPL3KE\",\"httpStatus\":422,\"locale\":\"*\",\"message\":\"\",\"messageParams\":{}}"
             }
           ],
-          "error": "workday:kohls -> Workday kohls/kohlscareers: HTTP 422 {\"errorCode\":\"HTTP_422\",\"errorCaseId\":\"BD9917MXKNII4S\",\"httpStatus\":422,\"locale\":\"*\",\"message\":\"\",\"messageParams\":{}}"
+          "error": "workday:kohls -> Workday kohls/kohlscareers: HTTP 422 {\"errorCode\":\"HTTP_422\",\"errorCaseId\":\"99A14AMXKPL3KE\",\"httpStatus\":422,\"locale\":\"*\",\"message\":\"\",\"messageParams\":{}}"
         },
         {
           "companyId": "medable",
@@ -62371,7 +62370,7 @@
         {
           "companyId": "mimecast",
           "name": "Mimecast",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -62380,11 +62379,10 @@
               "site": "Mimecast-Careers",
               "discovered": true,
               "latestPostingSec": 1789344000,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:mimecast -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "mks-instruments-mkscareersuniversity",
@@ -62443,7 +62441,7 @@
         {
           "companyId": "northwest-bank",
           "name": "Northwest Bank",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -62452,15 +62450,16 @@
               "site": "Northwest_Careers",
               "discovered": true,
               "latestPostingSec": 1780668614,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:northwest -> HTTP 429"
         },
         {
           "companyId": "oakland-county-michigan",
           "name": "Oakland County, Michigan",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -62469,11 +62468,10 @@
               "site": "careers",
               "discovered": true,
               "latestPostingSec": 1786060800,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:oakgov -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "qualcomm",
@@ -64609,7 +64607,7 @@
         {
           "companyId": "asml",
           "name": "ASML",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -64618,10 +64616,11 @@
               "site": "asmlext1",
               "discovered": true,
               "latestPostingSec": 1797042933.62,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:asml -> HTTP 429"
         },
         {
           "companyId": "baker-hughes",
@@ -64680,7 +64679,7 @@
         {
           "companyId": "bruce-power",
           "name": "Bruce Power",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -64689,10 +64688,11 @@
               "site": "BrucePower",
               "discovered": true,
               "latestPostingSec": 1796083200,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:brucepower -> HTTP 429"
         },
         {
           "companyId": "callaway-golf",
@@ -64725,10 +64725,10 @@
               "discovered": true,
               "latestPostingSec": 1797042933.62,
               "ok": false,
-              "error": "HTTP 429"
+              "error": "Workday cmu/cmu: HTTP 422 {\"errorCode\":\"HTTP_422\",\"errorCaseId\":\"97B638MXKP3QRS\",\"httpStatus\":422,\"locale\":\"*\",\"message\":\"\",\"messageParams\":{}}"
             }
           ],
-          "error": "workday:cmu -> HTTP 429"
+          "error": "workday:cmu -> Workday cmu/cmu: HTTP 422 {\"errorCode\":\"HTTP_422\",\"errorCaseId\":\"97B638MXKP3QRS\",\"httpStatus\":422,\"locale\":\"*\",\"message\":\"\",\"messageParams\":{}}"
         },
         {
           "companyId": "cincinnati-children-s-hospital-and-medical-center",
@@ -65041,7 +65041,7 @@
         {
           "companyId": "oshkosh",
           "name": "Oshkosh",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -65050,16 +65050,15 @@
               "site": "Oshkosh",
               "discovered": true,
               "latestPostingSec": 1797042933.62,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:oshkoshcorporation -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "pricewaterhousecoopers-pwc-crm-experienced-careers-site",
           "name": "PricewaterhouseCoopers (PwC) (crm_experienced_careers_site)",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -65069,10 +65068,11 @@
               "discovered": true,
               "nj": true,
               "latestPostingSec": 1796342400,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:pwc -> HTTP 429"
         },
         {
           "companyId": "reliaquest",
@@ -65132,7 +65132,7 @@
         {
           "companyId": "semtech-semtechjobs",
           "name": "Semtech (SemtechJobs)",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -65141,10 +65141,11 @@
               "site": "SemtechJobs",
               "discovered": true,
               "latestPostingSec": 1796860800,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:semtech -> HTTP 429"
         },
         {
           "companyId": "specialized",
@@ -65273,7 +65274,7 @@
         {
           "companyId": "wolters-kluwer",
           "name": "Wolters Kluwer",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -65282,10 +65283,11 @@
               "site": "External",
               "discovered": true,
               "latestPostingSec": 1796688000,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:wk -> HTTP 429"
         },
         {
           "companyId": "zt-systems",
@@ -65435,7 +65437,7 @@
         {
           "companyId": "russell-investments",
           "name": "Russell Investments",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -65444,11 +65446,10 @@
               "site": "russellinvestments",
               "discovered": true,
               "latestPostingSec": 1794268800,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:russell -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "sensata",
@@ -65481,10 +65482,10 @@
               "discovered": true,
               "latestPostingSec": 1787011200,
               "ok": false,
-              "error": "HTTP 500"
+              "error": "HTTP 429"
             }
           ],
-          "error": "workday:sharpservices -> HTTP 500"
+          "error": "workday:sharpservices -> HTTP 429"
         },
         {
           "companyId": "terex",
@@ -65712,10 +65713,10 @@
               "discovered": true,
               "latestPostingSec": 1790899200,
               "ok": false,
-              "error": "HTTP 429"
+              "error": "HTTP 500"
             }
           ],
-          "error": "workday:chartermfg -> HTTP 429"
+          "error": "workday:chartermfg -> HTTP 500"
         },
         {
           "companyId": "clairo",
@@ -65898,7 +65899,7 @@
         {
           "companyId": "gables-residential",
           "name": "Gables Residential",
-          "status": "connected",
+          "status": "source_failing",
           "attempts": [
             {
               "adapter": "workday",
@@ -65907,10 +65908,11 @@
               "site": "Gables_Careers",
               "discovered": true,
               "latestPostingSec": 1788998400,
-              "ok": true
+              "ok": false,
+              "error": "HTTP 429"
             }
           ],
-          "error": null
+          "error": "workday:gables -> HTTP 429"
         },
         {
           "companyId": "global-partners",
@@ -66057,7 +66059,7 @@
         {
           "companyId": "kokosing",
           "name": "Kokosing",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -66066,11 +66068,10 @@
               "site": "Kokosing_External_Career_Site",
               "discovered": true,
               "latestPostingSec": 1784160000,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:kokosing -> HTTP 429"
+          "error": null
         },
         {
           "companyId": "maricopa-association-of-governments",
@@ -66126,7 +66127,7 @@
         {
           "companyId": "ontario-health",
           "name": "Ontario Health",
-          "status": "source_failing",
+          "status": "connected",
           "attempts": [
             {
               "adapter": "workday",
@@ -66135,13 +66136,23 @@
               "site": "OH",
               "discovered": true,
               "latestPostingSec": 1779531518,
-              "ok": false,
-              "error": "HTTP 429"
+              "ok": true
             }
           ],
-          "error": "workday:oh -> HTTP 429"
+          "error": null
         }
       ]
+    },
+    {
+      "startedAt": "2026-12-12T16:53:53.885Z",
+      "finishedAt": "2026-12-12T16:54:14.094Z",
+      "published": true,
+      "skippedReason": null,
+      "companiesAttempted": 4083,
+      "companiesConnected": 2749,
+      "companiesFailing": 1334,
+      "manualCompanies": 44,
+      "openJobsThisRun": 30567
     },
     {
       "startedAt": "2026-12-12T15:57:28.033Z",
@@ -67220,17 +67231,6 @@
       "companiesFailing": 56,
       "manualCompanies": 44,
       "openJobsThisRun": 12585
-    },
-    {
-      "startedAt": "2026-12-06T19:24:53.405Z",
-      "finishedAt": "2026-12-06T19:52:56.959Z",
-      "published": true,
-      "skippedReason": null,
-      "companiesAttempted": 4048,
-      "companiesConnected": 94,
-      "companiesFailing": 45,
-      "manualCompanies": 44,
-      "openJobsThisRun": 12519
     }
   ]
 }

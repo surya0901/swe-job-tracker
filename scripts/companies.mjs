@@ -104,6 +104,11 @@ export const atsCandidateCompanies = [
   ['Watershed', 'Climate Tech', [{ adapter: 'ashby', token: 'watershed' }]],
   ['Modern Treasury', 'Fintech', [{ adapter: 'ashby', token: 'moderntreasury' }]],
   ['Deel', 'HR Tech', [{ adapter: 'ashby', token: 'deel' }]],
+  // Added Dec 14 from a web search for big employers' boards (each seen with a live job URL).
+  ['BNY Mellon', 'Finance', [{ adapter: 'oracle', host: 'eofe.fa.us2.oraclecloud.com', site: 'BNY-Careers' }]],
+  ['Texas Instruments', 'Semiconductors', [{ adapter: 'oracle', host: 'edbz.fa.us2.oraclecloud.com', site: 'CX' }]],
+  ['Hudson River Trading', 'Quant/Trading', [{ adapter: 'greenhouse', token: 'wehrtyou' }]],
+  ['SAP', 'Enterprise Tech', [{ adapter: 'smartrecruiters', token: 'SAPITBusinessSysteme' }]],
 ]
 
 // Large / traditional employers that run well-known TDP / rotational /
@@ -245,6 +250,12 @@ export const workdayCandidateCompanies = [
   ["Lowe's", 'Retail', wd('lowes', 'wd5', 'LWS_External_CS')],
   ['State Street', 'Finance', wd('statestreet', 'wd1', 'Global')],
   ['Raymond James', 'Finance', wd('raymondjames', 'wd1', 'RaymondJamesCareers')],
+  // Added Dec 14 from a web search for big employers' boards (each tenant seen with a live job URL).
+  ['Discover Financial Services', 'Finance', wd('capitalone', 'wd12', 'Discover_CapitalOne')],
+  ['Verizon', 'Telecom', wd('verizon', 'wd12', 'frontier_career_site')],
+  ['FedEx', 'Logistics', wd('fedex', 'wd1', 'FXE-US_External_Career_Site')],
+  ['J.B. Hunt', 'Logistics', wd('jbhunt', 'wd501', 'Careers')],
+  ['Dell Technologies', 'Enterprise Tech', wd('dell', 'wd1', 'External')],
 ]
 
 // Boards found automatically by scripts/discover.mjs from the apply links on
@@ -274,7 +285,8 @@ export const discoveredCandidateCompanies = discoveredRaw.map((d) => [
 
 // A manual-only company whose board was discovered is polled now, not listed as "check manually".
 const discoveredNames = new Set(discoveredRaw.map((d) => norm(d.name)))
-export const manualOnlyCompanies = manualCompanies.filter(([name]) => !discoveredNames.has(norm(name)))
+const polledNames = new Set([...atsCandidateCompanies, ...workdayCandidateCompanies].map(([n]) => norm(n)))
+export const manualOnlyCompanies = manualCompanies.filter(([name]) => !discoveredNames.has(norm(name)) && !polledNames.has(norm(name)))
 
 // Crowdsourced new grad lists (SimplifyJobs, vanshb03, speedyapply) as one extra source.
 export const communityCompany = ['Community new grad lists', 'Community', [{ adapter: 'community', token: 'community-lists' }]]

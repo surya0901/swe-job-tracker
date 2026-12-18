@@ -430,7 +430,26 @@ async function main() {
   console.log(`Match scores: ${scored.length} open roles scored, ${scored.filter((j) => j.fit.score >= 80).length} at 80 or more`)
   await writeFile(postingsPath, gzipSync(JSON.stringify(postings), { level: 9 }))
   // eslint-disable-next-line no-unused-vars
-  await writeFile(path.join(DATA_DIR, 'jobs.json'), JSON.stringify(finalJobs.map(({ fullDescription, ...j }) => j)))
+  // GitHub refuses files over 100 MB, and jobs.json passed that on Dec 17 (every push failed after).
+  // Full posting text already lives in postings.json.gz, so jobs.json keeps only a short description,
+  // closed roles keep only what is needed to recognise them, and roles closed over 30 days ago are dropped.
+  const closedCutoff = new Date(Date.now() - 30 * 86_400_000).toISOString()
+  const slim = finalJobs
+    .filter((j) => j.status !== 'closed' || (j.lastSeenAt ?? j.lastCheckedAt ?? '') >= closedCutoff)
+    .map(({ fullDescription, ...j }) => {
+      if (j.status === 'closed') {
+        const { description, eligibilityEvidence, eligibilityExcerpts, fit, ...rest } = j
+        return rest
+      }
+      // Excluded roles keep more text so the years-of-experience evidence survives the next run.
+      const cap = j.eligibility === 'excluded' ? 4000 : 400
+      return j.description && j.description.length > cap ? { ...j, description: j.description.slice(0, cap) } : j
+    })
+  let body = JSON.stringify(slim)
+  // Safety net as the crawl keeps growing: stay well under GitHub's limit.
+  if (body.length > 90e6) body = JSON.stringify(slim.map(({ description, eligibilityEvidence, ...j }) => j))
+  console.log(`jobs.json: ${slim.length} roles, ${(body.length / 1e6).toFixed(1)} MB`)
+  await writeFile(path.join(DATA_DIR, 'jobs.json'), body)
   await writeFile(path.join(DATA_DIR, 'collection-meta.json'), JSON.stringify(meta, null, 2))
 
   console.log(`Collection run finished at ${finishedAt}`)
